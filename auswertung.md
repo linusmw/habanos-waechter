@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-11-28 15:00 (deutsche Zeit) · 240 Zugänge · 304× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-11-29 10:35 (deutsche Zeit) · 240 Zugänge · 305× ausverkauft
 
 ## Überblick je Shop
 
@@ -13,7 +13,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-11-28 15:00 (deutsche Zeit) · 240 Zugänge 
 | Pipe House | 21 | 2 | 12 | 3 | 4 Std. |
 | Nobbis Tabakwelt | 18 | 1 | 24 | 3 | 26 Std. |
 | Zigarren Herzog | 12 | 4 | 18 | 0 | 8,0 Tage |
-| c-cigars | 11 | 0 | 26 | 2 | 3,6 Tage |
+| c-cigars | 11 | 0 | 27 | 2 | 3,6 Tage |
 | La Galana | 9 | 0 | 15 | 2 | 13 Std. |
 | zigarre.de | 9 | 0 | 9 | 0 | 40 Std. |
 | StarkeZigarren | 2 | 0 | 18 | 1 | 34 Std. |
