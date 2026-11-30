@@ -1,12 +1,12 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-11-30 08:55 (deutsche Zeit) · 242 Zugänge · 307× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-11-30 09:00 (deutsche Zeit) · 243 Zugänge · 307× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 59 | 1 | 62 | 7 | 9 Std. |
+| Wolsdorff | 60 | 1 | 62 | 7 | 9 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Casa Benden | 9 | 5 | 24 | 2 | 19 Std. |
 | Cigarrenversand24 | 20 | 4 | 26 | 2 | 16 Std. |
@@ -28,14 +28,14 @@ Zeitraum: 2026-10-20 15:06 bis 2026-11-30 08:55 (deutsche Zeit) · 242 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▄62  Di ▄75  Mi ▄66  Do ▆111  Fr █139  Sa ▃53  So ▁9
+**Alle Shops:** Mo ▄63  Di ▄75  Mi ▄66  Do ▆111  Fr █139  Sa ▃53  So ▁9
 
-Nacht ▁15  Morgen ▃66  Vormittag ▂39  Mittag ▆130  Nachmittag █170  Abend ▄95
+Nacht ▁15  Morgen ▃67  Vormittag ▂39  Mittag ▆130  Nachmittag █170  Abend ▄95
 
-### Wolsdorff (70 Funde, davon 10 historisch)
-- Wochentage: Mo ▂12  Di  0  Mi  1  Do ▁6  Fr █50  Sa  1  So  0
-- Tageszeit: Nacht  0  Morgen ▃13  Vormittag  2  Mittag █40  Nachmittag ▃14  Abend  1
-- Am häufigsten: **Fr** (71%), **Mittag** (57%)
+### Wolsdorff (71 Funde, davon 10 historisch)
+- Wochentage: Mo ▂13  Di  0  Mi  1  Do ▁6  Fr █50  Sa  1  So  0
+- Tageszeit: Nacht  0  Morgen ▃14  Vormittag  2  Mittag █40  Nachmittag ▃14  Abend  1
+- Am häufigsten: **Fr** (70%), **Mittag** (56%)
 - Wareneingänge im Schnitt alle **5,8 Tage** (zuletzt 2026-11-27 13:01)
 - Prognose nächster Wareneingang: **Do 03.12., gegen 13 Uhr**
 
@@ -95,15 +95,15 @@ Nacht ▁15  Morgen ▃66  Vormittag ▂39  Mittag ▆130  Nachmittag █170  Ab
 - Am häufigsten: **Fr** (29%), **Nachmittag** (38%)
 - Wareneingänge im Schnitt alle **16,1 Tage** (zuletzt 2026-11-23 14:50)
 
-### Zigarren Herzog (20 Funde, davon 4 historisch)
-- Wochentage: Mo ▂3  Di ▂3  Mi ▁1  Do █10  Fr ▂3  Sa  0  So  0
-- Tageszeit: Nacht  0  Morgen  0  Vormittag ▁1  Mittag ▅7  Nachmittag █11  Abend ▁1
-- Am häufigsten: **Do** (50%), **Nachmittag** (55%)
-
 ### StarkeZigarren (20 Funde, davon 13 historisch)
 - Wochentage: Mo  0  Di ▂2  Mi ▂2  Do █9  Fr ▄5  Sa ▁1  So ▁1
 - Tageszeit: Nacht  0  Morgen ▂2  Vormittag  0  Mittag ▂2  Nachmittag █9  Abend ▆7
 - Am häufigsten: **Do** (45%), **Nachmittag** (45%)
+
+### Zigarren Herzog (20 Funde, davon 4 historisch)
+- Wochentage: Mo ▂3  Di ▂3  Mi ▁1  Do █10  Fr ▂3  Sa  0  So  0
+- Tageszeit: Nacht  0  Morgen  0  Vormittag ▁1  Mittag ▅7  Nachmittag █11  Abend ▁1
+- Am häufigsten: **Do** (50%), **Nachmittag** (55%)
 
 ### Tabacstore (18 Funde, davon 18 historisch)
 - Wochentage: Mo ▅3  Di ▅3  Mi ▃2  Do ▆4  Fr █5  Sa ▂1  So  0
@@ -185,8 +185,8 @@ Am schnellsten vergriffen (typische Zeit von Zugang bis ausverkauft):
 | H. Upmann Half Corona | Cigarrenversand24 | 8 |
 | Hoyo De Monterrey Petit Robusto | Cigarrenversand24 | 7 |
 | Cohiba Siglo I Tubos | Tabak-Kontor Leipzig | 6 |
+| Hoyo de Monterrey Epicure No. 2 | Wolsdorff | 5 |
 | H. Upmann Half Corona | Wolsdorff | 4 |
-| Hoyo de Monterrey Epicure No. 2 | Wolsdorff | 4 |
 | Trinidad Media Luna | Tabak-Kontor Leipzig | 4 |
 | Partagas Mille Fleurs 1'S | Wolsdorff | 4 |
 | Montecristo No. 2 | Cigarrenversand24 | 4 |
