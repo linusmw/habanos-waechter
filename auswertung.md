@@ -55,16 +55,16 @@ Nacht ▁15  Morgen ▃67  Vormittag ▂39  Mittag ▆130  Nachmittag █170  Ab
 - Am häufigsten: **Sa** (67%), **Nachmittag** (42%)
 - Wareneingänge im Schnitt alle **0,0 Tage** (zuletzt 2026-11-28 14:30)
 
-### Zigarrentraum (31 Funde, davon 29 historisch)
-- Wochentage: Mo ▃3  Di █8  Mi ▇7  Do ▅5  Fr ▁1  Sa ▇7  So  0
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▃4  Mittag ▃4  Nachmittag ▇10  Abend █11
-- Am häufigsten: **Di** (26%), **Abend** (35%)
-
 ### Casa Benden (31 Funde, davon 6 historisch)
 - Wochentage: Mo ▅6  Di ▁1  Mi ▆8  Do █10  Fr ▄5  Sa ▁1  So  0
 - Tageszeit: Nacht ▁1  Morgen ▅8  Vormittag ▁2  Mittag ▃4  Nachmittag █12  Abend ▃4
 - Am häufigsten: **Do** (32%), **Nachmittag** (39%)
 - Wareneingänge im Schnitt alle **19,9 Tage** (zuletzt 2026-11-11 15:55)
+
+### Zigarrentraum (31 Funde, davon 29 historisch)
+- Wochentage: Mo ▃3  Di █8  Mi ▇7  Do ▅5  Fr ▁1  Sa ▇7  So  0
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▃4  Mittag ▃4  Nachmittag ▇10  Abend █11
+- Am häufigsten: **Di** (26%), **Abend** (35%)
 
 ### Tabak-Kontor Leipzig (30 Funde, davon 2 historisch)
 - Wochentage: Mo ▁2  Di ▂3  Mi ▁1  Do ▆10  Fr █13  Sa  0  So ▁1
@@ -95,15 +95,15 @@ Nacht ▁15  Morgen ▃67  Vormittag ▂39  Mittag ▆130  Nachmittag █170  Ab
 - Am häufigsten: **Fr** (29%), **Nachmittag** (38%)
 - Wareneingänge im Schnitt alle **16,1 Tage** (zuletzt 2026-11-23 14:50)
 
-### StarkeZigarren (20 Funde, davon 13 historisch)
-- Wochentage: Mo  0  Di ▂2  Mi ▂2  Do █9  Fr ▄5  Sa ▁1  So ▁1
-- Tageszeit: Nacht  0  Morgen ▂2  Vormittag  0  Mittag ▂2  Nachmittag █9  Abend ▆7
-- Am häufigsten: **Do** (45%), **Nachmittag** (45%)
-
 ### Zigarren Herzog (20 Funde, davon 4 historisch)
 - Wochentage: Mo ▂3  Di ▂3  Mi ▁1  Do █10  Fr ▂3  Sa  0  So  0
 - Tageszeit: Nacht  0  Morgen  0  Vormittag ▁1  Mittag ▅7  Nachmittag █11  Abend ▁1
 - Am häufigsten: **Do** (50%), **Nachmittag** (55%)
+
+### StarkeZigarren (20 Funde, davon 13 historisch)
+- Wochentage: Mo  0  Di ▂2  Mi ▂2  Do █9  Fr ▄5  Sa ▁1  So ▁1
+- Tageszeit: Nacht  0  Morgen ▂2  Vormittag  0  Mittag ▂2  Nachmittag █9  Abend ▆7
+- Am häufigsten: **Do** (45%), **Nachmittag** (45%)
 
 ### Tabacstore (18 Funde, davon 18 historisch)
 - Wochentage: Mo ▅3  Di ▅3  Mi ▃2  Do ▆4  Fr █5  Sa ▂1  So  0
@@ -256,11 +256,11 @@ Am häufigsten gefunden:
 
 ## Wann kommen Neuheiten online?
 
-Zeitpunkte, zu denen Shops ein Produkt neu angelegt haben (458 Produkte, 2019-02-11 bis 2026-11-02), laut den Zeitstempeln ihrer Shopsysteme. Sortimentsimporte sind herausgerechnet.
+Zeitpunkte, zu denen Shops ein Produkt neu angelegt haben (467 Produkte, 2019-02-11 bis 2026-11-02), laut den Zeitstempeln ihrer Shopsysteme. Sortimentsimporte sind herausgerechnet.
 
-**Alle Shops:** Mo ▆73  Di ▇83  Mi ▆71  Do █86  Fr █90  Sa ▄47  So ▁8
+**Alle Shops:** Mo ▇82  Di ▇83  Mi ▆71  Do █86  Fr █90  Sa ▄47  So ▁8
 
-Nacht ▁16  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █150  Abend ▃52
+Nacht ▁16  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █153  Abend ▃58
 
 ### Zigarrentraum (174 Neuheiten)
 - Wochentage: Mo ▅29  Di █43  Mi ▅28  Do ▆31  Fr ▅28  Sa ▃14  So  1
@@ -287,13 +287,18 @@ Nacht ▁16  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █150  Abe
 - Tageszeit: Nacht  0  Morgen ▂3  Vormittag █16  Mittag ▂5  Nachmittag ▆11  Abend  0
 - Am häufigsten: **Do** (23%), **Vormittag** (46%)
 
+### Zigarren Herzog (11 Neuheiten)
+- Wochentage: Mo █9  Di  0  Mi  0  Do  0  Fr  0  Sa ▁1  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁1  Vormittag  0  Mittag  0  Nachmittag ▃3  Abend █7
+- Am häufigsten: **Mo** (82%), **Abend** (64%)
+
 ### Wieder online gestellt (Shopify-Shops)
 
 Zeitpunkt, zu dem ein schon bekanntes Produkt zuletzt erneut veröffentlicht wurde, häufig nach einem Ausverkauf.
 
 - **La Galana** (93×): Mo ▂8  Di ▃12  Mi █32  Do ▁6  Fr  1  Sa █34  So  0 · Nacht  0  Morgen  2  Vormittag  1  Mittag ▁8  Nachmittag █46  Abend ▆36
 - **c-cigars** (87×): Mo ▂10  Di ▃17  Mi █42  Do ▁7  Fr ▁4  Sa ▁4  So ▁3 · Nacht  0  Morgen  1  Vormittag  2  Mittag ▂13  Nachmittag ▄23  Abend █48
-- **Zigarren Herzog** (11×): Mo  0  Di ▁1  Mi  0  Do ▄3  Fr ▁1  Sa  0  So █6 · Nacht  0  Morgen  0  Vormittag █6  Mittag ▄3  Nachmittag ▁1  Abend ▁1
+- **Zigarren Herzog** (9×): Mo  0  Di  0  Mi  0  Do ▅3  Fr ▂1  Sa  0  So █5 · Nacht  0  Morgen  0  Vormittag █5  Mittag ▅3  Nachmittag  0  Abend ▂1
 
 Zuletzt neu angelegt:
 
