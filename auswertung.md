@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-01 08:30 (deutsche Zeit) · 244 Zugänge · 314× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-01 10:30 (deutsche Zeit) · 244 Zugänge · 316× ausverkauft
 
 ## Überblick je Shop
 
@@ -10,7 +10,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-01 08:30 (deutsche Zeit) · 244 Zugänge 
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Casa Benden | 9 | 5 | 24 | 2 | 19 Std. |
 | Cigarrenversand24 | 20 | 4 | 26 | 2 | 16 Std. |
-| Pipe House | 21 | 2 | 12 | 3 | 4 Std. |
+| Pipe House | 21 | 2 | 13 | 3 | 4 Std. |
 | Nobbis Tabakwelt | 18 | 1 | 26 | 3 | 26 Std. |
 | Zigarren Herzog | 12 | 4 | 19 | 0 | 7,1 Tage |
 | c-cigars | 11 | 0 | 29 | 2 | 3,6 Tage |
@@ -18,7 +18,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-01 08:30 (deutsche Zeit) · 244 Zugänge 
 | zigarre.de | 9 | 0 | 9 | 0 | 40 Std. |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
 | Dominique London | 0 | 5 | 0 | 1 | – |
-| Noblego | 1 | 4 | 15 | 1 | 7,0 Tage |
+| Noblego | 1 | 4 | 16 | 1 | 7,0 Tage |
 | Zigarrentraum | 2 | 0 | 4 | 0 | 7,0 Tage |
 | Dalay Zigarren | 0 | 0 | 6 | 0 | – |
 | Tabacstore | 0 | 0 | 1 | 0 | – |
@@ -55,16 +55,16 @@ Nacht ▁15  Morgen ▃68  Vormittag ▂39  Mittag ▆130  Nachmittag █170  Ab
 - Am häufigsten: **Sa** (67%), **Nachmittag** (42%)
 - Wareneingänge im Schnitt alle **0,0 Tage** (zuletzt 2026-11-28 14:30)
 
+### Zigarrentraum (31 Funde, davon 29 historisch)
+- Wochentage: Mo ▃3  Di █8  Mi ▇7  Do ▅5  Fr ▁1  Sa ▇7  So  0
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▃4  Mittag ▃4  Nachmittag ▇10  Abend █11
+- Am häufigsten: **Di** (26%), **Abend** (35%)
+
 ### Casa Benden (31 Funde, davon 6 historisch)
 - Wochentage: Mo ▅6  Di ▁1  Mi ▆8  Do █10  Fr ▄5  Sa ▁1  So  0
 - Tageszeit: Nacht ▁1  Morgen ▅8  Vormittag ▁2  Mittag ▃4  Nachmittag █12  Abend ▃4
 - Am häufigsten: **Do** (32%), **Nachmittag** (39%)
 - Wareneingänge im Schnitt alle **19,9 Tage** (zuletzt 2026-11-11 15:55)
-
-### Zigarrentraum (31 Funde, davon 29 historisch)
-- Wochentage: Mo ▃3  Di █8  Mi ▇7  Do ▅5  Fr ▁1  Sa ▇7  So  0
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▃4  Mittag ▃4  Nachmittag ▇10  Abend █11
-- Am häufigsten: **Di** (26%), **Abend** (35%)
 
 ### Tabak-Kontor Leipzig (30 Funde, davon 2 historisch)
 - Wochentage: Mo ▁2  Di ▂3  Mi ▁1  Do ▆10  Fr █13  Sa  0  So ▁1
@@ -72,16 +72,16 @@ Nacht ▁15  Morgen ▃68  Vormittag ▂39  Mittag ▆130  Nachmittag █170  Ab
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
 
+### Dalay Zigarren (29 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
+- Am häufigsten: **Di** (24%), **Abend** (45%)
+
 ### Cigarrenversand24 (29 Funde, davon 5 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi ▄5  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag █11  Nachmittag ▄5  Abend ▁2
 - Am häufigsten: **Di** (34%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
-
-### Dalay Zigarren (29 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (24%), **Abend** (45%)
 
 ### Nobbis Tabakwelt (26 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di █10  Mi ▇9  Do  0  Fr ▃4  Sa ▂2  So  0
