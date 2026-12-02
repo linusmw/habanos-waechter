@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-01 18:45 (deutsche Zeit) · 247 Zugänge · 318× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-02 04:30 (deutsche Zeit) · 250 Zugänge · 318× ausverkauft
 
 ## Überblick je Shop
 
@@ -16,8 +16,8 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-01 18:45 (deutsche Zeit) · 247 Zugänge 
 | c-cigars | 11 | 0 | 30 | 2 | 3,6 Tage |
 | La Galana | 9 | 0 | 15 | 2 | 13 Std. |
 | zigarre.de | 9 | 0 | 9 | 0 | 40 Std. |
+| Dominique London | 0 | 8 | 0 | 2 | – |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
-| Dominique London | 0 | 5 | 0 | 1 | – |
 | Noblego | 1 | 4 | 16 | 1 | 7,0 Tage |
 | Zigarrentraum | 2 | 0 | 4 | 0 | 7,0 Tage |
 | Dalay Zigarren | 0 | 0 | 6 | 0 | – |
@@ -28,9 +28,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-01 18:45 (deutsche Zeit) · 247 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▄63  Di ▅79  Mi ▄66  Do ▆111  Fr █139  Sa ▃53  So ▁9
+**Alle Shops:** Mo ▄63  Di ▅79  Mi ▄69  Do ▆111  Fr █139  Sa ▃53  So ▁9
 
-Nacht ▁15  Morgen ▃68  Vormittag ▂40  Mittag ▆132  Nachmittag █170  Abend ▄95
+Nacht ▁18  Morgen ▃68  Vormittag ▂40  Mittag ▆132  Nachmittag █170  Abend ▄95
 
 ### Wolsdorff (71 Funde, davon 10 historisch)
 - Wochentage: Mo ▂13  Di  0  Mi  1  Do ▁6  Fr █50  Sa  1  So  0
@@ -44,16 +44,21 @@ Nacht ▁15  Morgen ▃68  Vormittag ▂40  Mittag ▆132  Nachmittag █170  Ab
 - Tageszeit: Nacht  0  Morgen █14  Vormittag ▇12  Mittag ▅8  Nachmittag ▆10  Abend ▃6
 - Am häufigsten: **Fr** (36%), **Morgen** (28%)
 
+### Brinkmann Finest (34 Funde, davon 34 historisch)
+- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
+- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
+- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
+
 ### Pipe House (34 Funde, davon 10 historisch)
 - Wochentage: Mo  1  Di ▂6  Mi  1  Do  1  Fr ▁2  Sa █22  So  1
 - Tageszeit: Nacht ▁1  Morgen ▁1  Vormittag ▁1  Mittag ▇13  Nachmittag █14  Abend ▂4
 - Am häufigsten: **Sa** (65%), **Nachmittag** (41%)
 - Wareneingänge im Schnitt alle **0,0 Tage** (zuletzt 2026-11-28 14:30)
 
-### Brinkmann Finest (34 Funde, davon 34 historisch)
-- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
-- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
-- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
+### Zigarrentraum (31 Funde, davon 29 historisch)
+- Wochentage: Mo ▃3  Di █8  Mi ▇7  Do ▅5  Fr ▁1  Sa ▇7  So  0
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▃4  Mittag ▃4  Nachmittag ▇10  Abend █11
+- Am häufigsten: **Di** (26%), **Abend** (35%)
 
 ### Casa Benden (31 Funde, davon 6 historisch)
 - Wochentage: Mo ▅6  Di ▁1  Mi ▆8  Do █10  Fr ▄5  Sa ▁1  So  0
@@ -61,27 +66,22 @@ Nacht ▁15  Morgen ▃68  Vormittag ▂40  Mittag ▆132  Nachmittag █170  Ab
 - Am häufigsten: **Do** (32%), **Nachmittag** (39%)
 - Wareneingänge im Schnitt alle **19,9 Tage** (zuletzt 2026-11-11 15:55)
 
-### Zigarrentraum (31 Funde, davon 29 historisch)
-- Wochentage: Mo ▃3  Di █8  Mi ▇7  Do ▅5  Fr ▁1  Sa ▇7  So  0
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▃4  Mittag ▃4  Nachmittag ▇10  Abend █11
-- Am häufigsten: **Di** (26%), **Abend** (35%)
-
 ### Tabak-Kontor Leipzig (30 Funde, davon 2 historisch)
 - Wochentage: Mo ▁2  Di ▂3  Mi ▁1  Do ▆10  Fr █13  Sa  0  So ▁1
 - Tageszeit: Nacht ▂3  Morgen ▆9  Vormittag  0  Mittag ▁2  Nachmittag █13  Abend ▂3
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
 
+### Dalay Zigarren (29 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
+- Am häufigsten: **Di** (24%), **Abend** (45%)
+
 ### Cigarrenversand24 (29 Funde, davon 5 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi ▄5  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag █11  Nachmittag ▄5  Abend ▁2
 - Am häufigsten: **Di** (34%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
-
-### Dalay Zigarren (29 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (24%), **Abend** (45%)
 
 ### Nobbis Tabakwelt (26 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di █10  Mi ▇9  Do  0  Fr ▃4  Sa ▂2  So  0
@@ -126,15 +126,16 @@ Nacht ▁15  Morgen ▃68  Vormittag ▂40  Mittag ▆132  Nachmittag █170  Ab
 - Am häufigsten: **Di** (60%), **Abend** (60%)
 - Wareneingänge im Schnitt alle **0,0 Tage** (zuletzt 2026-11-24 19:50)
 
+### Dominique London (8 Funde)
+- Wochentage: Mo  0  Di  0  Mi █3  Do ▃1  Fr ▃1  Sa █3  So  0
+- Tageszeit: Nacht █7  Morgen ▁1  Vormittag  0  Mittag  0  Nachmittag  0  Abend  0
+- Am häufigsten: **Sa** (38%), **Nacht** (88%)
+- Wareneingänge im Schnitt alle **39,0 Tage** (zuletzt 2026-12-02 04:30)
+
 ### Paul Bugge (6 Funde, davon 6 historisch)
 - Wochentage: Mo █2  Di  0  Mi  0  Do ▄1  Fr █2  Sa ▄1  So  0
 - Tageszeit: Nacht  0  Morgen  0  Vormittag  0  Mittag  0  Nachmittag █4  Abend ▄2
 - Am häufigsten: **Fr** (33%), **Nachmittag** (67%)
-
-### Dominique London (5 Funde)
-- Wochentage: Mo  0  Di  0  Mi  0  Do ▃1  Fr ▃1  Sa █3  So  0
-- Tageszeit: Nacht █4  Morgen ▂1  Vormittag  0  Mittag  0  Nachmittag  0  Abend  0
-- Am häufigsten: **Sa** (60%), **Nacht** (80%)
 
 ## Letzte Wareneingänge
 
@@ -142,6 +143,7 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 
 | Zeit | Shop | Artikel | Beispiele |
 |---|---|---:|---|
+| Mi 2026-12-02 04:30 | Dominique London | 3 | Guantanamera Cristales - Pack Of 5 Cigars, Guantanamera Decimos Cello - Pack Of 10 Cigarillos, Montecristo Joyitas - Box Of 25 Cigars |
 | Sa 2026-11-28 14:30 | Pipe House | 6 | Cohiba Medio Siglo, H.Upmann Epicures, Partagas Serie D No. 6 … |
 | Sa 2026-11-28 14:01 | Pipe House | 3 | Fonseca KDT Cadetes, Partagas Serie D No. 5, Quintero Brevas |
 | Sa 2026-11-28 13:30 | Pipe House | 7 | Cuaba Divinos, El Rey Del Mundo Demi Tasse, Hoyo de Monterrey Petit Robustos … |
@@ -156,7 +158,6 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 | Sa 2026-11-07 12:45 | c-cigars | 4 | Guantanamera Cristales, Guantanamera Seleccion, Partagas Club Zigarillos … |
 | Fr 2026-11-06 13:00 | Wolsdorff | 7 | H. Upmann Half Corona, Hoyo de Monterrey Petit Robusto, Juan Lopez Sel. No 1 1'S … |
 | Do 2026-11-05 17:50 | StarkeZigarren | 6 | Cohiba Mini, Guantanamera Mini, Montecristo Short … |
-| Mi 2026-11-04 13:30 | Nobbis Tabakwelt | 5 | Cuaba Divinos, Hoyo De Monterrey Epicure No. 2, Partagás Aliados … |
 
 ## Wie schnell ist die Ware wieder weg?
 
