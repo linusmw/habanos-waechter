@@ -78,16 +78,16 @@ Nacht ▁18  Morgen ▄79  Vormittag ▂40  Mittag ▆132  Nachmittag █170  Ab
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
 
+### Dalay Zigarren (29 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
+- Am häufigsten: **Di** (24%), **Abend** (45%)
+
 ### Cigarrenversand24 (29 Funde, davon 5 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi ▄5  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag █11  Nachmittag ▄5  Abend ▁2
 - Am häufigsten: **Di** (34%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
-
-### Dalay Zigarren (29 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (24%), **Abend** (45%)
 
 ### c-cigars (24 Funde, davon 13 historisch)
 - Wochentage: Mo ▅4  Di  0  Mi ▁1  Do █7  Fr █7  Sa ▆5  So  0
@@ -257,20 +257,20 @@ Am häufigsten gefunden:
 
 ## Wann kommen Neuheiten online?
 
-Zeitpunkte, zu denen Shops ein Produkt neu angelegt haben (458 Produkte, 2019-02-11 bis 2026-11-02), laut den Zeitstempeln ihrer Shopsysteme. Sortimentsimporte sind herausgerechnet.
+Zeitpunkte, zu denen Shops ein Produkt neu angelegt haben (459 Produkte, 2019-02-11 bis 2026-11-02), laut den Zeitstempeln ihrer Shopsysteme. Sortimentsimporte sind herausgerechnet.
 
-**Alle Shops:** Mo ▆73  Di ▇83  Mi ▆71  Do █86  Fr █90  Sa ▄47  So ▁8
+**Alle Shops:** Mo ▆73  Di ▇84  Mi ▆71  Do █86  Fr █90  Sa ▄47  So ▁8
 
-Nacht ▁16  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █150  Abend ▃52
+Nacht ▁16  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █150  Abend ▃53
 
 ### Zigarrentraum (174 Neuheiten)
 - Wochentage: Mo ▅29  Di █43  Mi ▅28  Do ▆31  Fr ▅28  Sa ▃14  So  1
 - Tageszeit: Nacht  0  Morgen ▇49  Vormittag ▆37  Mittag ▄29  Nachmittag █53  Abend ▁6
 - Am häufigsten: **Di** (25%), **Nachmittag** (30%)
 
-### Nobbis Tabakwelt (132 Neuheiten)
-- Wochentage: Mo ▇28  Di ▃12  Mi ▅18  Do █29  Fr █30  Sa ▃11  So ▁4
-- Tageszeit: Nacht ▄15  Morgen █33  Vormittag ▆24  Mittag ▄16  Nachmittag ▇30  Abend ▃14
+### Nobbis Tabakwelt (133 Neuheiten)
+- Wochentage: Mo ▇28  Di ▃13  Mi ▅18  Do █29  Fr █30  Sa ▃11  So ▁4
+- Tageszeit: Nacht ▄15  Morgen █33  Vormittag ▆24  Mittag ▄16  Nachmittag ▇30  Abend ▄15
 - Am häufigsten: **Fr** (23%), **Morgen** (25%)
 
 ### La Galana (70 Neuheiten)
@@ -294,7 +294,7 @@ Zeitpunkt, zu dem ein schon bekanntes Produkt zuletzt erneut veröffentlicht wur
 
 - **La Galana** (93×): Mo ▂8  Di ▃12  Mi █32  Do ▁6  Fr  1  Sa █34  So  0 · Nacht  0  Morgen  2  Vormittag  1  Mittag ▁8  Nachmittag █46  Abend ▆36
 - **c-cigars** (87×): Mo ▂10  Di ▃17  Mi █42  Do ▁7  Fr ▁4  Sa ▁4  So ▁3 · Nacht  0  Morgen  1  Vormittag  2  Mittag ▂13  Nachmittag ▄23  Abend █48
-- **Zigarren Herzog** (12×): Mo  0  Di ▃2  Mi  0  Do ▆4  Fr ▂1  Sa  0  So █5 · Nacht  0  Morgen  0  Vormittag █5  Mittag █5  Nachmittag ▂1  Abend ▂1
+- **Zigarren Herzog** (13×): Mo  0  Di ▃2  Mi  0  Do █5  Fr ▂1  Sa  0  So █5 · Nacht  0  Morgen  0  Vormittag █5  Mittag █5  Nachmittag ▂1  Abend ▃2
 
 Zuletzt neu angelegt:
 
