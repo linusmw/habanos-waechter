@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-04 11:05 (deutsche Zeit) · 265 Zugänge · 326× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-04 11:40 (deutsche Zeit) · 265 Zugänge · 326× ausverkauft
 
 ## Überblick je Shop
 
