@@ -1,12 +1,12 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-04 16:30 (deutsche Zeit) · 277 Zugänge · 329× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-04 17:30 (deutsche Zeit) · 277 Zugänge · 331× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 72 | 1 | 68 | 8 | 9 Std. |
+| Wolsdorff | 72 | 1 | 69 | 8 | 9 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Casa Benden | 9 | 5 | 24 | 2 | 19 Std. |
 | Nobbis Tabakwelt | 23 | 2 | 27 | 3 | 24 Std. |
@@ -14,7 +14,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-04 16:30 (deutsche Zeit) · 277 Zugänge 
 | Pipe House | 22 | 2 | 15 | 3 | 2,8 Tage |
 | Zigarren Herzog | 17 | 5 | 19 | 0 | 7,1 Tage |
 | c-cigars | 11 | 0 | 31 | 2 | 4,2 Tage |
-| La Galana | 9 | 0 | 18 | 2 | 2,9 Tage |
+| La Galana | 9 | 0 | 19 | 2 | 2,9 Tage |
 | zigarre.de | 9 | 0 | 9 | 0 | 40 Std. |
 | Dominique London | 0 | 8 | 0 | 2 | – |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
@@ -78,16 +78,16 @@ Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇144  Nachmittag █170  Ab
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
 
-### Dalay Zigarren (29 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (24%), **Abend** (45%)
-
 ### Cigarrenversand24 (29 Funde, davon 5 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi ▄5  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag █11  Nachmittag ▄5  Abend ▁2
 - Am häufigsten: **Di** (34%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
+
+### Dalay Zigarren (29 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
+- Am häufigsten: **Di** (24%), **Abend** (45%)
 
 ### Zigarren Herzog (26 Funde, davon 4 historisch)
 - Wochentage: Mo ▂3  Di ▄5  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
