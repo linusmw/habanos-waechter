@@ -1,12 +1,12 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-04 11:40 (deutsche Zeit) · 265 Zugänge · 326× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-04 13:00 (deutsche Zeit) · 277 Zugänge · 326× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 60 | 1 | 66 | 7 | 9 Std. |
+| Wolsdorff | 72 | 1 | 66 | 8 | 9 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Casa Benden | 9 | 5 | 24 | 2 | 19 Std. |
 | Nobbis Tabakwelt | 23 | 2 | 27 | 3 | 24 Std. |
@@ -28,16 +28,16 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-04 11:40 (deutsche Zeit) · 265 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃63  Di ▄79  Mi ▄74  Do ▆112  Fr █148  Sa ▃53  So  9
+**Alle Shops:** Mo ▃63  Di ▄79  Mi ▄74  Do ▆112  Fr █160  Sa ▃53  So  9
 
-Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▆132  Nachmittag █170  Abend ▅96
+Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇144  Nachmittag █170  Abend ▅96
 
-### Wolsdorff (71 Funde, davon 10 historisch)
-- Wochentage: Mo ▂13  Di  0  Mi  1  Do ▁6  Fr █50  Sa  1  So  0
-- Tageszeit: Nacht  0  Morgen ▃14  Vormittag  2  Mittag █40  Nachmittag ▃14  Abend  1
-- Am häufigsten: **Fr** (70%), **Mittag** (56%)
-- Wareneingänge im Schnitt alle **5,8 Tage** (zuletzt 2026-11-27 13:01)
-- Prognose nächster Wareneingang: **Do 03.12., gegen 13 Uhr**
+### Wolsdorff (83 Funde, davon 10 historisch)
+- Wochentage: Mo ▂13  Di  0  Mi  1  Do ▁6  Fr █62  Sa  1  So  0
+- Tageszeit: Nacht  0  Morgen ▂14  Vormittag  2  Mittag █52  Nachmittag ▂14  Abend  1
+- Am häufigsten: **Fr** (75%), **Mittag** (63%)
+- Wareneingänge im Schnitt alle **6,0 Tage** (zuletzt 2026-12-04 13:00)
+- Prognose nächster Wareneingang: **Do 10.12., gegen 13 Uhr**
 
 ### CIGARWORLD (50 Funde, davon 50 historisch)
 - Wochentage: Mo ▂5  Di ▂4  Mi ▅11  Do ▅12  Fr █18  Sa  0  So  0
@@ -78,16 +78,16 @@ Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▆132  Nachmittag █170  Ab
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
 
-### Dalay Zigarren (29 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (24%), **Abend** (45%)
-
 ### Cigarrenversand24 (29 Funde, davon 5 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi ▄5  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag █11  Nachmittag ▄5  Abend ▁2
 - Am häufigsten: **Di** (34%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
+
+### Dalay Zigarren (29 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
+- Am häufigsten: **Di** (24%), **Abend** (45%)
 
 ### Zigarren Herzog (26 Funde, davon 4 historisch)
 - Wochentage: Mo ▂3  Di ▄5  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
@@ -143,6 +143,7 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 
 | Zeit | Shop | Artikel | Beispiele |
 |---|---|---:|---|
+| Fr 2026-12-04 13:00 | Wolsdorff | 12 | Cohiba Linea 1492 Siglo VI, Cohiba Linea Maduro 5 Genios, Cohiba Wide Short 6’S … |
 | Mi 2026-12-02 09:00 | Zigarrentraum | 5 | El Rey Del Mundo Demi-Tasse, Juan Lopez Selección No.1, Montecristo No.5 … |
 | Mi 2026-12-02 04:30 | Dominique London | 3 | Guantanamera Cristales - Pack Of 5 Cigars, Guantanamera Decimos Cello - Pack Of 10 Cigarillos, Montecristo Joyitas - Box Of 25 Cigars |
 | Sa 2026-11-28 14:30 | Pipe House | 6 | Cohiba Medio Siglo, H.Upmann Epicures, Partagas Serie D No. 6 … |
@@ -157,7 +158,6 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 | Fr 2026-11-13 13:00 | Wolsdorff | 7 | Hoyo de Monterrey Epicure No. 2, Montecristo Edmundo 1'S, Montecristo Petit Edmundo Single 1'S … |
 | Mi 2026-11-11 15:55 | Casa Benden | 4 | Cohiba Year Of The Rabbit Siglo de Oro (2023), Partagas Year Of The Snake Cedros (2025), Romeo y Julieta De Oro … |
 | Sa 2026-11-07 12:45 | c-cigars | 4 | Guantanamera Cristales, Guantanamera Seleccion, Partagas Club Zigarillos … |
-| Fr 2026-11-06 13:00 | Wolsdorff | 7 | H. Upmann Half Corona, Hoyo de Monterrey Petit Robusto, Juan Lopez Sel. No 1 1'S … |
 
 ## Wie schnell ist die Ware wieder weg?
 
@@ -195,8 +195,8 @@ Am schnellsten vergriffen (typische Zeit von Zugang bis ausverkauft):
 | Romeo y Julieta Mille Fleurs 1'S | Wolsdorff | 4 |
 | Guantanamera Cristales | Zigarren Herzog | 3 |
 | Partagas Serie D No. 4 | Wolsdorff | 3 |
+| Romeo y Julieta No 3 AT | Wolsdorff | 3 |
 | Romeo y Julieta Petit Royales 1'S | Wolsdorff | 3 |
-| Hoyo de Monterrey Petit Robusto | Wolsdorff | 3 |
 
 ## Historische Funde
 
