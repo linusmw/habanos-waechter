@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-08 14:55 (deutsche Zeit) · 282 Zugänge · 354× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-08 15:45 (deutsche Zeit) · 283 Zugänge · 354× ausverkauft
 
 ## Überblick je Shop
 
@@ -12,7 +12,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-08 14:55 (deutsche Zeit) · 282 Zugänge 
 | Nobbis Tabakwelt | 23 | 2 | 28 | 3 | 26 Std. |
 | Cigarrenversand24 | 20 | 4 | 26 | 2 | 16 Std. |
 | Pipe House | 22 | 2 | 21 | 3 | 6,2 Tage |
-| Zigarren Herzog | 18 | 5 | 21 | 0 | 7,1 Tage |
+| Zigarren Herzog | 19 | 5 | 21 | 0 | 7,1 Tage |
 | c-cigars | 11 | 0 | 32 | 2 | 4,2 Tage |
 | La Galana | 10 | 0 | 19 | 2 | 2,9 Tage |
 | Zigarrentraum | 9 | 0 | 8 | 1 | 4,2 Tage |
@@ -28,9 +28,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-08 14:55 (deutsche Zeit) · 282 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃65  Di ▄80  Mi ▄74  Do ▆112  Fr █160  Sa ▃55  So  9
+**Alle Shops:** Mo ▃65  Di ▄81  Mi ▄74  Do ▆112  Fr █160  Sa ▃55  So  9
 
-Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █172  Abend ▄96
+Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █173  Abend ▄96
 
 ### Wolsdorff (84 Funde, davon 10 historisch)
 - Wochentage: Mo ▂14  Di  0  Mi  1  Do ▁6  Fr █62  Sa  1  So  0
@@ -89,10 +89,10 @@ Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █172  Ab
 - Am häufigsten: **Di** (34%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
 
-### Zigarren Herzog (27 Funde, davon 4 historisch)
-- Wochentage: Mo ▂3  Di ▄6  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
-- Tageszeit: Nacht  0  Morgen  0  Vormittag ▃4  Mittag ▆9  Nachmittag █12  Abend ▁2
-- Am häufigsten: **Do** (41%), **Nachmittag** (44%)
+### Zigarren Herzog (28 Funde, davon 4 historisch)
+- Wochentage: Mo ▂3  Di ▅7  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
+- Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▆9  Nachmittag █13  Abend ▁2
+- Am häufigsten: **Do** (39%), **Nachmittag** (46%)
 
 ### c-cigars (24 Funde, davon 13 historisch)
 - Wochentage: Mo ▅4  Di  0  Mi ▁1  Do █7  Fr █7  Sa ▆5  So  0
