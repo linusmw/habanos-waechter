@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-08 16:05 (deutsche Zeit) · 284 Zugänge · 354× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-08 17:25 (deutsche Zeit) · 288 Zugänge · 354× ausverkauft
 
 ## Überblick je Shop
 
@@ -13,8 +13,8 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-08 16:05 (deutsche Zeit) · 284 Zugänge 
 | Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
 | Cigarrenversand24 | 20 | 4 | 26 | 2 | 16 Std. |
 | Pipe House | 22 | 2 | 21 | 3 | 6,2 Tage |
+| La Galana | 14 | 0 | 19 | 3 | 2,9 Tage |
 | c-cigars | 11 | 0 | 32 | 2 | 4,2 Tage |
-| La Galana | 10 | 0 | 19 | 2 | 2,9 Tage |
 | Zigarrentraum | 9 | 0 | 8 | 1 | 4,2 Tage |
 | zigarre.de | 9 | 0 | 10 | 0 | 2,3 Tage |
 | Dominique London | 0 | 8 | 0 | 2 | – |
@@ -28,9 +28,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-08 16:05 (deutsche Zeit) · 284 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃65  Di ▄82  Mi ▄74  Do ▆112  Fr █160  Sa ▃55  So  9
+**Alle Shops:** Mo ▃65  Di ▄86  Mi ▄74  Do ▆112  Fr █160  Sa ▃55  So  9
 
-Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █174  Abend ▄96
+Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █178  Abend ▄96
 
 ### Wolsdorff (84 Funde, davon 10 historisch)
 - Wochentage: Mo ▂14  Di  0  Mi  1  Do ▁6  Fr █62  Sa  1  So  0
@@ -49,16 +49,16 @@ Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █174  Ab
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag ▄6  Nachmittag ▇10  Abend █11
 - Am häufigsten: **Mi** (32%), **Abend** (29%)
 
-### Brinkmann Finest (34 Funde, davon 34 historisch)
-- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
-- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
-- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
-
 ### Pipe House (34 Funde, davon 10 historisch)
 - Wochentage: Mo  1  Di ▂6  Mi  1  Do  1  Fr ▁2  Sa █22  So  1
 - Tageszeit: Nacht ▁1  Morgen ▁1  Vormittag ▁1  Mittag ▇13  Nachmittag █14  Abend ▂4
 - Am häufigsten: **Sa** (65%), **Nachmittag** (41%)
 - Wareneingänge im Schnitt alle **0,0 Tage** (zuletzt 2026-11-28 14:30)
+
+### Brinkmann Finest (34 Funde, davon 34 historisch)
+- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
+- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
+- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
 
 ### Nobbis Tabakwelt (32 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di █10  Mi ▇9  Do  0  Fr █10  Sa ▂2  So  0
@@ -78,12 +78,6 @@ Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █174  Ab
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
 
-### Cigarrenversand24 (29 Funde, davon 5 historisch)
-- Wochentage: Mo ▂2  Di █10  Mi ▄5  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
-- Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag █11  Nachmittag ▄5  Abend ▁2
-- Am häufigsten: **Di** (34%), **Mittag** (38%)
-- Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
-
 ### Zigarren Herzog (29 Funde, davon 4 historisch)
 - Wochentage: Mo ▂3  Di ▆8  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
 - Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █14  Abend ▁2
@@ -93,6 +87,12 @@ Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █174  Ab
 - Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
 - Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
 - Am häufigsten: **Di** (24%), **Abend** (45%)
+
+### Cigarrenversand24 (29 Funde, davon 5 historisch)
+- Wochentage: Mo ▂2  Di █10  Mi ▄5  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
+- Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag █11  Nachmittag ▄5  Abend ▁2
+- Am häufigsten: **Di** (34%), **Mittag** (38%)
+- Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
 
 ### c-cigars (24 Funde, davon 13 historisch)
 - Wochentage: Mo ▅4  Di  0  Mi ▁1  Do █7  Fr █7  Sa ▆5  So  0
@@ -115,16 +115,16 @@ Nacht ▁18  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █174  Ab
 - Tageszeit: Nacht ▃3  Morgen  0  Vormittag ▁1  Mittag ▂2  Nachmittag █8  Abend ▂2
 - Am häufigsten: **Di** (25%), **Nachmittag** (50%)
 
+### La Galana (15 Funde, davon 1 historisch)
+- Wochentage: Mo ▂2  Di █10  Mi  0  Do ▂3  Fr  0  Sa  0  So  0
+- Tageszeit: Nacht  0  Morgen  0  Vormittag  0  Mittag  0  Nachmittag █9  Abend ▅6
+- Am häufigsten: **Di** (67%), **Nachmittag** (60%)
+- Wareneingänge im Schnitt alle **7,0 Tage** (zuletzt 2026-12-08 17:25)
+
 ### Noblego (14 Funde, davon 9 historisch)
 - Wochentage: Mo █4  Di █4  Mi ▂1  Do ▆3  Fr ▂1  Sa ▂1  So  0
 - Tageszeit: Nacht  0  Morgen ▁1  Vormittag ▃2  Mittag  0  Nachmittag █6  Abend ▇5
 - Am häufigsten: **Mo** (29%), **Nachmittag** (43%)
-
-### La Galana (11 Funde, davon 1 historisch)
-- Wochentage: Mo ▃2  Di █6  Mi  0  Do ▄3  Fr  0  Sa  0  So  0
-- Tageszeit: Nacht  0  Morgen  0  Vormittag  0  Mittag  0  Nachmittag ▇5  Abend █6
-- Am häufigsten: **Di** (55%), **Abend** (55%)
-- Wareneingänge im Schnitt alle **0,0 Tage** (zuletzt 2026-11-24 19:50)
 
 ### Dominique London (8 Funde)
 - Wochentage: Mo  0  Di  0  Mi █3  Do ▃1  Fr ▃1  Sa █3  So  0
@@ -143,6 +143,7 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 
 | Zeit | Shop | Artikel | Beispiele |
 |---|---|---:|---|
+| Di 2026-12-08 17:25 | La Galana | 4 | Hoyo de Monterrey - Flor Extrafina, José L. Piedra - Cazadores, Montecristo - Edmundo … |
 | Fr 2026-12-04 13:00 | Wolsdorff | 12 | Cohiba Linea 1492 Siglo VI, Cohiba Linea Maduro 5 Genios, Cohiba Wide Short 6’S … |
 | Mi 2026-12-02 09:00 | Zigarrentraum | 5 | El Rey Del Mundo Demi-Tasse, Juan Lopez Selección No.1, Montecristo No.5 … |
 | Mi 2026-12-02 04:30 | Dominique London | 3 | Guantanamera Cristales - Pack Of 5 Cigars, Guantanamera Decimos Cello - Pack Of 10 Cigarillos, Montecristo Joyitas - Box Of 25 Cigars |
@@ -157,7 +158,6 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 | Fr 2026-11-20 13:00 | Wolsdorff | 7 | Juan Lopez Selection No 2 1'S, Montecristo No 2 1'S, Montecristo Open Regata 1'S … |
 | Fr 2026-11-13 13:00 | Wolsdorff | 7 | Hoyo de Monterrey Epicure No. 2, Montecristo Edmundo 1'S, Montecristo Petit Edmundo Single 1'S … |
 | Mi 2026-11-11 15:55 | Casa Benden | 4 | Cohiba Year Of The Rabbit Siglo de Oro (2023), Partagas Year Of The Snake Cedros (2025), Romeo y Julieta De Oro … |
-| Sa 2026-11-07 12:45 | c-cigars | 4 | Guantanamera Cristales, Guantanamera Seleccion, Partagas Club Zigarillos … |
 
 ## Wie schnell ist die Ware wieder weg?
 
