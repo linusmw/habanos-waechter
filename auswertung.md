@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-09 17:30 (deutsche Zeit) · 306 Zugänge · 369× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-09 19:00 (deutsche Zeit) · 306 Zugänge · 370× ausverkauft
 
 ## Überblick je Shop
 
@@ -14,7 +14,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-09 17:30 (deutsche Zeit) · 306 Zugänge 
 | Casa Benden | 9 | 5 | 24 | 2 | 19 Std. |
 | Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
 | La Galana | 14 | 0 | 22 | 3 | 15 Std. |
-| Zigarrentraum | 11 | 0 | 9 | 1 | 4,5 Tage |
+| Zigarrentraum | 11 | 0 | 10 | 1 | 5,1 Tage |
 | c-cigars | 11 | 0 | 32 | 2 | 4,2 Tage |
 | zigarre.de | 9 | 0 | 10 | 0 | 2,3 Tage |
 | Dominique London | 0 | 8 | 0 | 2 | – |
@@ -55,16 +55,16 @@ Nacht ▁20  Morgen ▃79  Vormittag ▂43  Mittag ▆149  Nachmittag █192  Ab
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag ▄6  Nachmittag █12  Abend ▇11
 - Am häufigsten: **Mi** (30%), **Nachmittag** (30%)
 
+### Brinkmann Finest (34 Funde, davon 34 historisch)
+- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
+- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
+- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
+
 ### Nobbis Tabakwelt (34 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr ▇10  Sa ▁2  So  0
 - Tageszeit: Nacht ▁2  Morgen ▆10  Vormittag  0  Mittag █13  Nachmittag ▄6  Abend ▂3
 - Am häufigsten: **Mi** (32%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **2,6 Tage** (zuletzt 2026-11-04 13:30)
-
-### Brinkmann Finest (34 Funde, davon 34 historisch)
-- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
-- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
-- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
 
 ### Cigarrenversand24 (31 Funde, davon 5 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi ▆7  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
