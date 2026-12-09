@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-09 20:30 (deutsche Zeit) · 307 Zugänge · 373× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-09 21:05 (deutsche Zeit) · 307 Zugänge · 376× ausverkauft
 
 ## Überblick je Shop
 
@@ -9,8 +9,8 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-09 20:30 (deutsche Zeit) · 307 Zugänge 
 | Wolsdorff | 73 | 1 | 75 | 8 | 9 Std. |
 | Pipe House | 35 | 2 | 30 | 5 | 7,1 Tage |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
-| Nobbis Tabakwelt | 23 | 4 | 31 | 3 | 24 Std. |
-| Cigarrenversand24 | 22 | 4 | 26 | 2 | 16 Std. |
+| Nobbis Tabakwelt | 23 | 4 | 33 | 3 | 27 Std. |
+| Cigarrenversand24 | 22 | 4 | 27 | 2 | 13 Std. |
 | Casa Benden | 9 | 5 | 24 | 2 | 19 Std. |
 | Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
 | La Galana | 14 | 0 | 22 | 3 | 15 Std. |
@@ -55,16 +55,16 @@ Nacht ▁20  Morgen ▃79  Vormittag ▂43  Mittag ▆149  Nachmittag █192  Ab
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag ▄6  Nachmittag █12  Abend ▇11
 - Am häufigsten: **Mi** (30%), **Nachmittag** (30%)
 
-### Brinkmann Finest (34 Funde, davon 34 historisch)
-- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
-- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
-- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
-
 ### Nobbis Tabakwelt (34 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr ▇10  Sa ▁2  So  0
 - Tageszeit: Nacht ▁2  Morgen ▆10  Vormittag  0  Mittag █13  Nachmittag ▄6  Abend ▂3
 - Am häufigsten: **Mi** (32%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **2,6 Tage** (zuletzt 2026-11-04 13:30)
+
+### Brinkmann Finest (34 Funde, davon 34 historisch)
+- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
+- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
+- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
 
 ### Cigarrenversand24 (31 Funde, davon 5 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi ▆7  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
@@ -166,7 +166,6 @@ Am schnellsten vergriffen (typische Zeit von Zugang bis ausverkauft):
 | Artikel | Shop | weg nach (Median) | beobachtet |
 |---|---|---|---:|
 | Ramon Allones No.3 1’S | Wolsdorff | unter 1 Std. | 1× |
-| Partagás Aliados | Nobbis Tabakwelt | unter 1 Std. | 1× |
 | Ramon Allones Specially Selected | Nobbis Tabakwelt | unter 1 Std. | 1× |
 | Guantanamera Cristales (Restbestand) | Casa Benden | unter 1 Std. | 3× |
 | Jose L. Piedra Zigarren (2 Varianten) | Casa Benden | unter 1 Std. | 1× |
@@ -177,6 +176,7 @@ Am schnellsten vergriffen (typische Zeit von Zugang bis ausverkauft):
 | La Flor de Cano Elegidos 1’S | Wolsdorff | 1 Std. | 1× |
 | Vegueros Mañanitas | Nobbis Tabakwelt | 1 Std. | 1× |
 | Hoyo de Monterrey Epicure No. 2 | Wolsdorff | 2 Std. | 5× |
+| Montecristo No 2 Single 1'S | Wolsdorff | 2 Std. | 2× |
 
 ## Am häufigsten wieder da
 
