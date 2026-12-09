@@ -55,16 +55,16 @@ Nacht ▁20  Morgen ▃79  Vormittag ▂43  Mittag ▆149  Nachmittag █192  Ab
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag ▄6  Nachmittag █12  Abend ▇11
 - Am häufigsten: **Mi** (30%), **Nachmittag** (30%)
 
+### Brinkmann Finest (34 Funde, davon 34 historisch)
+- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
+- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
+- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
+
 ### Nobbis Tabakwelt (34 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr ▇10  Sa ▁2  So  0
 - Tageszeit: Nacht ▁2  Morgen ▆10  Vormittag  0  Mittag █13  Nachmittag ▄6  Abend ▂3
 - Am häufigsten: **Mi** (32%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **2,6 Tage** (zuletzt 2026-11-04 13:30)
-
-### Brinkmann Finest (34 Funde, davon 34 historisch)
-- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
-- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
-- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
 
 ### Cigarrenversand24 (31 Funde, davon 5 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi ▆7  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
@@ -84,15 +84,15 @@ Nacht ▁20  Morgen ▃79  Vormittag ▂43  Mittag ▆149  Nachmittag █192  Ab
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
 
-### Zigarren Herzog (29 Funde, davon 4 historisch)
-- Wochentage: Mo ▂3  Di ▆8  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
-- Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █14  Abend ▁2
-- Am häufigsten: **Do** (38%), **Nachmittag** (48%)
-
 ### Dalay Zigarren (29 Funde, davon 29 historisch)
 - Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
 - Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
 - Am häufigsten: **Di** (24%), **Abend** (45%)
+
+### Zigarren Herzog (29 Funde, davon 4 historisch)
+- Wochentage: Mo ▂3  Di ▆8  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
+- Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █14  Abend ▁2
+- Am häufigsten: **Do** (38%), **Nachmittag** (48%)
 
 ### c-cigars (24 Funde, davon 13 historisch)
 - Wochentage: Mo ▅4  Di  0  Mi ▁1  Do █7  Fr █7  Sa ▆5  So  0
@@ -257,21 +257,21 @@ Am häufigsten gefunden:
 
 ## Wann kommen Neuheiten online?
 
-Zeitpunkte, zu denen Shops ein Produkt neu angelegt haben (459 Produkte, 2019-02-11 bis 2026-11-02), laut den Zeitstempeln ihrer Shopsysteme. Sortimentsimporte sind herausgerechnet.
+Zeitpunkte, zu denen Shops ein Produkt neu angelegt haben (461 Produkte, 2019-02-11 bis 2026-12-09), laut den Zeitstempeln ihrer Shopsysteme. Sortimentsimporte sind herausgerechnet.
 
-**Alle Shops:** Mo ▆73  Di ▇84  Mi ▆71  Do █86  Fr █90  Sa ▄47  So ▁8
+**Alle Shops:** Mo ▆73  Di ▇84  Mi ▆73  Do █86  Fr █90  Sa ▄47  So ▁8
 
-Nacht ▁16  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █150  Abend ▃53
+Nacht ▁18  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █150  Abend ▃53
 
 ### Zigarrentraum (174 Neuheiten)
 - Wochentage: Mo ▅29  Di █43  Mi ▅28  Do ▆31  Fr ▅28  Sa ▃14  So  1
 - Tageszeit: Nacht  0  Morgen ▇49  Vormittag ▆37  Mittag ▄29  Nachmittag █53  Abend ▁6
 - Am häufigsten: **Di** (25%), **Nachmittag** (30%)
 
-### Nobbis Tabakwelt (133 Neuheiten)
-- Wochentage: Mo ▇28  Di ▃13  Mi ▅18  Do █29  Fr █30  Sa ▃11  So ▁4
-- Tageszeit: Nacht ▄15  Morgen █33  Vormittag ▆24  Mittag ▄16  Nachmittag ▇30  Abend ▄15
-- Am häufigsten: **Fr** (23%), **Morgen** (25%)
+### Nobbis Tabakwelt (135 Neuheiten)
+- Wochentage: Mo ▇28  Di ▃13  Mi ▅20  Do █29  Fr █30  Sa ▃11  So ▁4
+- Tageszeit: Nacht ▄17  Morgen █33  Vormittag ▆24  Mittag ▄16  Nachmittag ▇30  Abend ▄15
+- Am häufigsten: **Fr** (22%), **Morgen** (24%)
 
 ### La Galana (70 Neuheiten)
 - Wochentage: Mo ▂5  Di ▅12  Mi ▆14  Do ▄9  Fr █19  Sa ▅11  So  0
@@ -300,6 +300,8 @@ Zuletzt neu angelegt:
 
 | Zeit | Shop | Zigarre |
 |---|---|---|
+| Mi 2026-12-09 05:33 | Nobbis Tabakwelt | Cohiba Esplendidos |
+| Mi 2026-12-09 04:51 | Nobbis Tabakwelt | Cohiba Coronas Especiales |
 | Mo 2026-11-02 17:36 | Pipe House | Ramon Allones Absolutos Edición Limitada 2024 |
 | Fr 2026-10-16 15:14 | Zigarrentraum | Cohiba Maduro 5 Genios |
 | Do 2026-09-17 10:53 | Zigarrentraum | Sancho Panza Belicoso |
@@ -313,8 +315,6 @@ Zuletzt neu angelegt:
 | Di 2026-07-28 20:14 | Nobbis Tabakwelt | Fonseca KDT Cadetes |
 | Sa 2026-06-27 12:05 | Pipe House | Diplomaticos Cancilleres |
 | So 2026-06-07 19:25 | c-cigars | Cohiba Maduro 5 Magicos |
-| Mi 2026-05-27 20:34 | c-cigars | Romeo y Julieta Short Churchill Cosecha Reserva |
-| Do 2026-05-07 14:06 | Zigarrentraum | Diplomáticos Cancilleres |
 
 ---
 *Erzeugt aus `verlauf.csv`, `historie.csv` und `neuheiten.csv`. Zeitpunkte im eigenen Verlauf sind auf etwa 30 Minuten genau (Prüfintervall des Wächters), historische Funde geben den Zeitpunkt der Meldung an.*
