@@ -49,6 +49,12 @@ Nacht ▁20  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █180  Ab
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag ▄6  Nachmittag █12  Abend ▇11
 - Am häufigsten: **Mi** (30%), **Nachmittag** (30%)
 
+### Pipe House (34 Funde, davon 10 historisch)
+- Wochentage: Mo  1  Di ▂6  Mi  1  Do  1  Fr ▁2  Sa █22  So  1
+- Tageszeit: Nacht ▁1  Morgen ▁1  Vormittag ▁1  Mittag ▇13  Nachmittag █14  Abend ▂4
+- Am häufigsten: **Sa** (65%), **Nachmittag** (41%)
+- Wareneingänge im Schnitt alle **0,0 Tage** (zuletzt 2026-11-28 14:30)
+
 ### Nobbis Tabakwelt (34 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr ▇10  Sa ▁2  So  0
 - Tageszeit: Nacht ▁2  Morgen ▆10  Vormittag  0  Mittag █13  Nachmittag ▄6  Abend ▂3
@@ -59,12 +65,6 @@ Nacht ▁20  Morgen ▄79  Vormittag ▂43  Mittag ▇147  Nachmittag █180  Ab
 - Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
 - Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
 - Am häufigsten: **Do** (26%), **Nachmittag** (47%)
-
-### Pipe House (34 Funde, davon 10 historisch)
-- Wochentage: Mo  1  Di ▂6  Mi  1  Do  1  Fr ▁2  Sa █22  So  1
-- Tageszeit: Nacht ▁1  Morgen ▁1  Vormittag ▁1  Mittag ▇13  Nachmittag █14  Abend ▂4
-- Am häufigsten: **Sa** (65%), **Nachmittag** (41%)
-- Wareneingänge im Schnitt alle **0,0 Tage** (zuletzt 2026-11-28 14:30)
 
 ### Casa Benden (31 Funde, davon 6 historisch)
 - Wochentage: Mo ▅6  Di ▁1  Mi ▆8  Do █10  Fr ▄5  Sa ▁1  So  0
