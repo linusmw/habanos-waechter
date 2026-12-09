@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-09 19:30 (deutsche Zeit) · 306 Zugänge · 371× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-09 20:00 (deutsche Zeit) · 306 Zugänge · 373× ausverkauft
 
 ## Überblick je Shop
 
@@ -9,7 +9,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-09 19:30 (deutsche Zeit) · 306 Zugänge 
 | Wolsdorff | 73 | 1 | 75 | 8 | 9 Std. |
 | Pipe House | 34 | 2 | 30 | 5 | 7,1 Tage |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
-| Nobbis Tabakwelt | 23 | 4 | 29 | 3 | 27 Std. |
+| Nobbis Tabakwelt | 23 | 4 | 31 | 3 | 24 Std. |
 | Cigarrenversand24 | 22 | 4 | 26 | 2 | 16 Std. |
 | Casa Benden | 9 | 5 | 24 | 2 | 19 Std. |
 | Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
@@ -66,17 +66,17 @@ Nacht ▁20  Morgen ▃79  Vormittag ▂43  Mittag ▆149  Nachmittag █192  Ab
 - Am häufigsten: **Mi** (32%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **2,6 Tage** (zuletzt 2026-11-04 13:30)
 
-### Cigarrenversand24 (31 Funde, davon 5 historisch)
-- Wochentage: Mo ▂2  Di █10  Mi ▆7  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
-- Tageszeit: Nacht  0  Morgen ▄7  Vormittag ▂4  Mittag █13  Nachmittag ▃5  Abend ▁2
-- Am häufigsten: **Di** (32%), **Mittag** (42%)
-- Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
-
 ### Casa Benden (31 Funde, davon 6 historisch)
 - Wochentage: Mo ▅6  Di ▁1  Mi ▆8  Do █10  Fr ▄5  Sa ▁1  So  0
 - Tageszeit: Nacht ▁1  Morgen ▅8  Vormittag ▁2  Mittag ▃4  Nachmittag █12  Abend ▃4
 - Am häufigsten: **Do** (32%), **Nachmittag** (39%)
 - Wareneingänge im Schnitt alle **19,9 Tage** (zuletzt 2026-11-11 15:55)
+
+### Cigarrenversand24 (31 Funde, davon 5 historisch)
+- Wochentage: Mo ▂2  Di █10  Mi ▆7  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
+- Tageszeit: Nacht  0  Morgen ▄7  Vormittag ▂4  Mittag █13  Nachmittag ▃5  Abend ▁2
+- Am häufigsten: **Di** (32%), **Mittag** (42%)
+- Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
 
 ### Tabak-Kontor Leipzig (30 Funde, davon 2 historisch)
 - Wochentage: Mo ▁2  Di ▂3  Mi ▁1  Do ▆10  Fr █13  Sa  0  So ▁1
