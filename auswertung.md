@@ -1,16 +1,16 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-10 10:50 (deutsche Zeit) · 308 Zugänge · 379× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-10 11:25 (deutsche Zeit) · 317 Zugänge · 380× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 73 | 1 | 75 | 8 | 9 Std. |
+| Wolsdorff | 81 | 1 | 75 | 9 | 9 Std. |
 | Pipe House | 35 | 2 | 30 | 5 | 7,1 Tage |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
+| Casa Benden | 11 | 5 | 26 | 2 | 19 Std. |
 | Nobbis Tabakwelt | 23 | 4 | 33 | 3 | 27 Std. |
-| Casa Benden | 10 | 5 | 25 | 2 | 19 Std. |
 | Cigarrenversand24 | 22 | 4 | 27 | 2 | 13 Std. |
 | Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
 | La Galana | 14 | 0 | 22 | 3 | 15 Std. |
@@ -29,16 +29,16 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-10 10:50 (deutsche Zeit) · 308 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃65  Di ▄88  Mi ▅92  Do ▆112  Fr █160  Sa ▃55  So  9
+**Alle Shops:** Mo ▃65  Di ▄88  Mi ▅92  Do ▆121  Fr █160  Sa ▃55  So  9
 
-Nacht ▁20  Morgen ▃79  Vormittag ▂43  Mittag ▆149  Nachmittag █192  Abend ▄98
+Nacht ▁20  Morgen ▃79  Vormittag ▂52  Mittag ▆149  Nachmittag █192  Abend ▄98
 
-### Wolsdorff (84 Funde, davon 10 historisch)
-- Wochentage: Mo ▂14  Di  0  Mi  1  Do ▁6  Fr █62  Sa  1  So  0
-- Tageszeit: Nacht  0  Morgen ▂14  Vormittag  2  Mittag █53  Nachmittag ▂14  Abend  1
-- Am häufigsten: **Fr** (74%), **Mittag** (63%)
-- Wareneingänge im Schnitt alle **6,0 Tage** (zuletzt 2026-12-04 13:00)
-- Prognose nächster Wareneingang: **Do 10.12., gegen 13 Uhr**
+### Wolsdorff (92 Funde, davon 10 historisch)
+- Wochentage: Mo ▂14  Di  0  Mi  1  Do ▂14  Fr █62  Sa  1  So  0
+- Tageszeit: Nacht  0  Morgen ▂14  Vormittag ▂10  Mittag █53  Nachmittag ▂14  Abend  1
+- Am häufigsten: **Fr** (67%), **Mittag** (58%)
+- Wareneingänge im Schnitt alle **6,0 Tage** (zuletzt 2026-12-10 11:25)
+- Prognose nächster Wareneingang: **Mi 16.12., gegen 13 Uhr**
 
 ### CIGARWORLD (50 Funde, davon 50 historisch)
 - Wochentage: Mo ▂5  Di ▂4  Mi ▅11  Do ▅12  Fr █18  Sa  0  So  0
@@ -56,21 +56,21 @@ Nacht ▁20  Morgen ▃79  Vormittag ▂43  Mittag ▆149  Nachmittag █192  Ab
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag ▄6  Nachmittag █12  Abend ▇11
 - Am häufigsten: **Mi** (30%), **Nachmittag** (30%)
 
+### Brinkmann Finest (34 Funde, davon 34 historisch)
+- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
+- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
+- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
+
 ### Nobbis Tabakwelt (34 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr ▇10  Sa ▁2  So  0
 - Tageszeit: Nacht ▁2  Morgen ▆10  Vormittag  0  Mittag █13  Nachmittag ▄6  Abend ▂3
 - Am häufigsten: **Mi** (32%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **2,6 Tage** (zuletzt 2026-11-04 13:30)
 
-### Brinkmann Finest (34 Funde, davon 34 historisch)
-- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
-- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
-- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
-
-### Casa Benden (32 Funde, davon 6 historisch)
-- Wochentage: Mo ▅6  Di ▁1  Mi ▇9  Do █10  Fr ▄5  Sa ▁1  So  0
-- Tageszeit: Nacht ▁1  Morgen ▅8  Vormittag ▁2  Mittag ▃4  Nachmittag █12  Abend ▃5
-- Am häufigsten: **Do** (31%), **Nachmittag** (38%)
+### Casa Benden (33 Funde, davon 6 historisch)
+- Wochentage: Mo ▄6  Di ▁1  Mi ▇9  Do █11  Fr ▄5  Sa ▁1  So  0
+- Tageszeit: Nacht ▁1  Morgen ▅8  Vormittag ▂3  Mittag ▃4  Nachmittag █12  Abend ▃5
+- Am häufigsten: **Do** (33%), **Nachmittag** (36%)
 - Wareneingänge im Schnitt alle **19,9 Tage** (zuletzt 2026-11-11 15:55)
 
 ### Cigarrenversand24 (31 Funde, davon 5 historisch)
@@ -144,6 +144,7 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 
 | Zeit | Shop | Artikel | Beispiele |
 |---|---|---:|---|
+| Do 2026-12-10 11:25 | Wolsdorff | 8 | Hoyo de Monterrey Petit Robusto, Jose L. Piedra Brevas, Juan Lopez Sel. No 1 1'S … |
 | Mi 2026-12-09 17:30 | Pipe House | 8 | Cohiba Maduro 5 Magicos, Cohiba Robustos, Partagas Shorts … |
 | Mi 2026-12-09 17:01 | Pipe House | 4 | Cuaba Divinos, Montecristo No. 4, Montecristo Petit Edmundos … |
 | Di 2026-12-08 17:25 | La Galana | 4 | Hoyo de Monterrey - Flor Extrafina, José L. Piedra - Cazadores, Montecristo - Edmundo … |
@@ -158,7 +159,6 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 | Di 2026-11-24 19:50 | La Galana | 3 | Hoyo de Monterrey - Flor Extrafina, Montecristo - No. 4, Montecristo - Petit Edmundo |
 | Di 2026-11-24 19:45 | La Galana | 3 | H. Upmann - Half Corona, Romeo y Julieta - Sports Largos, Romeo y Julieta Coronitas en Cedro |
 | Mo 2026-11-23 14:50 | c-cigars | 3 | Guantanamera Cristales, Partagas Club Zigarillos, Trinidad Wide Short |
-| Fr 2026-11-20 13:00 | Wolsdorff | 7 | Juan Lopez Selection No 2 1'S, Montecristo No 2 1'S, Montecristo Open Regata 1'S … |
 
 ## Wie schnell ist die Ware wieder weg?
 
@@ -188,16 +188,16 @@ Am schnellsten vergriffen (typische Zeit von Zugang bis ausverkauft):
 | Hoyo De Monterrey Petit Robusto | Cigarrenversand24 | 8 |
 | Cohiba Siglo I Tubos | Tabak-Kontor Leipzig | 6 |
 | Hoyo de Monterrey Epicure No. 2 | Wolsdorff | 5 |
+| Partagas Mille Fleurs 1'S | Wolsdorff | 5 |
 | H. Upmann Half Corona | Wolsdorff | 4 |
 | Trinidad Media Luna | Tabak-Kontor Leipzig | 4 |
-| Partagas Mille Fleurs 1'S | Wolsdorff | 4 |
+| Hoyo de Monterrey Petit Robusto | Wolsdorff | 4 |
 | Montecristo No. 2 | Cigarrenversand24 | 4 |
 | Guantanamera Décimos | zigarre.de | 4 |
 | Montecristo Joyitas | Zigarren Herzog | 4 |
 | Romeo y Julieta Mille Fleurs 1'S | Wolsdorff | 4 |
-| Guantanamera Cristales | Zigarren Herzog | 3 |
-| Partagas Serie D No. 4 | Wolsdorff | 3 |
-| Romeo y Julieta No 3 AT | Wolsdorff | 3 |
+| Jose L. Piedra Brevas | Wolsdorff | 3 |
+| Montecristo Petit Edmundo Single 1'S | Wolsdorff | 3 |
 
 ## Historische Funde
 
