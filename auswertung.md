@@ -1,12 +1,12 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-10 11:25 (deutsche Zeit) · 317 Zugänge · 380× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-10 12:40 (deutsche Zeit) · 317 Zugänge · 383× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 81 | 1 | 75 | 9 | 9 Std. |
+| Wolsdorff | 81 | 1 | 78 | 9 | 9 Std. |
 | Pipe House | 35 | 2 | 30 | 5 | 7,1 Tage |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Casa Benden | 11 | 5 | 26 | 2 | 19 Std. |
@@ -56,16 +56,16 @@ Nacht ▁20  Morgen ▃79  Vormittag ▂52  Mittag ▆149  Nachmittag █192  Ab
 - Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag ▄6  Nachmittag █12  Abend ▇11
 - Am häufigsten: **Mi** (30%), **Nachmittag** (30%)
 
+### Brinkmann Finest (34 Funde, davon 34 historisch)
+- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
+- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
+- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
+
 ### Nobbis Tabakwelt (34 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr ▇10  Sa ▁2  So  0
 - Tageszeit: Nacht ▁2  Morgen ▆10  Vormittag  0  Mittag █13  Nachmittag ▄6  Abend ▂3
 - Am häufigsten: **Mi** (32%), **Mittag** (38%)
 - Wareneingänge im Schnitt alle **2,6 Tage** (zuletzt 2026-11-04 13:30)
-
-### Brinkmann Finest (34 Funde, davon 34 historisch)
-- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
-- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
-- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
 
 ### Casa Benden (33 Funde, davon 6 historisch)
 - Wochentage: Mo ▄6  Di ▁1  Mi ▇9  Do █11  Fr ▄5  Sa ▁1  So  0
@@ -174,10 +174,10 @@ Am schnellsten vergriffen (typische Zeit von Zugang bis ausverkauft):
 | Montecristo No. 2 | Cigarrenversand24 | unter 1 Std. | 4× |
 | Jose L. Piedra Brevas (Restbestand) | Casa Benden | unter 1 Std. | 1× |
 | Cohiba Robustos 25er Cabinet | Tabak-Kontor Leipzig | 1 Std. | 1× |
+| Romeo y Julieta No 1 Tubos 1'S | Wolsdorff | 1 Std. | 3× |
 | La Flor de Cano Elegidos 1’S | Wolsdorff | 1 Std. | 1× |
+| Romeo y Julieta Short Churchills | Wolsdorff | 1 Std. | 1× |
 | Vegueros Mañanitas | Nobbis Tabakwelt | 1 Std. | 1× |
-| Hoyo de Monterrey Epicure No. 2 | Wolsdorff | 2 Std. | 5× |
-| Montecristo No 2 Single 1'S | Wolsdorff | 2 Std. | 2× |
 
 ## Am häufigsten wieder da
 
