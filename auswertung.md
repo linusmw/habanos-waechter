@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-11 16:01 (deutsche Zeit) · 333 Zugänge · 401× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-11 16:30 (deutsche Zeit) · 335 Zugänge · 401× ausverkauft
 
 ## Überblick je Shop
 
@@ -14,7 +14,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-11 16:01 (deutsche Zeit) · 333 Zugänge 
 | Cigarrenversand24 | 22 | 4 | 27 | 2 | 13 Std. |
 | Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
 | La Galana | 14 | 0 | 24 | 3 | 2,6 Tage |
-| Zigarrentraum | 11 | 0 | 12 | 1 | 4,2 Tage |
+| Zigarrentraum | 13 | 0 | 12 | 1 | 4,2 Tage |
 | c-cigars | 11 | 0 | 32 | 2 | 4,2 Tage |
 | zigarre.de | 9 | 0 | 10 | 0 | 2,3 Tage |
 | Dominique London | 0 | 8 | 0 | 2 | – |
@@ -29,9 +29,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-11 16:01 (deutsche Zeit) · 333 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃65  Di ▄88  Mi ▄92  Do ▆122  Fr █175  Sa ▃55  So  9
+**Alle Shops:** Mo ▃65  Di ▄88  Mi ▄92  Do ▆122  Fr █177  Sa ▂55  So  9
 
-Nacht ▁20  Morgen ▃80  Vormittag ▂52  Mittag ▇163  Nachmittag █192  Abend ▄99
+Nacht ▁20  Morgen ▃80  Vormittag ▂52  Mittag ▇163  Nachmittag █194  Abend ▄99
 
 ### Wolsdorff (105 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  0  Mi  1  Do ▁14  Fr █75  Sa  1  So  0
@@ -50,10 +50,10 @@ Nacht ▁20  Morgen ▃80  Vormittag ▂52  Mittag ▇163  Nachmittag █192  Ab
 - Am häufigsten: **Sa** (46%), **Nachmittag** (54%)
 - Wareneingänge im Schnitt alle **2,8 Tage** (zuletzt 2026-12-09 17:30)
 
-### Zigarrentraum (40 Funde, davon 29 historisch)
-- Wochentage: Mo ▂3  Di ▇10  Mi █12  Do ▃5  Fr ▁1  Sa ▆9  So  0
-- Tageszeit: Nacht  0  Morgen ▅7  Vormittag ▃4  Mittag ▄6  Nachmittag █12  Abend ▇11
-- Am häufigsten: **Mi** (30%), **Nachmittag** (30%)
+### Zigarrentraum (42 Funde, davon 29 historisch)
+- Wochentage: Mo ▂3  Di ▇10  Mi █12  Do ▃5  Fr ▂3  Sa ▆9  So  0
+- Tageszeit: Nacht  0  Morgen ▄7  Vormittag ▂4  Mittag ▃6  Nachmittag █14  Abend ▆11
+- Am häufigsten: **Mi** (29%), **Nachmittag** (33%)
 
 ### Nobbis Tabakwelt (35 Funde, davon 7 historisch)
 - Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr █11  Sa ▁2  So  0
