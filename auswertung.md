@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-11 07:00 (deutsche Zeit) · 319 Zugänge · 392× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-11 08:45 (deutsche Zeit) · 319 Zugänge · 394× ausverkauft
 
 ## Überblick je Shop
 
@@ -13,7 +13,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-11 07:00 (deutsche Zeit) · 319 Zugänge 
 | Casa Benden | 11 | 5 | 26 | 2 | 19 Std. |
 | Cigarrenversand24 | 22 | 4 | 27 | 2 | 13 Std. |
 | Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
-| La Galana | 14 | 0 | 22 | 3 | 15 Std. |
+| La Galana | 14 | 0 | 24 | 3 | 2,6 Tage |
 | Zigarrentraum | 11 | 0 | 12 | 1 | 4,2 Tage |
 | c-cigars | 11 | 0 | 32 | 2 | 4,2 Tage |
 | zigarre.de | 9 | 0 | 10 | 0 | 2,3 Tage |
@@ -85,15 +85,15 @@ Nacht ▁20  Morgen ▃80  Vormittag ▂52  Mittag ▆149  Nachmittag █192  Ab
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
 
-### Dalay Zigarren (29 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (24%), **Abend** (45%)
-
 ### Zigarren Herzog (29 Funde, davon 4 historisch)
 - Wochentage: Mo ▂3  Di ▆8  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
 - Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █14  Abend ▁2
 - Am häufigsten: **Do** (38%), **Nachmittag** (48%)
+
+### Dalay Zigarren (29 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
+- Am häufigsten: **Di** (24%), **Abend** (45%)
 
 ### c-cigars (24 Funde, davon 13 historisch)
 - Wochentage: Mo ▅4  Di  0  Mi ▁1  Do █7  Fr █7  Sa ▆5  So  0
