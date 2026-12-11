@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-11 09:30 (deutsche Zeit) · 319 Zugänge · 396× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-11 12:30 (deutsche Zeit) · 320 Zugänge · 396× ausverkauft
 
 ## Überblick je Shop
 
@@ -20,8 +20,8 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-11 09:30 (deutsche Zeit) · 319 Zugänge 
 | Dominique London | 0 | 8 | 0 | 2 | – |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
 | Noblego | 1 | 4 | 20 | 1 | 7,0 Tage |
+| Dalay Zigarren | 1 | 0 | 6 | 0 | – |
 | Brinkmann Finest | 0 | 0 | 1 | 0 | – |
-| Dalay Zigarren | 0 | 0 | 6 | 0 | – |
 | Tabacstore | 0 | 0 | 1 | 0 | – |
 | Tabakhaus Falkum | 0 | 0 | 2 | 0 | – |
 
@@ -29,9 +29,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-11 09:30 (deutsche Zeit) · 319 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃65  Di ▄88  Mi ▅92  Do ▆122  Fr █161  Sa ▃55  So  9
+**Alle Shops:** Mo ▃65  Di ▄88  Mi ▅92  Do ▆122  Fr █162  Sa ▃55  So  9
 
-Nacht ▁20  Morgen ▃80  Vormittag ▂52  Mittag ▆149  Nachmittag █192  Abend ▄99
+Nacht ▁20  Morgen ▃80  Vormittag ▂52  Mittag ▆150  Nachmittag █192  Abend ▄99
 
 ### Wolsdorff (92 Funde, davon 10 historisch)
 - Wochentage: Mo ▂14  Di  0  Mi  1  Do ▂14  Fr █62  Sa  1  So  0
@@ -85,15 +85,15 @@ Nacht ▁20  Morgen ▃80  Vormittag ▂52  Mittag ▆149  Nachmittag █192  Ab
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
 
+### Dalay Zigarren (30 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▇6  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄7  Nachmittag ▄6  Abend █13
+- Am häufigsten: **Di** (23%), **Abend** (43%)
+
 ### Zigarren Herzog (29 Funde, davon 4 historisch)
 - Wochentage: Mo ▂3  Di ▆8  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
 - Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █14  Abend ▁2
 - Am häufigsten: **Do** (38%), **Nachmittag** (48%)
-
-### Dalay Zigarren (29 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▆5  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄6  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (24%), **Abend** (45%)
 
 ### c-cigars (24 Funde, davon 13 historisch)
 - Wochentage: Mo ▅4  Di  0  Mi ▁1  Do █7  Fr █7  Sa ▆5  So  0
