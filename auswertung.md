@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-12 09:01 (deutsche Zeit) · 335 Zugänge · 403× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-12 11:15 (deutsche Zeit) · 336 Zugänge · 403× ausverkauft
 
 ## Überblick je Shop
 
@@ -8,7 +8,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-12 09:01 (deutsche Zeit) · 335 Zugänge 
 |---|---:|---:|---:|---:|---|
 | Wolsdorff | 94 | 1 | 88 | 10 | 8 Std. |
 | Pipe House | 36 | 2 | 37 | 5 | 5,4 Tage |
-| Nobbis Tabakwelt | 24 | 4 | 33 | 3 | 27 Std. |
+| Nobbis Tabakwelt | 25 | 4 | 33 | 3 | 27 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Casa Benden | 11 | 5 | 26 | 2 | 19 Std. |
 | Cigarrenversand24 | 22 | 4 | 27 | 2 | 13 Std. |
@@ -29,9 +29,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-12 09:01 (deutsche Zeit) · 335 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃65  Di ▄88  Mi ▄92  Do ▆122  Fr █177  Sa ▂55  So  9
+**Alle Shops:** Mo ▃65  Di ▄88  Mi ▄92  Do ▆122  Fr █177  Sa ▃56  So  9
 
-Nacht ▁20  Morgen ▃80  Vormittag ▂52  Mittag ▇163  Nachmittag █194  Abend ▄99
+Nacht ▁20  Morgen ▃80  Vormittag ▂53  Mittag ▇163  Nachmittag █194  Abend ▄99
 
 ### Wolsdorff (105 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  0  Mi  1  Do ▁14  Fr █75  Sa  1  So  0
@@ -55,10 +55,10 @@ Nacht ▁20  Morgen ▃80  Vormittag ▂52  Mittag ▇163  Nachmittag █194  Ab
 - Tageszeit: Nacht  0  Morgen ▄7  Vormittag ▂4  Mittag ▃6  Nachmittag █14  Abend ▆11
 - Am häufigsten: **Mi** (29%), **Nachmittag** (33%)
 
-### Nobbis Tabakwelt (35 Funde, davon 7 historisch)
-- Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr █11  Sa ▁2  So  0
-- Tageszeit: Nacht ▁2  Morgen ▇11  Vormittag  0  Mittag █13  Nachmittag ▄6  Abend ▂3
-- Am häufigsten: **Fr** (31%), **Mittag** (37%)
+### Nobbis Tabakwelt (36 Funde, davon 7 historisch)
+- Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr █11  Sa ▂3  So  0
+- Tageszeit: Nacht ▁2  Morgen ▇11  Vormittag ▁1  Mittag █13  Nachmittag ▄6  Abend ▂3
+- Am häufigsten: **Fr** (31%), **Mittag** (36%)
 - Wareneingänge im Schnitt alle **2,6 Tage** (zuletzt 2026-11-04 13:30)
 
 ### Brinkmann Finest (34 Funde, davon 34 historisch)
