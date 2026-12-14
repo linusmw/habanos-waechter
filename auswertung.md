@@ -1,13 +1,13 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-13 20:30 (deutsche Zeit) · 337 Zugänge · 407× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-14 13:01 (deutsche Zeit) · 340 Zugänge · 408× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
 | Wolsdorff | 94 | 1 | 88 | 10 | 8 Std. |
-| Pipe House | 36 | 2 | 39 | 5 | 3,2 Tage |
+| Pipe House | 39 | 2 | 40 | 6 | 4,3 Tage |
 | Nobbis Tabakwelt | 25 | 4 | 33 | 3 | 27 Std. |
 | Casa Benden | 12 | 5 | 27 | 2 | 19 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
@@ -29,9 +29,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-13 20:30 (deutsche Zeit) · 337 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃65  Di ▄88  Mi ▄92  Do ▆122  Fr █177  Sa ▃56  So  10
+**Alle Shops:** Mo ▃68  Di ▄88  Mi ▄92  Do ▆122  Fr █177  Sa ▃56  So  10
 
-Nacht ▁20  Morgen ▃80  Vormittag ▂53  Mittag ▇163  Nachmittag █194  Abend ▄100
+Nacht ▁20  Morgen ▃80  Vormittag ▂53  Mittag ▇166  Nachmittag █194  Abend ▄100
 
 ### Wolsdorff (105 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  0  Mi  1  Do ▁14  Fr █75  Sa  1  So  0
@@ -39,16 +39,16 @@ Nacht ▁20  Morgen ▃80  Vormittag ▂53  Mittag ▇163  Nachmittag █194  Ab
 - Am häufigsten: **Fr** (71%), **Mittag** (63%)
 - Wareneingänge im Schnitt alle **5,4 Tage** (zuletzt 2026-12-11 13:01)
 
+### Pipe House (51 Funde, davon 10 historisch)
+- Wochentage: Mo ▁4  Di ▂6  Mi ▅14  Do ▁2  Fr ▁2  Sa █22  So  1
+- Tageszeit: Nacht  1  Morgen  1  Vormittag  1  Mittag ▅16  Nachmittag █26  Abend ▂6
+- Am häufigsten: **Sa** (43%), **Nachmittag** (51%)
+- Wareneingänge im Schnitt alle **3,2 Tage** (zuletzt 2026-12-14 13:01)
+
 ### CIGARWORLD (50 Funde, davon 50 historisch)
 - Wochentage: Mo ▂5  Di ▂4  Mi ▅11  Do ▅12  Fr █18  Sa  0  So  0
 - Tageszeit: Nacht  0  Morgen █14  Vormittag ▇12  Mittag ▅8  Nachmittag ▆10  Abend ▃6
 - Am häufigsten: **Fr** (36%), **Morgen** (28%)
-
-### Pipe House (48 Funde, davon 10 historisch)
-- Wochentage: Mo  1  Di ▂6  Mi ▅14  Do ▁2  Fr ▁2  Sa █22  So  1
-- Tageszeit: Nacht  1  Morgen  1  Vormittag  1  Mittag ▄13  Nachmittag █26  Abend ▂6
-- Am häufigsten: **Sa** (46%), **Nachmittag** (54%)
-- Wareneingänge im Schnitt alle **2,8 Tage** (zuletzt 2026-12-09 17:30)
 
 ### Zigarrentraum (42 Funde, davon 29 historisch)
 - Wochentage: Mo ▂3  Di ▇10  Mi █12  Do ▃5  Fr ▂3  Sa ▆9  So  0
@@ -143,6 +143,7 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 
 | Zeit | Shop | Artikel | Beispiele |
 |---|---|---:|---|
+| Mo 2026-12-14 13:01 | Pipe House | 3 | Partagas Serie D No. 6, Romeo Y Julieta Petit Royales, Romeo Y Julieta Sports Largos |
 | Fr 2026-12-11 13:01 | Wolsdorff | 13 | Cohiba Linea 1492 Siglo I, Jose L. Piedra Petit Caballeros, Juan Lopez Selection No 2 1'S … |
 | Do 2026-12-10 11:25 | Wolsdorff | 8 | Hoyo de Monterrey Petit Robusto, Jose L. Piedra Brevas, Juan Lopez Sel. No 1 1'S … |
 | Mi 2026-12-09 17:30 | Pipe House | 8 | Cohiba Maduro 5 Magicos, Cohiba Robustos, Partagas Shorts … |
@@ -157,7 +158,6 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 | Fr 2026-11-27 13:01 | Wolsdorff | 7 | H. Upmann Half Corona, Hoyo de Monterrey Epicure No. 2, Jose L. Piedra Brevas … |
 | Fr 2026-11-27 09:30 | Tabak-Kontor Leipzig | 3 | Cohiba Robustos 25er Cabinet, Cohiba SIGLO DE ORO - AÑO CHINO - YEAR OF THE RABBIT 2023, Cohiba Siglo I Tubos |
 | Di 2026-11-24 19:50 | La Galana | 3 | Hoyo de Monterrey - Flor Extrafina, Montecristo - No. 4, Montecristo - Petit Edmundo |
-| Di 2026-11-24 19:45 | La Galana | 3 | H. Upmann - Half Corona, Romeo y Julieta - Sports Largos, Romeo y Julieta Coronitas en Cedro |
 
 ## Wie schnell ist die Ware wieder weg?
 
