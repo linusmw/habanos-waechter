@@ -61,16 +61,16 @@ Nacht ▁20  Morgen ▃80  Vormittag ▂53  Mittag ▇163  Nachmittag █194  Ab
 - Am häufigsten: **Fr** (31%), **Mittag** (36%)
 - Wareneingänge im Schnitt alle **2,6 Tage** (zuletzt 2026-11-04 13:30)
 
-### Brinkmann Finest (34 Funde, davon 34 historisch)
-- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
-- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
-- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
-
 ### Casa Benden (34 Funde, davon 6 historisch)
 - Wochentage: Mo ▄6  Di ▁1  Mi ▇9  Do █11  Fr ▄5  Sa ▁1  So ▁1
 - Tageszeit: Nacht ▁1  Morgen ▅8  Vormittag ▂3  Mittag ▃4  Nachmittag █12  Abend ▄6
 - Am häufigsten: **Do** (32%), **Nachmittag** (35%)
 - Wareneingänge im Schnitt alle **19,9 Tage** (zuletzt 2026-11-11 15:55)
+
+### Brinkmann Finest (34 Funde, davon 34 historisch)
+- Wochentage: Mo ▃3  Di ▄5  Mi ▄4  Do █9  Fr ▇8  Sa ▃3  So ▂2
+- Tageszeit: Nacht ▁2  Morgen  0  Vormittag ▂3  Mittag ▂5  Nachmittag █16  Abend ▄8
+- Am häufigsten: **Do** (26%), **Nachmittag** (47%)
 
 ### Cigarrenversand24 (31 Funde, davon 5 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi ▆7  Do ▅6  Fr ▃4  Sa ▁1  So ▁1
