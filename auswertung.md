@@ -1,13 +1,13 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-15 11:40 (deutsche Zeit) · 341 Zugänge · 411× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-15 13:40 (deutsche Zeit) · 343 Zugänge · 411× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 94 | 1 | 88 | 10 | 8 Std. |
-| Pipe House | 39 | 2 | 42 | 6 | 5,4 Tage |
+| Wolsdorff | 95 | 1 | 88 | 10 | 8 Std. |
+| Pipe House | 40 | 2 | 42 | 6 | 5,4 Tage |
 | Casa Benden | 13 | 5 | 28 | 2 | 19 Std. |
 | Nobbis Tabakwelt | 25 | 4 | 33 | 3 | 27 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
@@ -29,20 +29,20 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-15 11:40 (deutsche Zeit) · 341 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃68  Di ▄89  Mi ▄92  Do ▆122  Fr █177  Sa ▃56  So  10
+**Alle Shops:** Mo ▃68  Di ▄91  Mi ▄92  Do ▆122  Fr █177  Sa ▃56  So  10
 
-Nacht ▁20  Morgen ▃81  Vormittag ▂53  Mittag ▇166  Nachmittag █194  Abend ▄100
+Nacht ▁20  Morgen ▃81  Vormittag ▂53  Mittag ▇168  Nachmittag █194  Abend ▄100
 
-### Wolsdorff (105 Funde, davon 10 historisch)
-- Wochentage: Mo ▁14  Di  0  Mi  1  Do ▁14  Fr █75  Sa  1  So  0
-- Tageszeit: Nacht  0  Morgen ▂14  Vormittag ▁10  Mittag █66  Nachmittag ▂14  Abend  1
+### Wolsdorff (106 Funde, davon 10 historisch)
+- Wochentage: Mo ▁14  Di  1  Mi  1  Do ▁14  Fr █75  Sa  1  So  0
+- Tageszeit: Nacht  0  Morgen ▂14  Vormittag ▁10  Mittag █67  Nachmittag ▂14  Abend  1
 - Am häufigsten: **Fr** (71%), **Mittag** (63%)
 - Wareneingänge im Schnitt alle **5,4 Tage** (zuletzt 2026-12-11 13:01)
 
-### Pipe House (51 Funde, davon 10 historisch)
-- Wochentage: Mo ▁4  Di ▂6  Mi ▅14  Do ▁2  Fr ▁2  Sa █22  So  1
-- Tageszeit: Nacht  1  Morgen  1  Vormittag  1  Mittag ▅16  Nachmittag █26  Abend ▂6
-- Am häufigsten: **Sa** (43%), **Nachmittag** (51%)
+### Pipe House (52 Funde, davon 10 historisch)
+- Wochentage: Mo ▁4  Di ▃7  Mi ▅14  Do ▁2  Fr ▁2  Sa █22  So  1
+- Tageszeit: Nacht  1  Morgen  1  Vormittag  1  Mittag ▅17  Nachmittag █26  Abend ▂6
+- Am häufigsten: **Sa** (42%), **Nachmittag** (50%)
 - Wareneingänge im Schnitt alle **3,2 Tage** (zuletzt 2026-12-14 13:01)
 
 ### CIGARWORLD (50 Funde, davon 50 historisch)
@@ -78,16 +78,16 @@ Nacht ▁20  Morgen ▃81  Vormittag ▂53  Mittag ▇166  Nachmittag █194  Ab
 - Am häufigsten: **Di** (32%), **Mittag** (42%)
 - Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
 
-### Dalay Zigarren (30 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▇6  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄7  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (23%), **Abend** (43%)
-
 ### Tabak-Kontor Leipzig (30 Funde, davon 2 historisch)
 - Wochentage: Mo ▁2  Di ▂3  Mi ▁1  Do ▆10  Fr █13  Sa  0  So ▁1
 - Tageszeit: Nacht ▂3  Morgen ▆9  Vormittag  0  Mittag ▁2  Nachmittag █13  Abend ▂3
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
+
+### Dalay Zigarren (30 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▇6  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄7  Nachmittag ▄6  Abend █13
+- Am häufigsten: **Di** (23%), **Abend** (43%)
 
 ### Zigarren Herzog (29 Funde, davon 4 historisch)
 - Wochentage: Mo ▂3  Di ▆8  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
