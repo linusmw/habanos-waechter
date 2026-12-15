@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-15 18:05 (deutsche Zeit) · 344 Zugänge · 416× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-16 00:01 (deutsche Zeit) · 344 Zugänge · 417× ausverkauft
 
 ## Überblick je Shop
 
@@ -11,7 +11,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-15 18:05 (deutsche Zeit) · 344 Zugänge 
 | Casa Benden | 13 | 5 | 28 | 2 | 19 Std. |
 | Nobbis Tabakwelt | 25 | 4 | 33 | 3 | 27 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
-| Cigarrenversand24 | 22 | 4 | 27 | 2 | 13 Std. |
+| Cigarrenversand24 | 22 | 4 | 28 | 2 | 16 Std. |
 | Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
 | La Galana | 14 | 0 | 24 | 3 | 2,6 Tage |
 | Zigarrentraum | 13 | 0 | 13 | 1 | 4,5 Tage |
