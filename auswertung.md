@@ -1,13 +1,13 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-16 21:25 (deutsche Zeit) · 345 Zugänge · 422× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-17 13:31 (deutsche Zeit) · 346 Zugänge · 423× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
 | Wolsdorff | 95 | 1 | 92 | 10 | 8 Std. |
-| Pipe House | 41 | 2 | 44 | 6 | 5,8 Tage |
+| Pipe House | 42 | 2 | 45 | 6 | 6,2 Tage |
 | Casa Benden | 13 | 5 | 28 | 2 | 19 Std. |
 | Nobbis Tabakwelt | 25 | 4 | 34 | 3 | 29 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
@@ -29,9 +29,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-16 21:25 (deutsche Zeit) · 345 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃68  Di ▄92  Mi ▄93  Do ▆122  Fr █177  Sa ▃56  So  10
+**Alle Shops:** Mo ▃68  Di ▄92  Mi ▄93  Do ▆123  Fr █177  Sa ▃56  So  10
 
-Nacht ▁20  Morgen ▃81  Vormittag ▂54  Mittag ▇168  Nachmittag █195  Abend ▄100
+Nacht ▁20  Morgen ▃81  Vormittag ▂54  Mittag ▇169  Nachmittag █195  Abend ▄100
 
 ### Wolsdorff (106 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  1  Mi  1  Do ▁14  Fr █75  Sa  1  So  0
@@ -39,10 +39,10 @@ Nacht ▁20  Morgen ▃81  Vormittag ▂54  Mittag ▇168  Nachmittag █195  Ab
 - Am häufigsten: **Fr** (71%), **Mittag** (63%)
 - Wareneingänge im Schnitt alle **5,4 Tage** (zuletzt 2026-12-11 13:01)
 
-### Pipe House (53 Funde, davon 10 historisch)
-- Wochentage: Mo ▁4  Di ▃8  Mi ▅14  Do ▁2  Fr ▁2  Sa █22  So  1
-- Tageszeit: Nacht  1  Morgen  1  Vormittag  1  Mittag ▅17  Nachmittag █27  Abend ▂6
-- Am häufigsten: **Sa** (42%), **Nachmittag** (51%)
+### Pipe House (54 Funde, davon 10 historisch)
+- Wochentage: Mo ▁4  Di ▃8  Mi ▅14  Do ▁3  Fr ▁2  Sa █22  So  1
+- Tageszeit: Nacht  1  Morgen  1  Vormittag  1  Mittag ▅18  Nachmittag █27  Abend ▂6
+- Am häufigsten: **Sa** (41%), **Nachmittag** (50%)
 - Wareneingänge im Schnitt alle **3,2 Tage** (zuletzt 2026-12-14 13:01)
 
 ### CIGARWORLD (50 Funde, davon 50 historisch)
