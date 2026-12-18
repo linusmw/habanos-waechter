@@ -1,12 +1,12 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-18 12:30 (deutsche Zeit) · 368 Zugänge · 431× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-18 13:01 (deutsche Zeit) · 376 Zugänge · 431× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 95 | 1 | 93 | 10 | 9 Std. |
+| Wolsdorff | 103 | 1 | 93 | 11 | 9 Std. |
 | Nobbis Tabakwelt | 43 | 4 | 37 | 7 | 24 Std. |
 | Pipe House | 43 | 2 | 45 | 6 | 6,2 Tage |
 | Casa Benden | 13 | 5 | 28 | 2 | 19 Std. |
@@ -29,15 +29,15 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-18 12:30 (deutsche Zeit) · 368 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃68  Di ▄92  Mi ▄93  Do ▅126  Fr █196  Sa ▂56  So  10
+**Alle Shops:** Mo ▃68  Di ▄92  Mi ▄93  Do ▅126  Fr █204  Sa ▂56  So  10
 
-Nacht ▁20  Morgen ▄99  Vormittag ▂54  Mittag ▇170  Nachmittag █198  Abend ▄100
+Nacht ▁20  Morgen ▄99  Vormittag ▂54  Mittag ▇178  Nachmittag █198  Abend ▄100
 
-### Wolsdorff (106 Funde, davon 10 historisch)
-- Wochentage: Mo ▁14  Di  1  Mi  1  Do ▁14  Fr █75  Sa  1  So  0
-- Tageszeit: Nacht  0  Morgen ▂14  Vormittag ▁10  Mittag █67  Nachmittag ▂14  Abend  1
-- Am häufigsten: **Fr** (71%), **Mittag** (63%)
-- Wareneingänge im Schnitt alle **5,4 Tage** (zuletzt 2026-12-11 13:01)
+### Wolsdorff (114 Funde, davon 10 historisch)
+- Wochentage: Mo ▁14  Di  1  Mi  1  Do ▁14  Fr █83  Sa  1  So  0
+- Tageszeit: Nacht  0  Morgen ▁14  Vormittag ▁10  Mittag █75  Nachmittag ▁14  Abend  1
+- Am häufigsten: **Fr** (73%), **Mittag** (66%)
+- Wareneingänge im Schnitt alle **5,6 Tage** (zuletzt 2026-12-18 13:01)
 
 ### Pipe House (55 Funde, davon 10 historisch)
 - Wochentage: Mo ▁4  Di ▃8  Mi ▅14  Do ▁4  Fr ▁2  Sa █22  So  1
@@ -143,6 +143,7 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 
 | Zeit | Shop | Artikel | Beispiele |
 |---|---|---:|---|
+| Fr 2026-12-18 13:01 | Wolsdorff | 8 | Cohiba Linea 1492 Siglo II, H. Upmann Half Corona, Hoyo de Monterrey Epicure No. 2 … |
 | Fr 2026-12-18 08:00 | Nobbis Tabakwelt | 5 | Montecristo Medias Coronas, Montecristo No. 2, Montecristo No. 3 … |
 | Fr 2026-12-18 07:55 | Nobbis Tabakwelt | 5 | Partagás Mille Fleurs, Partagás Serie D No. 4, Partagás Serie D No. 4 Tubo … |
 | Fr 2026-12-18 07:50 | Nobbis Tabakwelt | 3 | Cohiba Exquisitos, Romeo Y Julieta Short Churchills, Romeo y Julieta Mille Fleurs |
@@ -157,7 +158,6 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 | Mi 2026-12-02 09:00 | Zigarrentraum | 5 | El Rey Del Mundo Demi-Tasse, Juan Lopez Selección No.1, Montecristo No.5 … |
 | Mi 2026-12-02 04:30 | Dominique London | 3 | Guantanamera Cristales - Pack Of 5 Cigars, Guantanamera Decimos Cello - Pack Of 10 Cigarillos, Montecristo Joyitas - Box Of 25 Cigars |
 | Sa 2026-11-28 14:30 | Pipe House | 6 | Cohiba Medio Siglo, H.Upmann Epicures, Partagas Serie D No. 6 … |
-| Sa 2026-11-28 14:01 | Pipe House | 3 | Fonseca KDT Cadetes, Partagas Serie D No. 5, Quintero Brevas |
 
 ## Wie schnell ist die Ware wieder weg?
 
@@ -185,18 +185,18 @@ Am schnellsten vergriffen (typische Zeit von Zugang bis ausverkauft):
 | H. Upmann Half Corona | Cigarrenversand24 | 9 |
 | Cohiba SIGLO DE ORO - AÑO CHINO - YEAR OF THE RABBIT 2023 | Tabak-Kontor Leipzig | 8 |
 | Hoyo De Monterrey Petit Robusto | Cigarrenversand24 | 8 |
+| Hoyo de Monterrey Epicure No. 2 | Wolsdorff | 6 |
 | Partagas Mille Fleurs 1'S | Wolsdorff | 6 |
 | Cohiba Siglo I Tubos | Tabak-Kontor Leipzig | 6 |
-| Hoyo de Monterrey Epicure No. 2 | Wolsdorff | 5 |
-| H. Upmann Half Corona | Wolsdorff | 4 |
+| H. Upmann Half Corona | Wolsdorff | 5 |
+| Romeo y Julieta Mille Fleurs 1'S | Wolsdorff | 5 |
 | Montecristo Petit Edmundo Single 1'S | Wolsdorff | 4 |
 | Trinidad Media Luna | Tabak-Kontor Leipzig | 4 |
 | Partagas Serie D No. 4 | Wolsdorff | 4 |
+| Romeo y Julieta No 3 AT | Wolsdorff | 4 |
 | Hoyo de Monterrey Petit Robusto | Wolsdorff | 4 |
 | Montecristo No. 2 | Cigarrenversand24 | 4 |
 | Guantanamera Décimos | zigarre.de | 4 |
-| Montecristo Joyitas | Zigarren Herzog | 4 |
-| Romeo y Julieta Mille Fleurs 1'S | Wolsdorff | 4 |
 
 ## Historische Funde
 
