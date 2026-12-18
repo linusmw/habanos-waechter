@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-17 23:00 (deutsche Zeit) · 349 Zugänge · 427× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-18 07:55 (deutsche Zeit) · 362 Zugänge · 427× ausverkauft
 
 ## Überblick je Shop
 
@@ -8,8 +8,8 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-17 23:00 (deutsche Zeit) · 349 Zugänge 
 |---|---:|---:|---:|---:|---|
 | Wolsdorff | 95 | 1 | 93 | 10 | 9 Std. |
 | Pipe House | 43 | 2 | 45 | 6 | 6,2 Tage |
+| Nobbis Tabakwelt | 38 | 4 | 34 | 6 | 29 Std. |
 | Casa Benden | 13 | 5 | 28 | 2 | 19 Std. |
-| Nobbis Tabakwelt | 25 | 4 | 34 | 3 | 29 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Cigarrenversand24 | 22 | 4 | 29 | 2 | 18 Std. |
 | Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
@@ -29,9 +29,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-17 23:00 (deutsche Zeit) · 349 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃68  Di ▄92  Mi ▄93  Do ▆126  Fr █177  Sa ▃56  So  10
+**Alle Shops:** Mo ▃68  Di ▄92  Mi ▄93  Do ▅126  Fr █190  Sa ▂56  So  10
 
-Nacht ▁20  Morgen ▃81  Vormittag ▂54  Mittag ▇169  Nachmittag █198  Abend ▄100
+Nacht ▁20  Morgen ▄94  Vormittag ▂54  Mittag ▇169  Nachmittag █198  Abend ▄100
 
 ### Wolsdorff (106 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  1  Mi  1  Do ▁14  Fr █75  Sa  1  So  0
@@ -50,16 +50,16 @@ Nacht ▁20  Morgen ▃81  Vormittag ▂54  Mittag ▇169  Nachmittag █198  Ab
 - Tageszeit: Nacht  0  Morgen █14  Vormittag ▇12  Mittag ▅8  Nachmittag ▆10  Abend ▃6
 - Am häufigsten: **Fr** (36%), **Morgen** (28%)
 
+### Nobbis Tabakwelt (49 Funde, davon 7 historisch)
+- Wochentage: Mo  1  Di ▃10  Mi ▄11  Do  0  Fr █24  Sa ▁3  So  0
+- Tageszeit: Nacht ▁2  Morgen █24  Vormittag  1  Mittag ▄13  Nachmittag ▂6  Abend ▁3
+- Am häufigsten: **Fr** (49%), **Morgen** (49%)
+- Wareneingänge im Schnitt alle **9,8 Tage** (zuletzt 2026-12-18 07:55)
+
 ### Zigarrentraum (44 Funde, davon 29 historisch)
 - Wochentage: Mo ▂3  Di ▇10  Mi █12  Do ▅7  Fr ▂3  Sa ▆9  So  0
 - Tageszeit: Nacht  0  Morgen ▄7  Vormittag ▂4  Mittag ▃6  Nachmittag █16  Abend ▆11
 - Am häufigsten: **Mi** (27%), **Nachmittag** (36%)
-
-### Nobbis Tabakwelt (36 Funde, davon 7 historisch)
-- Wochentage: Mo ▁1  Di ▇10  Mi █11  Do  0  Fr █11  Sa ▂3  So  0
-- Tageszeit: Nacht ▁2  Morgen ▇11  Vormittag ▁1  Mittag █13  Nachmittag ▄6  Abend ▂3
-- Am häufigsten: **Fr** (31%), **Mittag** (36%)
-- Wareneingänge im Schnitt alle **2,6 Tage** (zuletzt 2026-11-04 13:30)
 
 ### Casa Benden (35 Funde, davon 6 historisch)
 - Wochentage: Mo ▄6  Di ▁2  Mi ▇9  Do █11  Fr ▄5  Sa ▁1  So ▁1
@@ -78,16 +78,16 @@ Nacht ▁20  Morgen ▃81  Vormittag ▂54  Mittag ▇169  Nachmittag █198  Ab
 - Am häufigsten: **Di** (32%), **Mittag** (42%)
 - Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
 
+### Dalay Zigarren (30 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▇6  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄7  Nachmittag ▄6  Abend █13
+- Am häufigsten: **Di** (23%), **Abend** (43%)
+
 ### Tabak-Kontor Leipzig (30 Funde, davon 2 historisch)
 - Wochentage: Mo ▁2  Di ▂3  Mi ▁1  Do ▆10  Fr █13  Sa  0  So ▁1
 - Tageszeit: Nacht ▂3  Morgen ▆9  Vormittag  0  Mittag ▁2  Nachmittag █13  Abend ▂3
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
-
-### Dalay Zigarren (30 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▇6  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄7  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (23%), **Abend** (43%)
 
 ### Zigarren Herzog (29 Funde, davon 4 historisch)
 - Wochentage: Mo ▂3  Di ▆8  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
@@ -143,6 +143,9 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 
 | Zeit | Shop | Artikel | Beispiele |
 |---|---|---:|---|
+| Fr 2026-12-18 07:55 | Nobbis Tabakwelt | 5 | Partagás Mille Fleurs, Partagás Serie D No. 4, Partagás Serie D No. 4 Tubo … |
+| Fr 2026-12-18 07:50 | Nobbis Tabakwelt | 3 | Cohiba Exquisitos, Romeo Y Julieta Short Churchills, Romeo y Julieta Mille Fleurs |
+| Fr 2026-12-18 07:45 | Nobbis Tabakwelt | 4 | Cohiba Siglo I, Cohiba Siglo I A/T, Cohiba Siglo II … |
 | Mo 2026-12-14 13:01 | Pipe House | 3 | Partagas Serie D No. 6, Romeo Y Julieta Petit Royales, Romeo Y Julieta Sports Largos |
 | Fr 2026-12-11 13:01 | Wolsdorff | 13 | Cohiba Linea 1492 Siglo I, Jose L. Piedra Petit Caballeros, Juan Lopez Selection No 2 1'S … |
 | Do 2026-12-10 11:25 | Wolsdorff | 8 | Hoyo de Monterrey Petit Robusto, Jose L. Piedra Brevas, Juan Lopez Sel. No 1 1'S … |
@@ -155,9 +158,6 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 | Sa 2026-11-28 14:30 | Pipe House | 6 | Cohiba Medio Siglo, H.Upmann Epicures, Partagas Serie D No. 6 … |
 | Sa 2026-11-28 14:01 | Pipe House | 3 | Fonseca KDT Cadetes, Partagas Serie D No. 5, Quintero Brevas |
 | Sa 2026-11-28 13:30 | Pipe House | 7 | Cuaba Divinos, El Rey Del Mundo Demi Tasse, Hoyo de Monterrey Petit Robustos … |
-| Fr 2026-11-27 13:01 | Wolsdorff | 7 | H. Upmann Half Corona, Hoyo de Monterrey Epicure No. 2, Jose L. Piedra Brevas … |
-| Fr 2026-11-27 09:30 | Tabak-Kontor Leipzig | 3 | Cohiba Robustos 25er Cabinet, Cohiba SIGLO DE ORO - AÑO CHINO - YEAR OF THE RABBIT 2023, Cohiba Siglo I Tubos |
-| Di 2026-11-24 19:50 | La Galana | 3 | Hoyo de Monterrey - Flor Extrafina, Montecristo - No. 4, Montecristo - Petit Edmundo |
 
 ## Wie schnell ist die Ware wieder weg?
 
