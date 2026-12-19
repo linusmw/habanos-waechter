@@ -1,13 +1,13 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-19 16:01 (deutsche Zeit) · 376 Zugänge · 444× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-19 18:01 (deutsche Zeit) · 379 Zugänge · 445× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
 | Wolsdorff | 103 | 1 | 97 | 11 | 8 Std. |
-| Nobbis Tabakwelt | 43 | 4 | 41 | 7 | 24 Std. |
+| Nobbis Tabakwelt | 43 | 4 | 42 | 7 | 26 Std. |
 | Pipe House | 43 | 2 | 49 | 6 | 5,8 Tage |
 | Casa Benden | 13 | 5 | 28 | 2 | 19 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
@@ -20,18 +20,18 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-19 16:01 (deutsche Zeit) · 376 Zugänge 
 | Dominique London | 0 | 8 | 0 | 2 | – |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
 | Noblego | 1 | 4 | 20 | 1 | 7,0 Tage |
+| Tabakhaus Falkum | 3 | 0 | 2 | 1 | – |
 | Dalay Zigarren | 1 | 0 | 6 | 0 | – |
 | Brinkmann Finest | 0 | 0 | 1 | 0 | – |
 | Tabacstore | 0 | 0 | 1 | 0 | – |
-| Tabakhaus Falkum | 0 | 0 | 2 | 0 | – |
 
 ## Wann füllen die Shops nach?
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃68  Di ▄92  Mi ▄93  Do ▅126  Fr █204  Sa ▂56  So  10
+**Alle Shops:** Mo ▃68  Di ▄92  Mi ▄93  Do ▅126  Fr █204  Sa ▂59  So  10
 
-Nacht ▁20  Morgen ▄99  Vormittag ▂54  Mittag ▇178  Nachmittag █198  Abend ▄100
+Nacht ▁20  Morgen ▄99  Vormittag ▂54  Mittag ▇178  Nachmittag █198  Abend ▄103
 
 ### Wolsdorff (114 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  1  Mi  1  Do ▁14  Fr █83  Sa  1  So  0
@@ -137,12 +137,18 @@ Nacht ▁20  Morgen ▄99  Vormittag ▂54  Mittag ▇178  Nachmittag █198  Ab
 - Tageszeit: Nacht  0  Morgen  0  Vormittag  0  Mittag  0  Nachmittag █4  Abend ▄2
 - Am häufigsten: **Fr** (33%), **Nachmittag** (67%)
 
+### Tabakhaus Falkum (5 Funde, davon 2 historisch)
+- Wochentage: Mo  0  Di  0  Mi  0  Do  0  Fr ▂1  Sa █4  So  0
+- Tageszeit: Nacht  0  Morgen ▃1  Vormittag  0  Mittag  0  Nachmittag ▃1  Abend █3
+- Am häufigsten: **Sa** (80%), **Abend** (60%)
+
 ## Letzte Wareneingänge
 
 Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 
 | Zeit | Shop | Artikel | Beispiele |
 |---|---|---:|---|
+| Sa 2026-12-19 18:01 | Tabakhaus Falkum | 3 | Montecristo Joyitas, Rafael Gonzalez Panetelas Extra, Romeo y Julieta Amantes, einzel |
 | Fr 2026-12-18 13:01 | Wolsdorff | 8 | Cohiba Linea 1492 Siglo II, H. Upmann Half Corona, Hoyo de Monterrey Epicure No. 2 … |
 | Fr 2026-12-18 08:00 | Nobbis Tabakwelt | 5 | Montecristo Medias Coronas, Montecristo No. 2, Montecristo No. 3 … |
 | Fr 2026-12-18 07:55 | Nobbis Tabakwelt | 5 | Partagás Mille Fleurs, Partagás Serie D No. 4, Partagás Serie D No. 4 Tubo … |
@@ -157,7 +163,6 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 | Fr 2026-12-04 13:00 | Wolsdorff | 12 | Cohiba Linea 1492 Siglo VI, Cohiba Linea Maduro 5 Genios, Cohiba Wide Short 6’S … |
 | Mi 2026-12-02 09:00 | Zigarrentraum | 5 | El Rey Del Mundo Demi-Tasse, Juan Lopez Selección No.1, Montecristo No.5 … |
 | Mi 2026-12-02 04:30 | Dominique London | 3 | Guantanamera Cristales - Pack Of 5 Cigars, Guantanamera Decimos Cello - Pack Of 10 Cigarillos, Montecristo Joyitas - Box Of 25 Cigars |
-| Sa 2026-11-28 14:30 | Pipe House | 6 | Cohiba Medio Siglo, H.Upmann Epicures, Partagas Serie D No. 6 … |
 
 ## Wie schnell ist die Ware wieder weg?
 
