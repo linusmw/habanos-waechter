@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-19 18:01 (deutsche Zeit) · 379 Zugänge · 445× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-20 00:01 (deutsche Zeit) · 379 Zugänge · 446× ausverkauft
 
 ## Überblick je Shop
 
@@ -20,7 +20,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-19 18:01 (deutsche Zeit) · 379 Zugänge 
 | Dominique London | 0 | 8 | 0 | 2 | – |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
 | Noblego | 1 | 4 | 20 | 1 | 7,0 Tage |
-| Tabakhaus Falkum | 3 | 0 | 2 | 1 | – |
+| Tabakhaus Falkum | 3 | 0 | 3 | 1 | 6 Std. |
 | Dalay Zigarren | 1 | 0 | 6 | 0 | – |
 | Brinkmann Finest | 0 | 0 | 1 | 0 | – |
 | Tabacstore | 0 | 0 | 1 | 0 | – |
