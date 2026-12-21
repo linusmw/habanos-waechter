@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-21 08:30 (deutsche Zeit) · 380 Zugänge · 451× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-21 14:01 (deutsche Zeit) · 380 Zugänge · 453× ausverkauft
 
 ## Überblick je Shop
 
@@ -8,7 +8,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-21 08:30 (deutsche Zeit) · 380 Zugänge 
 |---|---:|---:|---:|---:|---|
 | Wolsdorff | 103 | 1 | 98 | 11 | 8 Std. |
 | Nobbis Tabakwelt | 43 | 4 | 44 | 7 | 26 Std. |
-| Pipe House | 43 | 2 | 50 | 6 | 6,2 Tage |
+| Pipe House | 43 | 2 | 52 | 6 | 6,2 Tage |
 | Casa Benden | 14 | 5 | 29 | 2 | 19 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Cigarrenversand24 | 22 | 4 | 29 | 2 | 18 Std. |
