@@ -125,7 +125,8 @@ schon geprüft und warum sie nicht eingebaut wurden, steht unter „Geprüfte Sh
 2. Filter `is_wanted()`: Zubehör (`ACCESSORY_WORDS`: Feuerzeug, Humidor, Etui, Jar, leer, Buch …,
    außer „mit N Zigarren“ / „5er Metalletui“ / „25er Jar“) und Nicht-Havannas
    (`NON_HABANOS`: VegaFina, Maria Mancini) fliegen bei allen Shops raus.
-3. `plausible()` schützt vor halb geladenen Seiten (Vergleich mit `last_count`); Fehler ändern
+3. `plausible()` schützt vor halb geladenen Seiten (Vergleich mit `last_count`) und vor Umbauten, nach
+   denen plötzlich alles lieferbar aussieht (`MAX_NEW_AVAILABLE`); Fehler ändern
    den Bestand nicht. Nach 6 Fehlläufen in Folge gibt es eine Warnung, dann eine Entwarnung.
    Dazwischen erinnert `failure_reminder()` ab dem Folgetag höchstens einmal täglich (ab 9 Uhr
    deutscher Zeit) gesammelt an alle ausgefallenen Shops (`failure_reminder_day` in `state.json`).
@@ -143,8 +144,8 @@ schon geprüft und warum sie nicht eingebaut wurden, steht unter „Geprüfte Sh
 
 Eine Zeile je Zigarre, `#` = Kommentar. Treffer, wenn **jedes** Wort im Namen vorkommt;
 Groß-/Kleinschreibung und Akzente egal; Wörter ab 3 Buchstaben dürfen Wortanfang sein
-(„Corona“ → „Coronas“); Zahlen exakt; `N°2`/`Nr. 2` → `no 2`; Packungsangaben wie `1'S`, `10er`
-zählen nicht. `-Wort` schließt aus („Montecristo Edmundo -Petit“). „Conno“ deckt beide
+(„Corona“ → „Coronas“); Zahlen exakt; `N°2`/`Nr. 2` → `no 2`; Packungsangaben wie `1'S`, `10er`,
+`1 Stück` zählen nicht. `-Wort` schließt aus („Montecristo Edmundo -Petit“). „Conno“ deckt beide
 Schreibweisen von Connoisseur ab, „A T“ steht für A/T. Stand anzeigen:
 `python waechter.py --wuensche`.
 

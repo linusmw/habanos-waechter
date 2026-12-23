@@ -920,6 +920,21 @@ def test_wish_prefix_negation_and_pack_numbers():
     assert hit("Montecristo N°1") == "Montecristo No 1"
 
 
+def test_pack_size_is_no_format_number():
+    wishes = [("Montecristo No 1", [])]
+    for pack in ("1 Stück", "1-stueck", "1 Stk.", "1er", "1 Zigarre", "1'S"):
+        assert w.wish_for(mk("x", True, "Montecristo No. 2", pack), wishes) is None, pack
+        assert w.wish_for(mk("x", True, "Montecristo No. 1", pack), wishes), pack
+
+
+def test_plausible_rejects_everything_suddenly_available():
+    st = {}
+    w.compare(ZT, st, [mk(str(n), n == 0) for n in range(80)], "t0")
+    assert "plötzlich 79" in w.plausible(ZT, st, [mk(str(n), True) for n in range(80)])
+    assert w.plausible(ZT, st, [mk(str(n), n < 21) for n in range(80)]) is None     # großer Wareneingang
+    assert w.plausible(ZT, {}, [mk(str(n), True) for n in range(80)]) is None        # erster Lauf
+
+
 def test_recheck_fast_shops_stops_before_next_half_hour(monkeypatch):
     from datetime import datetime, timedelta, timezone
     t = [datetime(2026, 10, 25, 12, 4, 30, tzinfo=timezone.utc)]

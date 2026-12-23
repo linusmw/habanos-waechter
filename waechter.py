@@ -1488,9 +1488,18 @@ def carry_over(shop_state: dict, current: list[Item], skipped: list[str]) -> lis
     return kept
 
 
+MAX_NEW_AVAILABLE = 30   # größter echter Wareneingang bis 23.12.2026: 13 Artikel auf einmal
+
+
 def plausible(shop: Shop, shop_state: dict, current: list[Item]) -> str | None:
     """Schutz gegen halb geladene Seiten: Gibt einen Grund zurück, wenn etwas faul ist."""
     known = shop_state.get("items", {})
+    if shop_state.get("initialized") and shop.mode != "nur_neu":
+        # Baut ein Shop um und das Zeichen für "ausverkauft" fehlt, wäre plötzlich alles lieferbar.
+        before = sum(1 for v in known.values() if v.get("available"))
+        newly = sum(1 for i in current if i.available and not known.get(i.key, {}).get("available"))
+        if newly >= MAX_NEW_AVAILABLE and newly > 3 * before:
+            return f"plötzlich {newly} Artikel neu lieferbar (vorher {before}), Seite umgebaut?"
     if shop.mode in ("voll", "nur_neu"):
         if not current:
             return "keine Produkte gefunden"
@@ -1679,8 +1688,9 @@ def load_wishes(path: Path | None = None) -> list[tuple[str, list[str]]]:
 
 def _wish_words(text: str) -> list[str]:
     # "N°2", "Nr. 2", "No.2" -> "no 2"
-    # Packungsangaben wie "1'S" oder "10er" sind keine Formatnummern
-    text = re.sub(r"\b\d+\s*(['’´]\s*s|er)\b", " ", text.replace("º", "o"), flags=re.I)
+    # Packungsangaben wie "1'S", "10er" oder "1 Stück" sind keine Formatnummern
+    text = re.sub(r"\b\d+\s*(['’´]\s*s|er)\b|\b\d+[\s-]*(stück|stueck|stk|zigarren?)\b", " ",
+                  text.replace("º", "o"), flags=re.I)
     return ["no" if w in ("n", "nr", "nro", "num") else w for w in normalize(text).split()]
 
 
