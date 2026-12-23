@@ -38,7 +38,7 @@ kein Entwickler: Antworten auf Deutsch, Technik in einfachen Worten.
 | `bot.json` | Steckbrief für die lokale **Bot-Zentrale** des Nutzers (eigene App außerhalb dieses Repos: `Desktop\05_Hyperfokus & Deepdive\Bot-Zentrale`, Ansicht `static/views/bestand.js`). Enthält Shopnamen (Test prüft Gleichstand mit `SHOPS`), Datendateien, Workflow-Knöpfe. Neuer Shop → auch hier eintragen. Der Wunschlisten-Abgleich der App ist ein JS-Nachbau von `wish_for()` – bei Regeländerungen dort mitziehen |
 | `tests/` | pytest; `conftest.py` leitet `STATE_FILE`, `LOG_FILE`, `WISH_FILE` in ein Temp-Verzeichnis um |
 
-## Die 39 Shops (`SHOPS` in waechter.py)
+## Die 40 Shops (`SHOPS` in waechter.py)
 
 Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält nur Lieferbares
 (fehlt etwas, gilt es als ausverkauft; Neues heißt dann „neu oder wieder da“);
@@ -85,6 +85,7 @@ Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält 
 | rauchlounge | Rauch-Lounge (Heinsberg) | JTL mit eigenem Aufbau, Seiten `_sN`, Vermerk „ausverkauft“ | voll |
 | humidorado | El Humidorado (Garmisch) | Gambio, Kategorie „Verfügbare kubanische Zigarren“; Etikett „NICHT VERFÜGBAR“ geht vor | nur_lieferbar |
 | estacion | Estación Cigars (Groß-Gerau) | JTL NOVA, 28 Markenseiten `…-zigarren-kuba`, Etikett wie bei Dalay | voll |
+| tabakwelt | Tabak Welt (Köln) | Shopware 6, Liste blendet Ausverkauftes aus | nur_lieferbar |
 
 **Bewusst nicht dabei:** Zigarrenschachtel (Cloudflare blockt GitHub; Code auskommentiert),
 Tabak-Kontor Leipzig (`tabakkontor`, seit 28.11.2026 HTTP 403 für GitHub, vom Laptop aus ladbar =
@@ -105,7 +106,8 @@ schon geprüft und warum sie nicht eingebaut wurden, steht unter „Geprüfte Sh
 - **Kein verlässlicher Lagerstand:** Pfeifen Huber (Liste „verfügbare“ passt nicht zu den Produktseiten),
   cigarrenversand.de (Weinig; Schnittstelle meldet alles als vorrätig, die Seite sagt „Nicht verfügbar“),
   tabakpfeife24, humidor-import, der-schnapsstodl.de, peakfein-shop.de.
-- **Zu viele Seiten für zu wenig Ware:** tabakhaus-schneider.com (rund 50 Seiten, alles vergriffen).
+- **Zu viele Seiten für zu wenig Ware:** tabakhaus-schneider.com (rund 50 Seiten), cigarre24.de (keine
+  Kuba-Kategorie, nur Markenseiten); bei beiden war alles vergriffen.
 - **Kaum Havannas:** tabak-boerse24.de (nur Guantanamera), shop-delicado-weinhandel.de (2 Artikel), tabak-nitz.de (leer).
 - **Blockt:** lcdh-bonn.de (Schnittstelle HTTP 403), tabakguru.de (Cloudflare), tabak-vogt.de (robots.txt).
 - **Keine Havannas online:** Veicht, Pfeifen Shop Online (zurzeit leer), Dürninger (Onlineshop

@@ -271,6 +271,12 @@ def _price(el) -> str:
     return re.sub(r"\s*€", " €", t).strip()
 
 
+def first_price(value: str) -> str:
+    """Nur der gültige Preis: '20,95 € Regulärer Preis: 21,60 € (3% gespart)' -> '20,95 €'."""
+    m = re.search(r"(?:ab )?\d[\d.]*,\d{2} €", value)
+    return m.group(0) if m else value
+
+
 def _top_level(elements):
     """Nur äußerste Treffer (verschachtelte Boxen ignorieren)."""
     ids = {id(e) for e in elements}
@@ -364,8 +370,8 @@ def parse_shopware_listing(html: str) -> list[Item]:
                         and clean(notify_button.get_text()).lower() == "benachrichtigen")
                     or "is-out-of-stock" in (box.get("class") or []))
         items.append(Item(key=key, name=name, pack="",
-                          price=_price(box.select_one(".product-price-value")
-                                       or box.select_one(".product-price")), url=url,
+                          price=first_price(_price(box.select_one(".product-price-value")
+                                                   or box.select_one(".product-price"))), url=url,
                           available=not sold_out, group=key))
     return items
 
@@ -1348,6 +1354,10 @@ SHOPS = [
     Shop("rauchlounge", "Rauch-Lounge", "voll", fetch_rauchlounge, BOT_USER_AGENT),
     Shop("humidorado", "El Humidorado", "nur_lieferbar", fetch_humidorado, BOT_USER_AGENT),
     Shop("estacion", "Estación Cigars", "voll", fetch_estacion, BOT_USER_AGENT),
+    # Tabak Welt blendet Ausverkauftes ganz aus der Liste aus
+    Shop("tabakwelt", "Tabak Welt", "nur_lieferbar",
+         make_shopware_fetcher("https://www.tabak-welt.de/zigarren/besondere-zigarren/kubanische-zigarren/"),
+         BOT_USER_AGENT),
 ]
 
 
@@ -1595,6 +1605,7 @@ SHOP_URLS = {
     "rauchlounge": "https://www.rauch-lounge.com/kubanische-zigarren",
     "humidorado": "https://humidorado.de/zigarren/kuba/verfuegbare-kubanische-zigarren/",
     "estacion": "https://estacion-cigars.de/zigarren-kuba",
+    "tabakwelt": "https://www.tabak-welt.de/zigarren/besondere-zigarren/kubanische-zigarren/",
 }
 
 SECTIONS = [  # Reihenfolge, Überschrift in der Nachricht, Kurzform für den Titel

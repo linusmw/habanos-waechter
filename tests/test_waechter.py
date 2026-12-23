@@ -682,6 +682,11 @@ def test_shopware_sold_out_variants():
     assert [i.available for i in there] == [True, True]
 
 
+def test_shopware_sale_price():
+    items = w.parse_shopware_listing(read("tabakwelt_page.html"))
+    assert [(i.name, i.price, i.available) for i in items] == [("Trinidad Short Zigarren", "16,49 €", True)]
+
+
 def test_tabakhaus24_parser():
     base = "https://www.tabakhaus24.de/"
     assert _short(w.parse_tabakhaus24(read("tabakhaus24_page.html"))) == [
