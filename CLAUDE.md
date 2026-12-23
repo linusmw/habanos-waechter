@@ -121,7 +121,8 @@ schon geprüft und warum sie nicht eingebaut wurden, steht unter „Geprüfte Sh
    Die Shops werden **gleichzeitig** gelesen (`PARALLEL_SHOPS = 8` Threads, je Shop eigene
    Sitzung über `fetch_shop()`; Pause zwischen Seiten bleibt je Shop). Gestartet wird in der
    Reihenfolge `shop_order()` (erst `FAST_SHOPS`). Ausgewertet und gemeldet wird jeder Shop im
-   Hauptthread, sobald er fertig ist (Bestand nie aus Threads ändern). Voller Durchgang ~2 Min.
+   Hauptthread, sobald er fertig ist (Bestand nie aus Threads ändern). Voller Durchgang ~3,5 Min.
+   (23.12.2026 vom Laptop gemessen; am längsten braucht Selected Cigars mit rund 3 Min.).
 2. Filter `is_wanted()`: Zubehör (`ACCESSORY_WORDS`: Feuerzeug, Humidor, Etui, Jar, leer, Buch …,
    außer „mit N Zigarren“ / „5er Metalletui“ / „25er Jar“) und Nicht-Havannas
    (`NON_HABANOS`: VegaFina, Maria Mancini) fliegen bei allen Shops raus.
@@ -216,6 +217,9 @@ Commits im Namen des Nutzers:
 - Zigarrentraum: eine mehrtägige Sonderaktion (13.–15.10.2026, jeden Tag eine andere Zigarre)
   ist aus `historie.csv` herausgenommen, weil sie das Muster verfälscht.
 
+- **Nachtausbau (23.12.2026):** 20 neue Shops, Herzog repariert, Tabak-Kontor und habanos-zigarren.com deaktiviert,
+  tägliche Ausfall-Erinnerung. Ob die neuen Shops auch GitHub-Server zulassen, war lokal nicht prüfbar:
+  nach dem ersten Lauf in `state.json` auf `failures`/`last_error` schauen; wer mit 403 antwortet, wird deaktiviert.
 - **Stille Shops geprüft (23.12.2026):** Brinkmann liest richtig (14 von 14 Artikeln, dort ändert sich
   nur selten etwas). Tabacstore liest richtig: Der Filter „sofort verfügbar“ lässt nur dauerhaft
   lieferbare Zigarillos (Club, Mini, Short …) weg, alle lieferbaren Zigarren sind drin. Dalay hatte einen
