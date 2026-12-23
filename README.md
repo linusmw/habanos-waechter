@@ -21,12 +21,11 @@ Prüft jede halbe Stunde (zur vollen und halben Stunde, Takt über cron-job.org)
 - **Tabakfreund**, **Zigarren Sturm**, **Tabak Meier**, **Zigarrenhaus Menrath**, **tabak24**, **No.7 Augsburg**
   und **Humidor Landshut** (Shop-Schnittstelle)
 - **Cigarrencontor Chemnitz** (kleiner Shop, listet nur, was da ist)
-- **Selected Cigars** (La Casa del Habano Düsseldorf, Königsallee), **Zechbauer**, **Tabakhaus24**,
-  **Onlineshop Helgoland**, **Tabak Brucker**, **La Casa del Tabaco**, **Tabak Träber**,
-  **Rauch-Lounge** und **Estación Cigars** (ganze Kuba-Kategorie)
+- **Selected Cigars** (La Casa del Habano Düsseldorf, Königsallee), **Zechbauer**,
+  **Onlineshop Helgoland**, **Tabak Brucker**, **La Casa del Tabaco**
+  und **Tabak Träber** (ganze Kuba-Kategorie)
 - **Tabak Welt** (Kategorie „Kubanische Zigarren“; dort steht nur Lieferbares)
 - **El Humidorado** (Kategorie „Verfügbare kubanische Zigarren“)
-- **Casa del Habano Stuttgart** (erste Seite; dort steht alles Lieferbare)
 - **Cigarrenversand24** (Habanos-Liste plus die vom Shop gepflegte Liste verfügbarer Habanos)
 
 und schickt dir **eine Push-Nachricht pro Shop** aufs Handy (mit allen Zigarren, Packungen und
@@ -165,7 +164,8 @@ python -m pytest -q                   # Tests (pip install pytest)
   Der Parser ist im Code vorhanden, aber deaktiviert.
 - **Tabak-Kontor Leipzig**: Der Shop weist Abrufe von GitHub seit dem 28.11.2026 ab (HTTP 403).
   Der Abruf ist im Code vorhanden, aber deaktiviert.
-
+- **Casa del Habano Stuttgart**, **Tabakhaus24**, **Rauch-Lounge** und **Estación Cigars**: weisen Abrufe von
+  GitHub ab (HTTP 403, Stand 23.12.2026). Der Abruf ist im Code vorhanden, aber deaktiviert.
 - **habanos-zigarren.com**: Der Shop ist geschlossen (Stand 23.12.2026), meldet über seine Schnittstelle
   aber weiter Ware. Der Abruf ist im Code vorhanden, aber deaktiviert.
 

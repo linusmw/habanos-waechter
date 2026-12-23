@@ -38,7 +38,7 @@ kein Entwickler: Antworten auf Deutsch, Technik in einfachen Worten.
 | `bot.json` | Steckbrief für die lokale **Bot-Zentrale** des Nutzers (eigene App außerhalb dieses Repos: `Desktop\05_Hyperfokus & Deepdive\Bot-Zentrale`, Ansicht `static/views/bestand.js`). Enthält Shopnamen (Test prüft Gleichstand mit `SHOPS`), Datendateien, Workflow-Knöpfe. Neuer Shop → auch hier eintragen. Der Wunschlisten-Abgleich der App ist ein JS-Nachbau von `wish_for()` – bei Regeländerungen dort mitziehen |
 | `tests/` | pytest; `conftest.py` leitet `STATE_FILE`, `LOG_FILE`, `WISH_FILE` in ein Temp-Verzeichnis um |
 
-## Die 39 Shops (`SHOPS` in waechter.py)
+## Die 35 Shops (`SHOPS` in waechter.py)
 
 Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält nur Lieferbares
 (fehlt etwas, gilt es als ausverkauft; Neues heißt dann „neu oder wieder da“);
@@ -74,19 +74,18 @@ Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält 
 | menrath | Zigarrenhaus Menrath | WooCommerce Store API, Kategorie-ID 172 | voll |
 | cigarrencontor | Cigarrencontor Chemnitz | WooCommerce Store API ohne Kategorie, Auswahl über `HABANOS_BRANDS`; listet nur Vorhandenes | nur_lieferbar |
 | selectedcigars | Selected Cigars (LCDH Düsseldorf, Königsallee) | Magento, 17 Seiten zu 20 (größere Seiten: Zeitüberschreitung) | voll |
-| lcdhstuttgart | Casa del Habano Stuttgart (= tabacum.de) | Magento, nur Seite 1 (`?p=` untersagt die robots.txt; Lieferbares steht vorn) | nur_lieferbar |
 | zechbauer | Zechbauer München | Shopware 6, `delivery-soldout` | voll |
-| tabakhaus24 | Tabakhaus24 | JTL NOVA mit Lagerstand im Kasten (`status-text`), Seiten `_sN` | voll |
 | helgoland | Onlineshop Helgoland | Shopware 6, Knopf „Benachrichtigen“ = ausverkauft | voll |
 | tabakbrucker | Tabak Brucker | eigenes System, nur „sofort versandbereit“ zählt, nur Herkunftsland Kuba | voll |
 | lacasadetabaco | La Casa del Tabaco | Lightspeed, `?limit=100&format=json`, 2 s Pause laut robots.txt | voll |
 | tabaktraeber | Tabak Träber | modified eCommerce, Herstellerseite „5th Avenue“ (26 Seiten `:.:1:N.html`), nur Kuba-Marken unter `/Zigarren/`; Lieferbares wird auf der Produktseite nachgeprüft (Liste irrt vereinzelt) | voll |
-| rauchlounge | Rauch-Lounge (Heinsberg) | JTL mit eigenem Aufbau, Seiten `_sN`, Vermerk „ausverkauft“ | voll |
 | humidorado | El Humidorado (Garmisch) | Gambio, Kategorie „Verfügbare kubanische Zigarren“; Etikett „NICHT VERFÜGBAR“ geht vor | nur_lieferbar |
-| estacion | Estación Cigars (Groß-Gerau) | JTL NOVA, 28 Markenseiten `…-zigarren-kuba`, Etikett wie bei Dalay | voll |
 | tabakwelt | Tabak Welt (Köln) | Shopware 6, Liste blendet Ausverkauftes aus | nur_lieferbar |
 
 **Bewusst nicht dabei:** Zigarrenschachtel (Cloudflare blockt GitHub; Code auskommentiert),
+Casa del Habano Stuttgart (`lcdhstuttgart`), Tabakhaus24 (`tabakhaus24`), Rauch-Lounge (`rauchlounge`) und
+Estación Cigars (`estacion`): weisen GitHub seit dem ersten Lauf am 23.12.2026 ab (HTTP 403), vom Laptop aus ladbar;
+in `SHOPS` auskommentiert, Code und Tests bleiben,
 Tabak-Kontor Leipzig (`tabakkontor`, seit 28.11.2026 HTTP 403 für GitHub, vom Laptop aus ladbar =
 Sperre, nicht umgehen; in `SHOPS` auskommentiert, `fetch_tabakkontor` und Bestand in `state.json` bleiben),
 habanos-zigarren.com (`habanoszigarren`, Shop geschlossen, Schnittstelle meldet trotzdem Ware; auskommentiert),
@@ -220,6 +219,7 @@ Commits im Namen des Nutzers:
 - **Nachtausbau (23.12.2026):** 20 neue Shops, Herzog repariert, Tabak-Kontor und habanos-zigarren.com deaktiviert,
   tägliche Ausfall-Erinnerung. Ob die neuen Shops auch GitHub-Server zulassen, war lokal nicht prüfbar:
   nach dem ersten Lauf in `state.json` auf `failures`/`last_error` schauen; wer mit 403 antwortet, wird deaktiviert.
+  Ergebnis der ersten beiden Läufe: 16 der 20 gehen, 4 antworten mit 403 und sind wieder deaktiviert.
 - **Stille Shops geprüft (23.12.2026):** Brinkmann liest richtig (14 von 14 Artikeln, dort ändert sich
   nur selten etwas). Tabacstore liest richtig: Der Filter „sofort verfügbar“ lässt nur dauerhaft
   lieferbare Zigarillos (Club, Mini, Short …) weg, alle lieferbaren Zigarren sind drin. Dalay hatte einen

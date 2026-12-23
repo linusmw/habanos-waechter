@@ -1356,18 +1356,22 @@ SHOPS = [
          make_woo_fetcher("https://zigarrenhaus-menrath.com", "172"), BOT_USER_AGENT),
     Shop("cigarrencontor", "Cigarrencontor Chemnitz", "nur_lieferbar", fetch_cigarrencontor, BOT_USER_AGENT),
     Shop("selectedcigars", "Selected Cigars", "voll", fetch_selected_cigars, BOT_USER_AGENT),
-    Shop("lcdhstuttgart", "Casa del Habano Stuttgart", "nur_lieferbar", fetch_lcdh_stuttgart, BOT_USER_AGENT),
+    # Gesperrt für GitHub (HTTP 403, 23.12.2026), Code und Tests bleiben:
+    # Shop("lcdhstuttgart", "Casa del Habano Stuttgart", "nur_lieferbar", fetch_lcdh_stuttgart, BOT_USER_AGENT),
     Shop("zechbauer", "Zechbauer", "voll",
          make_shopware_fetcher("https://www.zechbauer.de/zigarren/kubanisch"), BOT_USER_AGENT),
-    Shop("tabakhaus24", "Tabakhaus24", "voll", fetch_tabakhaus24, BOT_USER_AGENT),
+    # Gesperrt für GitHub (HTTP 403, 23.12.2026), Code und Tests bleiben:
+    # Shop("tabakhaus24", "Tabakhaus24", "voll", fetch_tabakhaus24, BOT_USER_AGENT),
     Shop("helgoland", "Onlineshop Helgoland", "voll",
          make_shopware_fetcher("https://www.onlineshop-helgoland.de/zigarren/habanos/"), BOT_USER_AGENT),
     Shop("tabakbrucker", "Tabak Brucker", "voll", fetch_brucker, BOT_USER_AGENT),
     Shop("lacasadetabaco", "La Casa del Tabaco", "voll", fetch_lacasadetabaco, BOT_USER_AGENT),
     Shop("tabaktraeber", "Tabak Träber", "voll", fetch_traeber, BOT_USER_AGENT),
-    Shop("rauchlounge", "Rauch-Lounge", "voll", fetch_rauchlounge, BOT_USER_AGENT),
+    # Gesperrt für GitHub (HTTP 403, 23.12.2026), Code und Tests bleiben:
+    # Shop("rauchlounge", "Rauch-Lounge", "voll", fetch_rauchlounge, BOT_USER_AGENT),
     Shop("humidorado", "El Humidorado", "nur_lieferbar", fetch_humidorado, BOT_USER_AGENT),
-    Shop("estacion", "Estación Cigars", "voll", fetch_estacion, BOT_USER_AGENT),
+    # Gesperrt für GitHub (HTTP 403, 23.12.2026), Code und Tests bleiben:
+    # Shop("estacion", "Estación Cigars", "voll", fetch_estacion, BOT_USER_AGENT),
     # Tabak Welt blendet Ausverkauftes ganz aus der Liste aus
     Shop("tabakwelt", "Tabak Welt", "nur_lieferbar",
          make_shopware_fetcher("https://www.tabak-welt.de/zigarren/besondere-zigarren/kubanische-zigarren/"),
