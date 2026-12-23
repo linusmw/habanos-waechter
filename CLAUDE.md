@@ -16,7 +16,9 @@ kein Entwickler: Antworten auf Deutsch, Technik in einfachen Worten.
 - **Bot-Schutz nicht umgehen** (Cloudflare usw.). Ein Shop, der blockt, wird ausgelassen.
 - **Keine Herkunftsangaben in `historie.csv`** oder sonst im Repo darüber, woher die
   historischen Fundmeldungen stammen; keine Personennamen oder Nachrichtentexte speichern.
-- Shops schonend abfragen (`PAUSE_BETWEEN_PAGES = 1.5` s, eigener User-Agent).
+- Shops schonend abfragen (`PAUSE_BETWEEN_PAGES = 1.5` s, eigener User-Agent). Neue Shops bekommen
+  `BOT_USER_AGENT` (ehrliche Kennung). Die alten laufen noch mit `USER_AGENT`, das sich als Chrome
+  ausgibt; ob das umgestellt wird, entscheidet der Nutzer. Vor dem Einbau robots.txt prüfen.
 - Die Arbeitsumgebung von Claude erreicht die Shops oft nicht direkt (Proxy). Shop-Seiten
   untersucht man dann im Browser-Fenster der Claude-App; geprüft wird live über einen
   Workflow-Lauf (siehe „Lauf auslösen“).
@@ -36,7 +38,7 @@ kein Entwickler: Antworten auf Deutsch, Technik in einfachen Worten.
 | `bot.json` | Steckbrief für die lokale **Bot-Zentrale** des Nutzers (eigene App außerhalb dieses Repos: `Desktop\05_Hyperfokus & Deepdive\Bot-Zentrale`, Ansicht `static/views/bestand.js`). Enthält Shopnamen (Test prüft Gleichstand mit `SHOPS`), Datendateien, Workflow-Knöpfe. Neuer Shop → auch hier eintragen. Der Wunschlisten-Abgleich der App ist ein JS-Nachbau von `wish_for()` – bei Regeländerungen dort mitziehen |
 | `tests/` | pytest; `conftest.py` leitet `STATE_FILE`, `LOG_FILE`, `WISH_FILE` in ein Temp-Verzeichnis um |
 
-## Die 20 Shops (`SHOPS` in waechter.py)
+## Die 35 Shops (`SHOPS` in waechter.py)
 
 Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält nur Lieferbares
 (fehlt etwas, gilt es als ausverkauft; Neues heißt dann „neu oder wieder da“);
@@ -64,6 +66,21 @@ Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält 
 | paulbugge | Paul Bugge | eigenes System, `?page=N`, Punkt `forestgreen` = lieferbar, `red` = nicht | voll |
 | cigarrenversand24 | Cigarrenversand24 | OXID: „Habanos-Specialist“-Liste + handgepflegte Liste „Unsere VERFÜGBAREN Habanos“, zusammengeführt über `anid` | voll |
 | herzog ⚡ | Zigarren Herzog | Shopify, Kollektion `kubanische-zigarren` (hieß bis 08.12.2026 `kuba`), Marke aus `vendor` voranstellen | voll |
+| tabakfreund | Tabakfreund | WooCommerce Store API, Kategorie-ID 42 | voll |
+| tabak24 | tabak24 (Tabaklounge Frankfurt) | Shopify; „lieferbar“ heißt hier bestellbar, der Shop ordert teils erst beim Importeur | voll |
+| no7 | No.7 Augsburg | Shopify, Kollektion `kuba` | voll |
+| humidorlandshut | Humidor Landshut | Shopify, Kollektion `kuba` | voll |
+| zigarrensturm | Zigarren Sturm | WooCommerce Store API, Kategorie-ID 229954 | voll |
+| tabakmeier | Tabak Meier | WooCommerce Store API, Kategorie-ID 45 | voll |
+| menrath | Zigarrenhaus Menrath | WooCommerce Store API, Kategorie-ID 172 | voll |
+| cigarrencontor | Cigarrencontor Chemnitz | WooCommerce Store API ohne Kategorie, Auswahl über `HABANOS_BRANDS`; listet nur Vorhandenes | nur_lieferbar |
+| selectedcigars | Selected Cigars (LCDH Düsseldorf, Königsallee) | Magento, 17 Seiten zu 20 (größere Seiten: Zeitüberschreitung) | voll |
+| lcdhstuttgart | Casa del Habano Stuttgart (= tabacum.de) | Magento, nur Seite 1 (`?p=` untersagt die robots.txt; Lieferbares steht vorn) | nur_lieferbar |
+| zechbauer | Zechbauer München | Shopware 6, `delivery-soldout` | voll |
+| tabakhaus24 | Tabakhaus24 | JTL NOVA mit Lagerstand im Kasten (`status-text`), Seiten `_sN` | voll |
+| helgoland | Onlineshop Helgoland | Shopware 6, Knopf „Benachrichtigen“ = ausverkauft | voll |
+| tabakbrucker | Tabak Brucker | eigenes System, nur „sofort versandbereit“ zählt, nur Herkunftsland Kuba | voll |
+| lacasadetabaco | La Casa del Tabaco | Lightspeed, `?limit=100&format=json`, 2 s Pause laut robots.txt | voll |
 
 **Bewusst nicht dabei:** Zigarrenschachtel (Cloudflare blockt GitHub; Code auskommentiert),
 Tabak-Kontor Leipzig (`tabakkontor`, seit 28.11.2026 HTTP 403 für GitHub, vom Laptop aus ladbar =
@@ -73,10 +90,21 @@ CIGARWORLD (gleiche Firma und gleiches Lager wie Casa Benden → doppelte Meldun
 
 Neuen Shop hinzufügen: `parse_…` + `fetch_…` (oder vorhandene Fabriken wie
 `make_shopify_fetcher`, `make_woo_fetcher`, `make_jtl_fetcher`), Eintrag in `SHOPS` und
-`SHOP_URLS` (Klickziel der Nachricht), Fixture + Test, README-Liste. Kandidaten, die noch
-offen sind: Pfeifen Huber, Tabak Träber, Cigarren Schum, Tabak Brucker, onlineshop-helgoland,
-La Casa del Habano Hamburg (Duske & Duske), Die TabakGalerie, Cigarrencontor, Zigarrenwelt,
-Rauchr, Veicht, Dürninger. Vorher prüfen, ob Havannas mit Lagerstand online stehen.
+`SHOP_URLS` (Klickziel der Nachricht), Fixture + Test, README-Liste. Welche Händler am 23.12.2026
+schon geprüft und warum sie nicht eingebaut wurden, steht unter „Geprüfte Shops ohne Einbau“. Vorher prüfen, ob Havannas mit Lagerstand online stehen.
+
+### Geprüfte Shops ohne Einbau (23.12.2026)
+
+- **Gleiche Firma, gleiches Lager:** zigarrenwelt.de und rauchr.de (Tabac Benden = Casa Benden), cigarmaxx.de
+  (Solid Taste = Noblego), la-casa-del-habano-koblenz.de (Pipe House), la-casa-del-habano.com
+  (Peter Heinrichs), tabacum.de (= Casa del Habano Stuttgart).
+- **Kein verlässlicher Lagerstand:** Pfeifen Huber (Liste „verfügbare“ passt nicht zu den Produktseiten),
+  cigarrenversand.de (Weinig; Schnittstelle meldet alles als vorrätig, die Seite sagt „Nicht verfügbar“),
+  tabakpfeife24, humidor-import, der-schnapsstodl.de.
+- **Blockt:** lcdh-bonn.de (Schnittstelle HTTP 403), tabakguru.de (Cloudflare), tabak-vogt.de (robots.txt).
+- **Keine Havannas online:** Tabak Träber, Veicht, Pfeifen Shop Online (zurzeit leer), Dürninger (Onlineshop
+  eingestellt), Schneiderwind (Kategorie abgeschaltet), Cigarren Schum (Umbau), Duske & Duske (nicht erreichbar).
+- **Zurückgestellt:** zigarrenschmiede.com, thecigarsmoker.com, ludwig-tabakwaren.de.
 
 ## Ablauf eines Laufs
 

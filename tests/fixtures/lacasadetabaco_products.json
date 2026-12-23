@@ -1,0 +1,88 @@
+{
+ "collection": {
+  "count": 190,
+  "products": {
+   "110106239": {
+    "id": 110106239,
+    "brand": {
+     "id": 4037444,
+     "image": 339268328,
+     "url": "brands/cohiba",
+     "title": "Cohiba ",
+     "count": 27,
+     "feat": true
+    },
+    "ean": "",
+    "sku": "",
+    "price": {
+     "price": 22.9,
+     "price_incl": 22.9,
+     "price_excl": 19.2437,
+     "price_old": 0,
+     "price_old_incl": 0,
+     "price_old_excl": 0
+    },
+    "available": false,
+    "unit": false,
+    "url": "cohiba-club.html",
+    "title": "Cohiba Club",
+    "fulltitle": "Cohiba  Cohiba Club",
+    "variant": "20 Stück"
+   },
+   "110834945": {
+    "id": 110834945,
+    "brand": {
+     "id": 4043089,
+     "image": 409533797,
+     "url": "brands/punch",
+     "title": "Punch",
+     "count": 7,
+     "feat": false
+    },
+    "ean": "",
+    "sku": "",
+    "price": {
+     "price": 9.2,
+     "price_incl": 9.2,
+     "price_excl": 7.7311,
+     "price_old": 0,
+     "price_old_incl": 0,
+     "price_old_excl": 0
+    },
+    "available": false,
+    "unit": false,
+    "url": "punch-cigarillos-mini.html",
+    "title": "Mini",
+    "fulltitle": "Punch Mini",
+    "variant": "1 Stück"
+   },
+   "129470276": {
+    "id": 129470276,
+    "brand": {
+     "id": 4385163,
+     "image": 389988331,
+     "url": "brands/romeo-y-julieta-linea-de-oro",
+     "title": "Romeo y Julieta Linea de Oro ",
+     "count": 3,
+     "feat": false
+    },
+    "ean": "",
+    "sku": "",
+    "price": {
+     "price": 63,
+     "price_incl": 63,
+     "price_excl": 52.9412,
+     "price_old": 0,
+     "price_old_incl": 0,
+     "price_old_excl": 0
+    },
+    "available": true,
+    "unit": false,
+    "url": "dianas.html",
+    "title": "Dianas",
+    "fulltitle": "Romeo y Julieta Linea de Oro  Dianas",
+    "variant": "1 Stück / einzeln"
+   }
+  }
+ }
+}

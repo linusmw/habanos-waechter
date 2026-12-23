@@ -646,6 +646,114 @@ def test_dalay_incomplete_list_is_error(monkeypatch):
         w.fetch_dalay(None)
 
 
+def _short(items):
+    return [(i.key, i.name, i.price, i.available) for i in items]
+
+
+def test_magento_grid_parser():
+    items, total = w.parse_magento_grid(read("selectedcigars_page.html"))
+    assert total == 323
+    assert _short(items) == [("433", "Montecristo - Petit No.2", "ab 15,20 €", False)]
+    items, _ = w.parse_magento_grid(read("selectedcigars_cutter.html"))     # lieferbare Ware
+    assert [i.available for i in items] == [True]
+    items, _ = w.parse_magento_grid(read("lcdhstuttgart_page.html"))
+    assert _short(items) == [("4766", "Romeo y Julieta Linea de Oro Dianas", "ab 63,00 €", True),
+                             ("1653", "Bolivar Royal Coronas", "ab 18,00 €", False)]
+
+
+def test_lcdh_stuttgart_returns_only_available(monkeypatch):
+    urls = []
+    monkeypatch.setattr(w, "get", lambda s, url, allow_404=False: urls.append(url) or read("lcdhstuttgart_page.html"))
+    assert [i.key for i in w.fetch_lcdh_stuttgart(None)] == ["4766"]
+    assert urls == ["https://www.casadelhabano-stuttgart.de/zigarren.html"]     # kein Blättern
+    monkeypatch.setattr(w, "get", lambda s, url, allow_404=False: "<html></html>")
+    with pytest.raises(w.FetchError):
+        w.fetch_lcdh_stuttgart(None)
+
+
+def test_shopware_sold_out_variants():
+    out = [i for f in ("zechbauer_page.html", "helgoland_page.html")
+           for i in w.parse_shopware_listing(read(f))]
+    assert [(i.name, i.price, i.available) for i in out] == [
+        ("Vegas Robaina Famosos", "ab 13,70 €", False),
+        ("Montecristo Linea 1935 Maltes 20er", "1.125,20 €", False)]       # ohne Streichpreis
+    there = [i for f in ("zechbauer_nicaragua.html", "helgoland_nicaragua.html")
+             for i in w.parse_shopware_listing(read(f))]
+    assert [i.available for i in there] == [True, True]
+
+
+def test_tabakhaus24_parser():
+    base = "https://www.tabakhaus24.de/"
+    assert _short(w.parse_tabakhaus24(read("tabakhaus24_page.html"))) == [
+        (base + "Cohiba-Behike-52", "Cohiba Behike 52", "ab 120,00 €", False),
+        (base + "Cohiba-Siglo-de-Oro-Ano-Chino_2", "Cohiba Siglo de Oro (Año Chino)", "ab 240,00 €", True)]
+
+
+def test_brucker_parser():
+    # Die eingeblendete Werbung (Villiger, Deutschland) fehlt mit Absicht
+    assert _short(w.parse_brucker(read("tabakbrucker_page.html"))) == [
+        ("316377", "Trinidad Coloniales Zigarre", "48,50 €", True),
+        ("316548", "Montecristo Edmundo Zigarre", "26,30 €", False),
+        ("310369", "Cohiba White Mini Zigarillos 20 Stk.", "18,90 €", False)]
+
+
+def test_lightspeed_parser_and_paging(monkeypatch):
+    data = json.loads(read("lacasadetabaco_products.json"))
+    items, total = w.parse_lightspeed(data, "https://www.lacasadetabaco.de")
+    assert total == 190
+    got = {i.name: (i.available, i.price) for i in items}
+    assert got["Cohiba Club"] == (False, "22,90 €")
+    assert got["Romeo y Julieta Linea de Oro Dianas"] == (True, "63,00 €")
+    assert "Punch Mini" in got                                # Marke wird vorangestellt
+    monkeypatch.setattr(w.time, "sleep", lambda s: None)
+    monkeypatch.setattr(w, "get_json", lambda s, url, timeout=30: (data, {}))
+    with pytest.raises(w.FetchError):                          # 190 gemeldet, viel weniger gelesen
+        w.fetch_lacasadetabaco(None)
+
+
+def test_cigarrencontor_keeps_only_habanos(monkeypatch):
+    def product(n, name):
+        return {"id": n, "name": name, "permalink": "u", "is_in_stock": True, "variations": [],
+                "prices": {"price": "17000", "currency_minor_unit": 2}}
+    urls = []
+
+    def fake_get_json(session, url, timeout=30):
+        urls.append(url)
+        return [product(1, "COHIBA SIGLO I    5er Schachtel"),
+                product(2, "DON THOMAS rothschild Nicaragua 10er Bundle"),
+                product(3, "ROMEO y JULIETA  nobles LINEA DE ORO  20er Kiste")], {"X-WP-Total": "3"}
+
+    monkeypatch.setattr(w, "get_json", fake_get_json)
+    assert [i.name for i in w.fetch_cigarrencontor(None)] == [
+        "COHIBA SIGLO I 5er Schachtel", "ROMEO y JULIETA nobles LINEA DE ORO 20er Kiste"]
+    assert "category" not in urls[0]
+
+
+def test_new_shops_use_honest_user_agent(monkeypatch):
+    seen = []
+    shop = w.Shop("x", "X", "voll", lambda s: seen.append(s.headers["User-Agent"]) or [], w.BOT_USER_AGENT)
+    w.fetch_shop(shop)
+    assert seen == [w.BOT_USER_AGENT] and "Chrome" not in w.BOT_USER_AGENT
+    ids = [s.id for s in w.SHOPS]
+    new = w.SHOPS[ids.index("herzog") + 1:]
+    assert len(new) >= 15 and all(s.user_agent == w.BOT_USER_AGENT for s in new)
+
+
+def test_invisible_characters_removed():
+    assert w.text("\ufeff\ufeffRomeo y\u200b Julieta Mini") == "Romeo y Julieta Mini"
+
+
+def test_first_run_of_new_shop_is_silent(monkeypatch):
+    """Ein neuer Shop meldet beim ersten Lauf nichts, auch wenn vieles lieferbar ist."""
+    sent = []
+    monkeypatch.setattr(w, "SHOPS", [w.Shop("neu", "Neu", m, lambda s: [mk("a", True), mk("b", False)])
+                                     for m in ("voll",)])
+    monkeypatch.setattr(w, "push", lambda *a, **kw: sent.append(a) or True)
+    w.run()
+    w.run()
+    assert sent == [] and not w.LOG_FILE.exists()
+
+
 def test_paulbugge_parser():
     items = w.parse_paulbugge(read("paulbugge_page.html"))
     assert [(i.name, i.pack, i.price, i.available) for i in items] == [

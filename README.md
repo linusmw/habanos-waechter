@@ -19,6 +19,12 @@ Prüft jede halbe Stunde (zur vollen und halben Stunde, Takt über cron-job.org)
 - **Zigarren Herzog** (Shop-Schnittstelle, jede Packungsgröße einzeln)
 - **Pipe House** und **Nobbis Tabakwelt** (Shop-Schnittstelle, bei Pipe House jede Packungsgröße einzeln)
 - **Paul Bugge** (ganze Kuba-Kategorie)
+- **Tabakfreund**, **Zigarren Sturm**, **Tabak Meier**, **Zigarrenhaus Menrath**, **tabak24**, **No.7 Augsburg**
+  und **Humidor Landshut** (Shop-Schnittstelle)
+- **Cigarrencontor Chemnitz** (kleiner Shop, listet nur, was da ist)
+- **Selected Cigars** (La Casa del Habano Düsseldorf, Königsallee), **Zechbauer**, **Tabakhaus24**,
+  **Onlineshop Helgoland**, **Tabak Brucker** und **La Casa del Tabaco** (ganze Kuba-Kategorie)
+- **Casa del Habano Stuttgart** (erste Seite; dort steht alles Lieferbare)
 - **Cigarrenversand24** (Habanos-Liste plus die vom Shop gepflegte Liste verfügbarer Habanos)
 
 und schickt dir **eine Push-Nachricht pro Shop** aufs Handy (mit allen Zigarren, Packungen und

@@ -55,6 +55,8 @@ USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 )
+# Ehrliche Kennung für alle Shops, die ab dem 23.12.2026 dazukamen (Shop.user_agent)
+BOT_USER_AGENT = "bestands-waechter/1.0 (automatischer Lagerstand-Abruf, privat)"
 PAUSE_BETWEEN_PAGES = 1.5   # Sekunden; schont die Shops
 FAILURE_ALERT_AFTER = 6     # nach so vielen Fehlläufen in Folge warnen
 REMINDER_FROM_HOUR = 9      # tägliche Ausfall-Erinnerung frühestens um diese Uhrzeit (deutsche Zeit)
@@ -80,7 +82,8 @@ class Item:
 # --------------------------------------------------------------------------
 
 def clean(text: str | None) -> str:
-    return re.sub(r"\s+", " ", (text or "").replace("\xa0", " ")).strip()
+    # Manche Shops haben unsichtbare Zeichen im Namen (BOM, Breite null)
+    return re.sub(r"[\s\ufeff\u200b]+", " ", (text or "").replace("\xa0", " ")).strip()
 
 
 def euro(value: str) -> str:
@@ -97,10 +100,10 @@ def now_iso() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
-def make_session() -> requests.Session:
+def make_session(user_agent: str = USER_AGENT) -> requests.Session:
     s = requests.Session()
     s.headers.update({
-        "User-Agent": USER_AGENT,
+        "User-Agent": user_agent,
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "de-DE,de;q=0.9,en;q=0.6",
     })
@@ -335,7 +338,11 @@ def parse_zigarrede(html: str) -> tuple[list[Item], int | None]:
 
 
 def parse_shopware_listing(html: str) -> list[Item]:
-    """Shopware-6-Kategorieseite (z. B. wolsdorff.shop). Ein Eintrag je Artikel/Packung."""
+    """Shopware-6-Kategorieseite (z. B. wolsdorff.shop). Ein Eintrag je Artikel/Packung.
+
+    Ausverkauft erkennt man je Shop anders: eigene Klasse (Wolsdorff, Peter Heinrichs),
+    "delivery-soldout" (Zechbauer) oder Knopf "Benachrichtigen" statt "In den Warenkorb"
+    (Helgoland)."""
     soup = BeautifulSoup(html, "html.parser")
     items: list[Item] = []
     for box in soup.select("div.product-box"):
@@ -350,10 +357,15 @@ def parse_shopware_listing(html: str) -> list[Item]:
         name = clean(link.get("title") or link.get_text()) or text(info.get("name"))
         pid_input = box.select_one('input[name="product-id"]')
         key = info.get("id") or (pid_input.get("value") if pid_input else "") or url
-        sold_out = (box.select_one(".out-of-stock-information, .badge-out-of-stock") is not None
+        notify_button = box.select_one("a.btn-detail")
+        sold_out = (box.select_one(".out-of-stock-information, .badge-out-of-stock, .delivery-soldout")
+                    is not None
+                    or (notify_button is not None
+                        and clean(notify_button.get_text()).lower() == "benachrichtigen")
                     or "is-out-of-stock" in (box.get("class") or []))
         items.append(Item(key=key, name=name, pack="",
-                          price=_price(box.select_one(".product-price")), url=url,
+                          price=_price(box.select_one(".product-price-value")
+                                       or box.select_one(".product-price")), url=url,
                           available=not sold_out, group=key))
     return items
 
@@ -413,6 +425,93 @@ def parse_jtl_list(html: str) -> list[Item]:
         items.append(Item(key=url, name=clean(link.get_text()), pack=pack, price=price,
                           url=url, available=True, group=url))
     return items
+
+
+def parse_magento_grid(html: str) -> tuple[list[Item], int | None]:
+    """Magento-2-Liste von selected-cigars.com und casadelhabano-stuttgart.de.
+    Lieferbar = benutzbarer Warenkorb-Knopf und kein Vermerk "Nicht auf Lager"."""
+    soup = BeautifulSoup(html, "html.parser")
+    amount = soup.select_one(".toolbar-amount")
+    m = re.search(r"(?:von\s+)?(\d+)(?:\s+Artikel)?$", clean(amount.get_text()) if amount else "")
+    items: list[Item] = []
+    for box in soup.select("li.product-item"):
+        link = box.select_one(".product-item-name a.product-item-link")
+        pid = box.select_one("[data-product-id]")
+        if not link or not pid:
+            continue
+        button = box.select_one("form[data-role=tocart-form], .action.tocart:not(.disabled)")
+        price = _price(box.select_one(".price-wrapper .price") or box.select_one(".price"))
+        if price and box.select_one(".minimal-price"):
+            price = f"ab {price}"
+        key = pid["data-product-id"]
+        items.append(Item(key=key, name=clean(link.get_text()), pack="", price=price,
+                          url=link.get("href", ""),
+                          available=button is not None and box.select_one(".stock.unavailable") is None,
+                          group=key))
+    return items, int(m.group(1)) if m else None
+
+
+def parse_tabakhaus24(html: str) -> list[Item]:
+    """tabakhaus24.de (JTL NOVA): Liste zeigt auch Ausverkauftes, Lagerstand steht im Kasten."""
+    soup = BeautifulSoup(html, "html.parser")
+    items: list[Item] = []
+    for box in _top_level(soup.select("div.productbox")):
+        link = box.select_one(".productbox-title a")
+        if not link:
+            continue
+        url = link.get("href", "")
+        status = clean(" ".join(s.get_text(" ") for s in box.select(".status-text"))).lower()
+        price = _price(box.select_one(".productbox-price"))
+        if price and box.select_one(".pricestarting"):
+            price = f"ab {price}"
+        items.append(Item(key=url, name=clean(link.get_text()), pack="", price=price, url=url,
+                          available="verfügbar" in status and "nicht verfügbar" not in status,
+                          group=url))
+    return items
+
+
+def parse_brucker(html: str) -> list[Item]:
+    """tabak-brucker.de, Kategorie kubanische Zigarren. Nur "sofort versandbereit" ist lieferbar
+    ("bald wieder verfügbar" und "Zurzeit nicht lieferbar" nicht). Der Shop blendet auch
+    Werbung für andere Artikel ein, deshalb zählt nur Herkunftsland Kuba."""
+    soup = BeautifulSoup(html, "html.parser")
+    items: list[Item] = []
+    for box in soup.select("div.Artikel_Kategorie_Artikel_Lang"):
+        link = box.select_one("a.produkt_image[href]")
+        name = box.select_one(".produkt-name")
+        if not link or not name or "Herkunftsland: Kuba" not in clean(box.get_text(" ")):
+            continue
+        status = box.select_one(".lieferstatus-pill")
+        price = _price(box.select_one(".produkt_aktion p")).replace("Euro", "€")
+        key = (link.get("id") or "").replace("AD_", "") or link["href"]
+        items.append(Item(key=key, name=clean(name.get_text()), pack="", price=clean(price),
+                          url=link["href"],
+                          available=status is not None and "sofort" in status.get_text().lower(),
+                          group=key))
+    return items
+
+
+def parse_lightspeed(data: dict, base: str) -> tuple[list[Item], int | None]:
+    """Lightspeed-Shop (lacasadetabaco.de), Kategorie mit ?format=json."""
+    coll = data.get("collection") or {}
+    products = coll.get("products") or []
+    if isinstance(products, dict):
+        products = list(products.values())
+    items: list[Item] = []
+    for p in products:
+        name = text(p.get("title"))
+        brand = re.sub(r"\s*Zigarren$", "", text((p.get("brand") or {}).get("title")
+                                                 if isinstance(p.get("brand"), dict) else ""))
+        if brand and normalize(brand) not in normalize(name):
+            name = f"{brand} {name}"
+        key = str(p.get("id"))
+        pack = text(p.get("variant"))
+        items.append(Item(key=key, name=name, pack="" if pack.lower() == "default" else pack,
+                          price=euro(str((p.get("price") or {}).get("price_incl", ""))),
+                          url=f"{base}/{p.get('url', '')}", available=p.get("available") is True,
+                          group=key))
+    total = coll.get("count")
+    return items, total if isinstance(total, int) else None
 
 
 def parse_paulbugge(html: str) -> list[Item]:
@@ -569,6 +668,7 @@ class Shop:
     # "nur_neu": kein Lagerstand sichtbar, nur neue Artikel werden gemeldet
     mode: str
     fetch: Callable[[requests.Session], list[Item]]
+    user_agent: str = USER_AGENT
 
 
 def get_json(session: requests.Session, url: str, timeout: int = 30) -> tuple:
@@ -599,7 +699,7 @@ def make_woo_fetcher(site: str, category: str, brand_prefix: bool = False,
                                      per_page, timeout)
 
 
-def fetch_woo(session: requests.Session, site: str, category: str,
+def fetch_woo(session: requests.Session, site: str, category: str | None,
               brand_prefix: bool = False, trust_total: bool = True,
               per_page: int = 100, timeout: int = 30) -> list[Item]:
     """WooCommerce Store API. trust_total=False, wenn der Shop X-WP-Total falsch meldet
@@ -609,7 +709,8 @@ def fetch_woo(session: requests.Session, site: str, category: str,
     products: dict[int, dict] = {}
     total = None
     for page in range(1, 3000 // per_page + 1):
-        data, headers = get_json(session, f"{api}?category={category}&per_page={per_page}"
+        chosen = f"category={category}&" if category else ""
+        data, headers = get_json(session, f"{api}?{chosen}per_page={per_page}"
                                           f"&page={page}&orderby=id&order=asc", timeout)
         if total is None and trust_total:
             total = int(headers.get("X-WP-Total", 0))
@@ -748,13 +849,96 @@ def fetch_tabacstore(session: requests.Session) -> list[Item]:
     return items
 
 
+# Marken von Habanos S.A.; nur für Shops ohne eigene Kuba-Kategorie
+HABANOS_BRANDS = re.compile(
+    r"bol[ií]var|cohiba|cuaba|diplom[aá]ticos|rey del mundo|flor de cano|fonseca|guantanamera|"
+    r"upmann|hoyo de monterrey|piedra|juan l[oó]pez|gloria cubana|montecristo|partag[aá]s|"
+    r"larra[ñn]aga|\bpunch\b|quai d.?orsay|quintero|rafael gonz[aá]lez|ram[oó]n allones|"
+    r"romeo y julieta|sa(?:int|n) luis rey|san crist[oó]bal|sancho panza|trinidad|vegas robaina|vegueros",
+    re.I)
+
+
+def fetch_cigarrencontor(session: requests.Session) -> list[Item]:
+    # Kleiner Shop, der nur zeigt, was da ist, und keine Kuba-Kategorie hat: nach Marke auswählen
+    items = fetch_woo(session, "https://www.cigarrencontor.de", None)
+    return [i for i in items if HABANOS_BRANDS.search(i.name) and "nicaragua" not in i.name.lower()]
+
+
+def make_shopware_fetcher(base: str) -> Callable[[requests.Session], list[Item]]:
+    """Shopware-6-Kategorie mit sichtbarem Lagerstand; nach Name sortiert, damit beim
+    Blättern nichts doppelt kommt oder fehlt."""
+    def fetch(session: requests.Session) -> list[Item]:
+        items, _ = collect_pages(session, lambda p: f"{base}?order=name-asc&p={p}", parse_shopware_listing)
+        if not items:
+            raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+        return items
+    return fetch
+
+
+def fetch_selected_cigars(session: requests.Session) -> list[Item]:
+    # Größere Seiten (product_list_limit) überfordern den Shop: Zeitüberschreitung nach 40 s
+    base = "https://selected-cigars.com/de/zigarren"
+    items, total = collect_pages(session, lambda p: base if p == 1 else f"{base}?p={p}", parse_magento_grid)
+    if not items:
+        raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+    if total and len(items) < total * 0.95:   # der Shop zählt einzelne Artikel doppelt
+        raise FetchError(f"Nur {len(items)} von {total} Artikeln gelesen")
+    return items
+
+
+def fetch_lcdh_stuttgart(session: requests.Session) -> list[Item]:
+    """Blättern (?p=) untersagt die robots.txt. Lieferbares sortiert der Shop aber nach vorn,
+    deshalb reicht Seite 1 (44 Artikel; geprüft am 23.12.2026 gegen sechs Markenseiten)."""
+    items, _ = parse_magento_grid(get(session, "https://www.casadelhabano-stuttgart.de/zigarren.html"))
+    if not items:
+        raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+    return [i for i in items if i.available]
+
+
+def fetch_tabakhaus24(session: requests.Session) -> list[Item]:
+    base = "https://www.tabakhaus24.de/Kuba-Zigarren"
+    items, _ = collect_pages(session, lambda p: base if p == 1 else f"{base}_s{p}", parse_tabakhaus24)
+    if not items:
+        raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+    return items
+
+
+def fetch_brucker(session: requests.Session) -> list[Item]:
+    base = "https://www.tabak-brucker.de/zigarren/kubanische-zigarren"
+    items, _ = collect_pages(session, lambda p: base if p == 1 else f"{base}?p={p}", parse_brucker)
+    if not items:
+        raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+    return items
+
+
+def fetch_lacasadetabaco(session: requests.Session) -> list[Item]:
+    site = "https://www.lacasadetabaco.de"
+    base = f"{site}/zigarren/kubanische-zigarren/"
+    items: dict[str, Item] = {}
+    total = None
+    for page in range(1, 11):
+        data, _ = get_json(session, f"{base}{'' if page == 1 else f'page{page}.html'}?limit=100&format=json")
+        page_items, count = parse_lightspeed(data, site)
+        total = count if total is None else total
+        new = [i for i in page_items if i.key not in items]
+        items.update((i.key, i) for i in new)
+        if not new or (total and len(items) >= total):
+            break
+        time.sleep(max(PAUSE_BETWEEN_PAGES, 2))   # Crawl-delay 2 laut robots.txt
+    if not items:
+        raise FetchError("Keine Produkte gefunden (Schnittstelle geändert?)")
+    if total and len(items) < total:
+        raise FetchError(f"Nur {len(items)} von {total} Artikeln gelesen")
+    return list(items.values())
+
+
 ACCESSORY_WORDS = re.compile(
     r"feuerzeug|humidor|etui|cutter|abschneider|aschenbecher|ascher|bohrer|tasche|"
     r"zigarrenschere|anzünder|dupont|zubehör|accessoire|porzellanjar|maxitubo|\bleer\b|"
     r"\bbuch\b|shirt|\bpolo\b|\bcap\b|mütze|welt der habanos|porzellantopf|^habanos jar", re.I)
 # Humidore, Jars und Etuis mit Zigarren darin sind keine Zubehörartikel
 # (z. B. "mit 50 Zigarren", "5er Metalletui", "25er Glass-Jar")
-WITH_CIGARS = re.compile(r"mit\s+\d+\s+zigarren|\b\d+er[\s-]*(metall-?etui|glass?-?jar|jar)", re.I)
+WITH_CIGARS = re.compile(r"mit\s+\d+\s+zigarren|\b\d+er[\s-]*(metall[\s-]*etui|blech[\s-]*etui|glass?-?jar|jar)", re.I)
 # Marken, die keine Havannas sind, aber in Kuba-Kategorien auftauchen (z. B. La Galana)
 NON_HABANOS = re.compile(r"vegafina|vega fina|maria mancini", re.I)
 
@@ -1022,6 +1206,31 @@ SHOPS = [
     # Shop("tabakkontor", "Tabak-Kontor Leipzig", "voll", fetch_tabakkontor),
     Shop("herzog", "Zigarren Herzog", "voll",
          make_shopify_fetcher("https://zigarren-herzog.com", "kubanische-zigarren", brand_from_vendor=True)),
+    # Seit 23.12.2026, alle mit ehrlicher Bot-Kennung
+    Shop("tabakfreund", "Tabakfreund", "voll",
+         make_woo_fetcher("https://tabakfreund.de", "42"), BOT_USER_AGENT),
+    Shop("tabak24", "tabak24", "voll",
+         make_shopify_fetcher("https://www.tabak24.de",
+                              "zigarren-aus-kuba-der-ursprung-echter-genusskultur"), BOT_USER_AGENT),
+    Shop("no7", "No.7 Augsburg", "voll", make_shopify_fetcher("https://no7.de", "kuba"), BOT_USER_AGENT),
+    Shop("humidorlandshut", "Humidor Landshut", "voll",
+         make_shopify_fetcher("https://www.humidor-landshut.de", "kuba"), BOT_USER_AGENT),
+    Shop("zigarrensturm", "Zigarren Sturm", "voll",
+         make_woo_fetcher("https://www.zigarren-sturm.de", "229954"), BOT_USER_AGENT),
+    Shop("tabakmeier", "Tabak Meier", "voll",
+         make_woo_fetcher("https://tabakmeier.com", "45"), BOT_USER_AGENT),
+    Shop("menrath", "Zigarrenhaus Menrath", "voll",
+         make_woo_fetcher("https://zigarrenhaus-menrath.com", "172"), BOT_USER_AGENT),
+    Shop("cigarrencontor", "Cigarrencontor Chemnitz", "nur_lieferbar", fetch_cigarrencontor, BOT_USER_AGENT),
+    Shop("selectedcigars", "Selected Cigars", "voll", fetch_selected_cigars, BOT_USER_AGENT),
+    Shop("lcdhstuttgart", "Casa del Habano Stuttgart", "nur_lieferbar", fetch_lcdh_stuttgart, BOT_USER_AGENT),
+    Shop("zechbauer", "Zechbauer", "voll",
+         make_shopware_fetcher("https://www.zechbauer.de/zigarren/kubanisch"), BOT_USER_AGENT),
+    Shop("tabakhaus24", "Tabakhaus24", "voll", fetch_tabakhaus24, BOT_USER_AGENT),
+    Shop("helgoland", "Onlineshop Helgoland", "voll",
+         make_shopware_fetcher("https://www.onlineshop-helgoland.de/zigarren/habanos/"), BOT_USER_AGENT),
+    Shop("tabakbrucker", "Tabak Brucker", "voll", fetch_brucker, BOT_USER_AGENT),
+    Shop("lacasadetabaco", "La Casa del Tabaco", "voll", fetch_lacasadetabaco, BOT_USER_AGENT),
 ]
 
 
@@ -1250,6 +1459,21 @@ SHOP_URLS = {
     "paulbugge": "https://www.paul-bugge.com/kubanische-zigarren",
     "cigarrenversand24": "https://www.cigarrenversand24.de/Cigarren-Welt/Unsere-VERFUeGBAREN-Habanos-Cigars/",
     "tabakkontor": "https://tabak-kontor.de/onlineshop/zigarren-cigarillos/cuba",
+    "tabakfreund": "https://tabakfreund.de/produkt-kategorie/zigarren/kuba/",
+    "tabak24": "https://www.tabak24.de/collections/verfugbare-kubanische-zigarren",
+    "no7": "https://no7.de/collections/kuba",
+    "humidorlandshut": "https://www.humidor-landshut.de/collections/kuba",
+    "zigarrensturm": "https://www.zigarren-sturm.de/shop/swoof/product_cat-cuba/",
+    "tabakmeier": "https://tabakmeier.com/produkt-kategorie/zigarren/cuba/",
+    "menrath": "https://zigarrenhaus-menrath.com/kubanische-zigarren-cuban-cigars-2/",
+    "cigarrencontor": "https://www.cigarrencontor.de/",
+    "selectedcigars": "https://selected-cigars.com/de/zigarren",
+    "lcdhstuttgart": "https://www.casadelhabano-stuttgart.de/zigarren.html",
+    "zechbauer": "https://www.zechbauer.de/zigarren/kubanisch",
+    "tabakhaus24": "https://www.tabakhaus24.de/Kuba-Zigarren",
+    "helgoland": "https://www.onlineshop-helgoland.de/zigarren/habanos/",
+    "tabakbrucker": "https://www.tabak-brucker.de/zigarren/kubanische-zigarren",
+    "lacasadetabaco": "https://www.lacasadetabaco.de/zigarren/kubanische-zigarren/",
 }
 
 SECTIONS = [  # Reihenfolge, Überschrift in der Nachricht, Kurzform für den Titel
@@ -1416,7 +1640,7 @@ def fetch_shop(shop: Shop) -> tuple[list[Item], list[str]]:
     """Liest einen Shop mit eigener Sitzung (läuft in einem eigenen Thread).
     Liefert die gewünschten Artikel und die übersprungenen Seiten."""
     SKIPPED_PAGES.pop(shop.id, None)
-    items = [i for i in shop.fetch(make_session()) if is_wanted(i)]
+    items = [i for i in shop.fetch(make_session(shop.user_agent)) if is_wanted(i)]
     return items, SKIPPED_PAGES.pop(shop.id, [])
 
 
