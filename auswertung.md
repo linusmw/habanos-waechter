@@ -299,7 +299,7 @@ Zeitpunkt, zu dem ein schon bekanntes Produkt zuletzt erneut veröffentlicht wur
 
 - **La Galana** (93×): Mo ▂8  Di ▃12  Mi █32  Do ▁6  Fr  1  Sa █34  So  0 · Nacht  0  Morgen  2  Vormittag  1  Mittag ▁8  Nachmittag █46  Abend ▆36
 - **c-cigars** (86×): Mo ▂10  Di ▃17  Mi █42  Do ▁6  Fr ▁4  Sa ▁4  So ▁3 · Nacht  0  Morgen  1  Vormittag  2  Mittag ▂12  Nachmittag ▄23  Abend █48
-- **Zigarren Herzog** (15×): Mo  0  Di ▃2  Mi  0  Do █5  Fr ▅3  Sa  0  So █5 · Nacht  0  Morgen  0  Vormittag █7  Mittag ▆5  Nachmittag ▁1  Abend ▂2
+- **Zigarren Herzog** (15×): Mo  0  Di ▆4  Mi  0  Do ▆4  Fr ▃2  Sa  0  So █5 · Nacht  0  Morgen  0  Vormittag █7  Mittag ▅4  Nachmittag ▂2  Abend ▂2
 
 Zuletzt neu angelegt:
 
