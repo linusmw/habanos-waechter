@@ -10,10 +10,9 @@ Prüft jede halbe Stunde (zur vollen und halben Stunde, Takt über cron-job.org)
 - **Wolsdorff** (ganze Kuba-Kategorie, jede Packungsgröße einzeln)
 - **Dalay Zigarren** (ganze Kuba-Kategorie, gemeldet wird nur Lieferbares)
 - **Tabacstore** (Liste „sofort verfügbar“, jede Packungsgröße einzeln)
-- **Peter Heinrichs** (ganze Kuba-Kategorie)
+- **Peter Heinrichs** (alle Marken der Kuba-Kategorie)
 - **Tabakhaus Falkum** (ganze Habanos-Kategorie)
 - **c-cigars** und **La Galana** (Shop-Schnittstelle, jede Packungsgröße einzeln)
-- **habanos-zigarren.com** (Shop-Schnittstelle)
 - **Dominique London** (ehemals Casa del Puro; der Shop zeigt keinen Lagerstand, daher nur Neuheiten)
 - **StarkeZigarren** (Liste „verfügbar“)
 - **Zigarren Herzog** (Shop-Schnittstelle, jede Packungsgröße einzeln)
@@ -166,6 +165,9 @@ python -m pytest -q                   # Tests (pip install pytest)
   Der Parser ist im Code vorhanden, aber deaktiviert.
 - **Tabak-Kontor Leipzig**: Der Shop weist Abrufe von GitHub seit dem 28.11.2026 ab (HTTP 403).
   Der Abruf ist im Code vorhanden, aber deaktiviert.
+
+- **habanos-zigarren.com**: Der Shop ist geschlossen (Stand 23.12.2026), meldet über seine Schnittstelle
+  aber weiter Ware. Der Abruf ist im Code vorhanden, aber deaktiviert.
 
 - **CIGARWORLD**: gehört zu Casa Benden und hat dasselbe Lager; würde nur doppelt melden.
   Der Abruf ist im Code vorhanden (`fetch_cigarworld`), aber nicht aktiv.

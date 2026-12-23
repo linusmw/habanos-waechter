@@ -1146,9 +1146,20 @@ def fetch_dalay(session: requests.Session) -> list[Item]:
 
 
 def fetch_peterheinrichs(session: requests.Session) -> list[Item]:
-    # alphabetisch sortiert: bei der Standardsortierung fehlen beim Blättern Artikel
-    base = "https://www.peterheinrichs.de/zigarren/kuba/?order=name-asc"
-    items, _ = collect_pages(session, lambda p: f"{base}&p={p}", parse_shopware_listing)
+    # Adressen mit "?" (Blättern, Sortieren) untersagt die robots.txt. Die Markenseiten sind
+    # erlaubt und ergeben zusammen genau dieselbe Liste (23.12.2026: 193 von 193 Artikeln).
+    start = "https://www.peterheinrichs.de/zigarren/kuba/"
+    html = get(session, start)
+    links = BeautifulSoup(html, "html.parser").select(f'a[href^="{start}"]')
+    brands = list(dict.fromkeys(a["href"] for a in links
+                                if re.fullmatch(re.escape(start) + r"[^/?#]+/", a["href"])))
+    if len(brands) < 15:
+        raise FetchError(f"Nur {len(brands)} Marken gefunden (Seitenaufbau geändert?)")
+    items = parse_shopware_listing(html)
+    for url in brands:
+        time.sleep(PAUSE_BETWEEN_PAGES)
+        items.extend(parse_shopware_listing(get(session, url)))
+    items = dedupe(items)
     if not items:
         raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
     return items
@@ -1303,7 +1314,10 @@ SHOPS = [
     Shop("falkum", "Tabakhaus Falkum", "voll", fetch_falkum),
     Shop("ccigars", "c-cigars", "voll",
          make_shopify_fetcher("https://c-cigars.de", "kubanische-zigarren")),
-    Shop("habanoszigarren", "habanos-zigarren.com", "voll", fetch_habanos_zigarren),
+    # habanos-zigarren.com ist deaktiviert: Der Shop ist geschlossen ("Kurze technische Pause",
+    # Stand 23.12.2026), die Schnittstelle meldet aber weiter 11 lieferbare Artikel. Seit Oktober
+    # gab es dort keine einzige Änderung. Abruf, Parser und gespeicherter Bestand bleiben erhalten.
+    # Shop("habanoszigarren", "habanos-zigarren.com", "voll", fetch_habanos_zigarren),
     Shop("lagalana", "La Galana", "voll",
          make_shopify_fetcher("https://lagalana.de", "habanos-zigarren")),
     # Dominique London (ehemals Casa del Puro) zeigt keinen Lagerstand: nur Neuheiten melden

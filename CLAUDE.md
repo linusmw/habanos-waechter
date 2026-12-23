@@ -38,7 +38,7 @@ kein Entwickler: Antworten auf Deutsch, Technik in einfachen Worten.
 | `bot.json` | Steckbrief für die lokale **Bot-Zentrale** des Nutzers (eigene App außerhalb dieses Repos: `Desktop\05_Hyperfokus & Deepdive\Bot-Zentrale`, Ansicht `static/views/bestand.js`). Enthält Shopnamen (Test prüft Gleichstand mit `SHOPS`), Datendateien, Workflow-Knöpfe. Neuer Shop → auch hier eintragen. Der Wunschlisten-Abgleich der App ist ein JS-Nachbau von `wish_for()` – bei Regeländerungen dort mitziehen |
 | `tests/` | pytest; `conftest.py` leitet `STATE_FILE`, `LOG_FILE`, `WISH_FILE` in ein Temp-Verzeichnis um |
 
-## Die 40 Shops (`SHOPS` in waechter.py)
+## Die 39 Shops (`SHOPS` in waechter.py)
 
 Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält nur Lieferbares
 (fehlt etwas, gilt es als ausverkauft; Neues heißt dann „neu oder wieder da“);
@@ -54,10 +54,9 @@ Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält 
 | wolsdorff ⚡ | Wolsdorff | Shopware 6 (`is-out-of-stock`) | voll |
 | tabacstore ⚡ | Tabacstore | Shopware 6, `?immediately-available=1` | nur_lieferbar |
 | dalay ⚡ | Dalay Zigarren | JTL NOVA, ganze Kategorie (12 Seiten `_sN`), Etikett auf dem Bild zählt; Nachprüfung liest nur Seite 1 (`fetch_dalay`) | nur_lieferbar |
-| peterheinrichs | Peter Heinrichs | Shopware 6, `order=name-asc` | voll |
+| peterheinrichs | Peter Heinrichs | Shopware 6, 29 Markenseiten unter `/zigarren/kuba/` (Adressen mit `?` untersagt die robots.txt) | voll |
 | falkum | Tabakhaus Falkum | Magento | voll |
 | ccigars ⚡ | c-cigars | Shopify `products.json` | voll |
-| habanoszigarren | habanos-zigarren.com | ePages REST `/rs/shops/62530561/products` | voll |
 | lagalana ⚡ | La Galana | Shopify | voll |
 | dominique | Dominique London (ehem. Casa del Puro) | Odoo | nur_neu |
 | starkezigarren ⚡ | StarkeZigarren | JTL NOVA (nur `#product-list`, Slider ignorieren) | nur_lieferbar |
@@ -90,6 +89,7 @@ Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält 
 **Bewusst nicht dabei:** Zigarrenschachtel (Cloudflare blockt GitHub; Code auskommentiert),
 Tabak-Kontor Leipzig (`tabakkontor`, seit 28.11.2026 HTTP 403 für GitHub, vom Laptop aus ladbar =
 Sperre, nicht umgehen; in `SHOPS` auskommentiert, `fetch_tabakkontor` und Bestand in `state.json` bleiben),
+habanos-zigarren.com (`habanoszigarren`, Shop geschlossen, Schnittstelle meldet trotzdem Ware; auskommentiert),
 CIGARWORLD (gleiche Firma und gleiches Lager wie Casa Benden → doppelte Meldungen;
 `fetch_cigarworld` existiert noch, ist nicht in `SHOPS`).
 
@@ -220,6 +220,12 @@ Commits im Namen des Nutzers:
   lieferbare Zigarillos (Club, Mini, Short …) weg, alle lieferbaren Zigarren sind drin. Dalay hatte einen
   Lesefehler: Der Filter `?availability=1` verschweigt Artikel, von denen nur einzelne Packungen da
   sind, und ist per robots.txt untersagt → `fetch_dalay` liest die ganze Kategorie.
+
+- **Alle alten Shops gegengeprüft (23.12.2026):** Stichproben von Name, Preis und Lagerstand stimmen. Paul Bugge
+  und Peter Heinrichs hatten seit Oktober kein Ereignis: Dort ist wirklich alles ausverkauft.
+- **robots.txt (23.12.2026):** Zigarrentraum (`/wp-json/`), Wolsdorff und Falkum (`/*?`) untersagen Adressen, die
+  der Bot nutzt. Entscheidung des Nutzers steht aus. Falkum ginge über die Markenseiten
+  `/de/zigarren/habanos/<marke>.html` (Liste in der sitemap.xml), dabei fehlen etwa 3 von 234 Artikeln.
 
 ## Bekannte Muster (Stand Mitte November 2026)
 

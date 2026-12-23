@@ -725,6 +725,26 @@ def test_humidorado_parser(monkeypatch):
     assert len(w.fetch_humidorado(None)) == 2
 
 
+def test_peterheinrichs_reads_brand_pages_without_query(monkeypatch):
+    monkeypatch.setattr(w, "PAUSE_BETWEEN_PAGES", 0)
+    start = "https://www.peterheinrichs.de/zigarren/kuba/"
+    brands = [f"{start}marke{n}/" for n in range(16)]
+    calls = []
+
+    def fake_get(session, url, allow_404=False):
+        calls.append(url)
+        links = "".join(f'<a href="{b}">x</a>' for b in brands + [start + "?p=2", start + "marke1/unter/"])
+        return links + read("peterheinrichs_page.html")
+
+    monkeypatch.setattr(w, "get", fake_get)
+    items = w.fetch_peterheinrichs(None)
+    assert calls == [start] + brands and not any("?" in u for u in calls)
+    assert len(items) == len({i.key for i in w.parse_shopware_listing(read("peterheinrichs_page.html"))})
+    brands[:] = brands[:3]
+    with pytest.raises(w.FetchError):
+        w.fetch_peterheinrichs(None)
+
+
 def test_estacion_reads_all_brand_pages(monkeypatch):
     monkeypatch.setattr(w, "PAUSE_BETWEEN_PAGES", 0)
     brands = [f"https://estacion-cigars.de/marke{n}-zigarren-kuba" for n in range(11)]
