@@ -18,7 +18,7 @@ kein Entwickler: Antworten auf Deutsch, Technik in einfachen Worten.
   historischen Fundmeldungen stammen; keine Personennamen oder Nachrichtentexte speichern.
 - Shops schonend abfragen (`PAUSE_BETWEEN_PAGES = 1.5` s, eigener User-Agent). Neue Shops bekommen
   `BOT_USER_AGENT` (ehrliche Kennung). Die alten laufen noch mit `USER_AGENT`, das sich als Chrome
-  ausgibt; ob das umgestellt wird, entscheidet der Nutzer. Vor dem Einbau robots.txt prüfen.
+  ausgibt; das bleibt vorerst so (Entscheidung vom 23.12.2026). Vor dem Einbau robots.txt prüfen.
 - Die Arbeitsumgebung von Claude erreicht die Shops oft nicht direkt (Proxy). Shop-Seiten
   untersucht man dann im Browser-Fenster der Claude-App; geprüft wird live über einen
   Workflow-Lauf (siehe „Lauf auslösen“).
@@ -229,7 +229,7 @@ Commits im Namen des Nutzers:
 - **Alle alten Shops gegengeprüft (23.12.2026):** Stichproben von Name, Preis und Lagerstand stimmen. Paul Bugge
   und Peter Heinrichs hatten seit Oktober kein Ereignis: Dort ist wirklich alles ausverkauft.
 - **robots.txt (23.12.2026):** Zigarrentraum (`/wp-json/`), Wolsdorff und Falkum (`/*?`) untersagen Adressen, die
-  der Bot nutzt. Entscheidung des Nutzers steht aus. Falkum ginge über die Markenseiten
+  der Bot nutzt. Entscheidung vom 23.12.2026: Alle drei bleiben vorerst unverändert drin (Falkum mit allen Artikeln); bei Wolsdorff und Zigarrentraum fragt der Nutzer selbst an. Falkum ginge über die Markenseiten
   `/de/zigarren/habanos/<marke>.html` (Liste in der sitemap.xml), dabei fehlen etwa 3 von 234 Artikeln.
 
 ## Bekannte Muster (Stand Mitte November 2026)
