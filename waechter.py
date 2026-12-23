@@ -1689,7 +1689,8 @@ def load_wishes(path: Path | None = None) -> list[tuple[str, list[str]]]:
 def _wish_words(text: str) -> list[str]:
     # "N°2", "Nr. 2", "No.2" -> "no 2"
     # Packungsangaben wie "1'S", "10er" oder "1 Stück" sind keine Formatnummern
-    text = re.sub(r"\b\d+\s*(['’´]\s*s|er)\b|\b\d+[\s-]*(stück|stueck|stk|zigarren?)\b", " ",
+    # ("Zigarre" bewusst nicht: Falkum und Brucker schreiben "Montecristo No. 4 Zigarre")
+    text = re.sub(r"\b\d+\s*(['’´]\s*s|er)\b|\b\d+[\s-]*(stück|stueck|stk)\b", " ",
                   text.replace("º", "o"), flags=re.I)
     return ["no" if w in ("n", "nr", "nro", "num") else w for w in normalize(text).split()]
 

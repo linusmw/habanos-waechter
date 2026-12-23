@@ -922,9 +922,15 @@ def test_wish_prefix_negation_and_pack_numbers():
 
 def test_pack_size_is_no_format_number():
     wishes = [("Montecristo No 1", [])]
-    for pack in ("1 Stück", "1-stueck", "1 Stk.", "1er", "1 Zigarre", "1'S"):
+    for pack in ("1 Stück", "1-stueck", "1 Stk.", "1er", "1'S"):
         assert w.wish_for(mk("x", True, "Montecristo No. 2", pack), wishes) is None, pack
         assert w.wish_for(mk("x", True, "Montecristo No. 1", pack), wishes), pack
+
+
+def test_wish_number_before_word_zigarre():
+    wishes = [("Montecristo No 4", []), ("Partagas Serie D No 4", [])]
+    assert w.wish_for(mk("x", True, "Montecristo No. 4 Zigarre", ""), wishes) == "Montecristo No 4"
+    assert w.wish_for(mk("x", True, "Partagas Serie D No. 4 Zigarre Tubo", ""), wishes) == "Partagas Serie D No 4"
 
 
 def test_plausible_rejects_everything_suddenly_available():
