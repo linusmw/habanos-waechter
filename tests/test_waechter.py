@@ -711,6 +711,30 @@ def test_lightspeed_parser_and_paging(monkeypatch):
         w.fetch_lacasadetabaco(None)
 
 
+def test_rauchlounge_parser():
+    assert [(i.name, i.price, i.available) for i in w.parse_rauchlounge(read("rauchlounge_page.html"))] == [
+        ("Cohiba Club 20er Zigarillos", "22,90 €", False),
+        ("Trinidad Vigia", "50,00 €", True)]
+
+
+def test_traeber_parser_and_filter(monkeypatch):
+    items, total = w.parse_traeber(read("traeber_page.html"))
+    assert total == 4
+    assert [(i.key, i.name, i.pack, i.price, i.available) for i in items] == [
+        ("243", "Partagas 8-9-8", "", "625,00 €", False),
+        ("2117", "Capitol Casino", "", "115,00 €", True),
+        ("4046", "Cohiba Aschenbecher Circus", "", "980,00 €", True),
+        ("8572", "Cohiba Robustos AT", "einzeln", "81,50 €", True)]
+    monkeypatch.setattr(w, "PAUSE_BETWEEN_PAGES", 0)
+    detail = {"text": "Lieferzeit: 3-4 Tage"}
+    monkeypatch.setattr(w, "get", lambda s, url, allow_404=False:
+                        read("traeber_page.html") if "5th-Avenue" in url else detail["text"])
+    got = [(i.key, i.available) for i in w.fetch_traeber(None)]
+    assert got == [("243", False), ("8572", True)]                     # kein Zubehör, kein Nicaragua
+    detail["text"] = "Artikel zur Zeit nicht auf Lager!"               # Liste veraltet
+    assert not any(i.available for i in w.fetch_traeber(None))
+
+
 def test_cigarrencontor_keeps_only_habanos(monkeypatch):
     def product(n, name):
         return {"id": n, "name": name, "permalink": "u", "is_in_stock": True, "variations": [],

@@ -470,6 +470,45 @@ def parse_tabakhaus24(html: str) -> list[Item]:
     return items
 
 
+def parse_rauchlounge(html: str) -> list[Item]:
+    """rauch-lounge.com (JTL mit eigenem Aufbau). Ausverkauftes trägt einen Vermerk."""
+    soup = BeautifulSoup(html, "html.parser")
+    items: list[Item] = []
+    for box in soup.select("div.p-c"):
+        link = box.select_one("a.title[href]")
+        price = box.select_one(".price")
+        if not link or not price:
+            continue
+        note = " ".join(x.get_text(" ") for x in box.select(".signal_image, .ov-t")).lower()
+        url = link["href"]
+        items.append(Item(key=url, name=clean(link.get_text()), pack="", price=_price(price), url=url,
+                          available=not re.search(r"ausverkauft|nicht (?:lieferbar|verfügbar)|demnächst", note),
+                          group=url))
+    return items
+
+
+def parse_traeber(html: str) -> tuple[list[Item], int | None]:
+    """tabak-traeber.de (modified eCommerce), Herstellerseite des Importeurs 5th Avenue.
+    Dort stehen auch Zubehör und Zigarren anderer Länder: fetch_traeber() sortiert aus."""
+    soup = BeautifulSoup(html, "html.parser")
+    m = re.search(r"von insgesamt (\d+) Artikeln", clean(soup.get_text(" ")))
+    items: list[Item] = []
+    for box in soup.select(".listingbox .lb_inner"):
+        link = box.select_one(".lb_title a[href]")
+        shipping = box.select_one(".lb_shipping")
+        if not link or not shipping:
+            continue
+        url = link["href"]
+        pid = re.search(r"::(\d+)\.html", url)
+        key = pid.group(1) if pid else url
+        status = clean(shipping.get_text(" ")).lower()
+        items.append(Item(key=key, name=clean(link.get_text()),
+                          pack="einzeln" if "/einzelne-Zigarren/" in url else "",
+                          price=_price(box.select_one(".value_price")).replace("EUR", "€"), url=url,
+                          available="tage" in status and "nicht" not in status, group=key))
+    return items, int(m.group(1)) if m else None
+
+
 def parse_brucker(html: str) -> list[Item]:
     """tabak-brucker.de, Kategorie kubanische Zigarren. Nur "sofort versandbereit" ist lieferbar
     ("bald wieder verfügbar" und "Zurzeit nicht lieferbar" nicht). Der Shop blendet auch
@@ -903,6 +942,37 @@ def fetch_tabakhaus24(session: requests.Session) -> list[Item]:
     return items
 
 
+def fetch_rauchlounge(session: requests.Session) -> list[Item]:
+    base = "https://www.rauch-lounge.com/kubanische-zigarren"
+    items, _ = collect_pages(session, lambda p: base if p == 1 else f"{base}_s{p}", parse_rauchlounge)
+    if not items:
+        raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+    return items
+
+
+TRAEBER_MAX_CHECKS = 40
+
+
+def fetch_traeber(session: requests.Session) -> list[Item]:
+    # Die Herstellerseite (26 Seiten) enthält auch die Kategorie "einzelne Zigarren";
+    # der Weg über die 28 Marken wäre länger und ließe sie aus.
+    base = "https://www.tabak-traeber.de/5th-Avenue:.:1"
+    items, total = collect_pages(session, lambda p: f"{base}.html" if p == 1 else f"{base}:{p}.html",
+                                 parse_traeber)
+    if not items:
+        raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+    if total and len(items) < total:
+        raise FetchError(f"Nur {len(items)} von {total} Artikeln gelesen")
+    items = [i for i in items if "/Kuba-Havanna/" in i.url
+             or ("/Zigarren/" in i.url and HABANOS_BRANDS.search(i.name))]
+    # Die Liste zeigt vereinzelt "3-4 Tage", obwohl der Artikel weg ist (23.12.2026: 1 von 11).
+    # Deshalb die wenigen lieferbaren auf ihrer Produktseite nachprüfen.
+    for i in [i for i in items if i.available][:TRAEBER_MAX_CHECKS]:
+        time.sleep(PAUSE_BETWEEN_PAGES)
+        i.available = "nicht auf Lager!" not in get(session, i.url)
+    return items
+
+
 def fetch_brucker(session: requests.Session) -> list[Item]:
     base = "https://www.tabak-brucker.de/zigarren/kubanische-zigarren"
     items, _ = collect_pages(session, lambda p: base if p == 1 else f"{base}?p={p}", parse_brucker)
@@ -1231,6 +1301,8 @@ SHOPS = [
          make_shopware_fetcher("https://www.onlineshop-helgoland.de/zigarren/habanos/"), BOT_USER_AGENT),
     Shop("tabakbrucker", "Tabak Brucker", "voll", fetch_brucker, BOT_USER_AGENT),
     Shop("lacasadetabaco", "La Casa del Tabaco", "voll", fetch_lacasadetabaco, BOT_USER_AGENT),
+    Shop("tabaktraeber", "Tabak Träber", "voll", fetch_traeber, BOT_USER_AGENT),
+    Shop("rauchlounge", "Rauch-Lounge", "voll", fetch_rauchlounge, BOT_USER_AGENT),
 ]
 
 
@@ -1474,6 +1546,8 @@ SHOP_URLS = {
     "helgoland": "https://www.onlineshop-helgoland.de/zigarren/habanos/",
     "tabakbrucker": "https://www.tabak-brucker.de/zigarren/kubanische-zigarren",
     "lacasadetabaco": "https://www.lacasadetabaco.de/zigarren/kubanische-zigarren/",
+    "tabaktraeber": "https://www.tabak-traeber.de/Zigarren/Kuba-Havanna:::1_2.html",
+    "rauchlounge": "https://www.rauch-lounge.com/kubanische-zigarren",
 }
 
 SECTIONS = [  # Reihenfolge, Überschrift in der Nachricht, Kurzform für den Titel

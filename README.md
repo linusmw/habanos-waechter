@@ -23,7 +23,7 @@ Prüft jede halbe Stunde (zur vollen und halben Stunde, Takt über cron-job.org)
   und **Humidor Landshut** (Shop-Schnittstelle)
 - **Cigarrencontor Chemnitz** (kleiner Shop, listet nur, was da ist)
 - **Selected Cigars** (La Casa del Habano Düsseldorf, Königsallee), **Zechbauer**, **Tabakhaus24**,
-  **Onlineshop Helgoland**, **Tabak Brucker** und **La Casa del Tabaco** (ganze Kuba-Kategorie)
+  **Onlineshop Helgoland**, **Tabak Brucker**, **La Casa del Tabaco**, **Tabak Träber** und **Rauch-Lounge** (ganze Kuba-Kategorie)
 - **Casa del Habano Stuttgart** (erste Seite; dort steht alles Lieferbare)
 - **Cigarrenversand24** (Habanos-Liste plus die vom Shop gepflegte Liste verfügbarer Habanos)
 

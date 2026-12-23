@@ -38,7 +38,7 @@ kein Entwickler: Antworten auf Deutsch, Technik in einfachen Worten.
 | `bot.json` | Steckbrief für die lokale **Bot-Zentrale** des Nutzers (eigene App außerhalb dieses Repos: `Desktop\05_Hyperfokus & Deepdive\Bot-Zentrale`, Ansicht `static/views/bestand.js`). Enthält Shopnamen (Test prüft Gleichstand mit `SHOPS`), Datendateien, Workflow-Knöpfe. Neuer Shop → auch hier eintragen. Der Wunschlisten-Abgleich der App ist ein JS-Nachbau von `wish_for()` – bei Regeländerungen dort mitziehen |
 | `tests/` | pytest; `conftest.py` leitet `STATE_FILE`, `LOG_FILE`, `WISH_FILE` in ein Temp-Verzeichnis um |
 
-## Die 35 Shops (`SHOPS` in waechter.py)
+## Die 37 Shops (`SHOPS` in waechter.py)
 
 Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält nur Lieferbares
 (fehlt etwas, gilt es als ausverkauft; Neues heißt dann „neu oder wieder da“);
@@ -81,6 +81,8 @@ Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält 
 | helgoland | Onlineshop Helgoland | Shopware 6, Knopf „Benachrichtigen“ = ausverkauft | voll |
 | tabakbrucker | Tabak Brucker | eigenes System, nur „sofort versandbereit“ zählt, nur Herkunftsland Kuba | voll |
 | lacasadetabaco | La Casa del Tabaco | Lightspeed, `?limit=100&format=json`, 2 s Pause laut robots.txt | voll |
+| tabaktraeber | Tabak Träber | modified eCommerce, Herstellerseite „5th Avenue“ (26 Seiten `:.:1:N.html`), nur Kuba-Marken unter `/Zigarren/`; Lieferbares wird auf der Produktseite nachgeprüft (Liste irrt vereinzelt) | voll |
+| rauchlounge | Rauch-Lounge (Heinsberg) | JTL mit eigenem Aufbau, Seiten `_sN`, Vermerk „ausverkauft“ | voll |
 
 **Bewusst nicht dabei:** Zigarrenschachtel (Cloudflare blockt GitHub; Code auskommentiert),
 Tabak-Kontor Leipzig (`tabakkontor`, seit 28.11.2026 HTTP 403 für GitHub, vom Laptop aus ladbar =
@@ -95,15 +97,16 @@ schon geprüft und warum sie nicht eingebaut wurden, steht unter „Geprüfte Sh
 
 ### Geprüfte Shops ohne Einbau (23.12.2026)
 
-- **Gleiche Firma, gleiches Lager:** zigarrenwelt.de und rauchr.de (Tabac Benden = Casa Benden), cigarmaxx.de
+- **Gleiche Firma, gleiches Lager:** zigarrenwelt.de, rauchr.de und hacico.de (Tabac Benden = Casa Benden), cigarmaxx.de
   (Solid Taste = Noblego), la-casa-del-habano-koblenz.de (Pipe House), la-casa-del-habano.com
   (Peter Heinrichs), tabacum.de (= Casa del Habano Stuttgart).
 - **Kein verlässlicher Lagerstand:** Pfeifen Huber (Liste „verfügbare“ passt nicht zu den Produktseiten),
   cigarrenversand.de (Weinig; Schnittstelle meldet alles als vorrätig, die Seite sagt „Nicht verfügbar“),
-  tabakpfeife24, humidor-import, der-schnapsstodl.de.
+  tabakpfeife24, humidor-import, der-schnapsstodl.de, peakfein-shop.de.
 - **Blockt:** lcdh-bonn.de (Schnittstelle HTTP 403), tabakguru.de (Cloudflare), tabak-vogt.de (robots.txt).
-- **Keine Havannas online:** Tabak Träber, Veicht, Pfeifen Shop Online (zurzeit leer), Dürninger (Onlineshop
+- **Keine Havannas online:** Veicht, Pfeifen Shop Online (zurzeit leer), Dürninger (Onlineshop
   eingestellt), Schneiderwind (Kategorie abgeschaltet), Cigarren Schum (Umbau), Duske & Duske (nicht erreichbar).
+- **Sitz nicht in Deutschland:** zigarreshop.de (Wien), konradlifestyle.com (Schweiz).
 - **Zurückgestellt:** zigarrenschmiede.com, thecigarsmoker.com, ludwig-tabakwaren.de.
 
 ## Ablauf eines Laufs
