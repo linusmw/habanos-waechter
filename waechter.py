@@ -724,8 +724,9 @@ def fetch_noblego(session: requests.Session) -> list[Item]:
 
 
 def fetch_zigarrede(session: requests.Session) -> list[Item]:
-    base = "https://www.zigarre.de/kubanische-zigarren.html?product_list_limit=96"
-    items, total = collect_pages(session, lambda p: f"{base}&p={p}", parse_zigarrede)
+    # Laut robots.txt ist Blättern mit ?p=N erlaubt, andere Seitengrößen (product_list_limit) nicht
+    base = "https://www.zigarre.de/kubanische-zigarren.html"
+    items, total = collect_pages(session, lambda p: base if p == 1 else f"{base}?p={p}", parse_zigarrede)
     if not items:
         raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
     if total and len(items) < total:
@@ -774,6 +775,71 @@ def make_jtl_fetcher(base: str) -> Callable[[requests.Session], list[Item]]:
             session, lambda p: (base if p == 1 else f"{base}_s{p}") + "?availability=1", parse_jtl_list)
         return items
     return fetch
+
+
+def parse_dalay(html: str) -> tuple[list[Item], int | None]:
+    """dalayzigarren.de, Kategorieliste ohne Filter (JTL NOVA). Es zählt das Etikett auf dem
+    Bild ("Nicht lieferbar", "Demnächst bei uns", "einige Variationen Verfügbar"). Die versteckte
+    Angabe "alles: ..., Teil: ..." steht bei Artikeln ohne Packungsauswahl immer auf True und
+    taugt nur als Gegenprobe bei Artikeln mit Auswahl."""
+    soup = BeautifulSoup(html, "html.parser")
+    m = re.search(r"Artikel\s+\d+\s*-\s*\d+\s+von\s+(\d+)", soup.get_text(" "))
+    items: list[Item] = []
+    for box in _top_level(soup.select("#product-list div.productbox")):
+        link = box.select_one(".productbox-title a")
+        if not link:
+            continue
+        ribbon = box.select_one(".ribbon")
+        note = clean(ribbon.get_text()).lower() if ribbon else ""
+        stock = re.search(r"alles:\s*(\w+),\s*Teil:\s*(\w+)", box.get_text(" "))
+        available = (not re.search(r"nicht lieferbar|ausverkauft|demnächst", note)
+                     and (stock is None or "True" in stock.groups()))
+        partly = "variation" in note
+        price = _price(box.select_one(".productbox-price"))
+        if box.select_one(".pricestarting"):
+            price = f"ab {price}"
+        url = link.get("href", "")
+        items.append(Item(key=url, name=clean(link.get_text()),
+                          pack="nur einzelne Packungen" if available and partly else "",
+                          price=price, url=url, available=available, group=url))
+    return items, int(m.group(1)) if m else None
+
+
+DALAY_FULL_EVERY = 25 * 60                  # Sekunden; dazwischen reicht Seite 1
+_dalay_last: dict = {"time": None, "rest": []}
+
+
+def fetch_dalay(session: requests.Session) -> list[Item]:
+    """Den Filter '?availability=1' untersagt die robots.txt des Shops, außerdem fehlen dort
+    Artikel, von denen nur einzelne Packungen da sind. Deshalb die ganze Liste (12 Seiten).
+    Komplett Lieferbares steht immer auf Seite 1: Die 5-Minuten-Nachprüfung liest nur diese
+    und übernimmt den Rest vom letzten vollen Durchgang."""
+    base = "https://www.dalayzigarren.de/kubanische-zigarren"
+    last = _dalay_last["time"]
+    if last is not None and time.monotonic() - last < DALAY_FULL_EVERY:
+        first, _ = parse_dalay(get(session, base))
+        if not first:
+            raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+        seen = {i.key for i in first}
+        return [i for i in first if i.available] + [i for i in _dalay_last["rest"] if i.key not in seen]
+    pages: list[list[Item]] = []
+
+    def parse(html: str) -> tuple[list[Item], int | None]:
+        result = parse_dalay(html)
+        pages.append(result[0])
+        return result
+
+    items, total = collect_pages(session, lambda p: base if p == 1 else f"{base}_s{p}", parse)
+    if not items or total is None:
+        raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+    if len(items) < total:
+        raise FetchError(f"Nur {len(items)} von {total} Artikeln gelesen")
+    first_keys = {i.key for i in pages[0]}
+    _dalay_last.update(time=time.monotonic(),
+                       rest=[i for i in items if i.available and i.key not in first_keys])
+    # nur Lieferbares zurückgeben (Modus "nur_lieferbar"), sonst gäbe es beim Umstieg
+    # auf einen Schlag rund 280 Meldungen über neu gelistete Artikel
+    return [i for i in items if i.available]
 
 
 def fetch_peterheinrichs(session: requests.Session) -> list[Item]:
@@ -929,8 +995,7 @@ SHOPS = [
     # Shop("zigarrenschachtel", "Zigarrenschachtel", "nur_lieferbar",
     #      make_jtl_fetcher("https://www.zigarrenschachtel.de/kubanische-zigarren")),
     Shop("tabacstore", "Tabacstore", "nur_lieferbar", fetch_tabacstore),
-    Shop("dalay", "Dalay Zigarren", "nur_lieferbar",
-         make_jtl_fetcher("https://www.dalayzigarren.de/kubanische-zigarren")),
+    Shop("dalay", "Dalay Zigarren", "nur_lieferbar", fetch_dalay),
     Shop("peterheinrichs", "Peter Heinrichs", "voll", fetch_peterheinrichs),
     Shop("falkum", "Tabakhaus Falkum", "voll", fetch_falkum),
     Shop("ccigars", "c-cigars", "voll",

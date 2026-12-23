@@ -598,6 +598,54 @@ def test_accessory_filter():
         "Trinidad Short", "Partagas Linea Maestra Geschenkbox", "Cohiba Short Year of the Snake 88er-Kiste"]
 
 
+def test_dalay_category_parser():
+    items, total = w.parse_dalay(read("dalay_kategorie.html"))
+    assert total == 284
+    got = {i.name: (i.available, i.pack, i.price) for i in items}
+    assert got == {
+        "Montecristo Short - Year of the Snake - Limited Edition": (True, "", "116,40 €"),   # Etikett "Bestseller"
+        "H.Upmann Jar (Porzellantopf) (LEER)": (True, "", "250,00 €"),
+        "Trinidad Robusto Extra 55 Aniversario": (False, "", "ab 75,00 €"),                   # "Demnächst bei uns"
+        "Cohiba Behike Selección": (False, "", "1.800,00 €"),   # versteckte Angabe sagt fälschlich True
+        "Cohiba Panetelas": (True, "nur einzelne Packungen", "ab 31,00 €"),
+    }
+
+
+def _dalay_pages(monkeypatch, pages, total):
+    calls = []
+    monkeypatch.setattr(w, "PAUSE_BETWEEN_PAGES", 0)
+    monkeypatch.setattr(w, "_dalay_last", {"time": None, "rest": []})
+
+    def fake_get(session, url, allow_404=False):
+        n = int(url.rsplit("_s", 1)[1]) if "_s" in url else 1
+        calls.append(n)
+        assert "availability" not in url                # untersagt die robots.txt
+        return str(n if n in pages else 1)              # hinter dem Ende kommt wieder Seite 1
+
+    monkeypatch.setattr(w, "get", fake_get)
+    monkeypatch.setattr(w, "parse_dalay", lambda html: (list(pages[int(html)]), total))
+    return calls
+
+
+def test_dalay_full_read_then_only_first_page(monkeypatch):
+    pages = {1: [mk("a", True), mk("b", False)], 2: [mk("c", False)], 3: [mk("d", True)]}
+    calls = _dalay_pages(monkeypatch, pages, 4)
+    assert [i.key for i in w.fetch_dalay(None)] == ["a", "d"]
+    calls.clear()
+    pages[1] = [mk("c", True), mk("b", False)]          # a ausverkauft, c neu da
+    assert [i.key for i in w.fetch_dalay(None)] == ["c", "d"]
+    assert calls == [1]
+    w._dalay_last["time"] -= w.DALAY_FULL_EVERY         # nächster halbstündlicher Lauf
+    pages[2], pages[3] = [mk("a", False)], [mk("d", False)]
+    assert [i.key for i in w.fetch_dalay(None)] == ["c"]
+
+
+def test_dalay_incomplete_list_is_error(monkeypatch):
+    _dalay_pages(monkeypatch, {1: [mk("a", True)]}, 284)
+    with pytest.raises(w.FetchError):
+        w.fetch_dalay(None)
+
+
 def test_paulbugge_parser():
     items = w.parse_paulbugge(read("paulbugge_page.html"))
     assert [(i.name, i.pack, i.price, i.available) for i in items] == [

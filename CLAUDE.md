@@ -48,10 +48,10 @@ Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält 
 | casabenden ⚡ | Casa Benden | eigene Seite, `?nur_lieferbar=1`, Blättern über `von=` | nur_lieferbar |
 | brinkmann ⚡ | Brinkmann Finest | Kategorie Kuba (listet nur Kaufbares) | nur_lieferbar |
 | noblego | Noblego | Magento | voll |
-| zigarrede | zigarre.de | Magento | voll |
+| zigarrede | zigarre.de | Magento, `?p=N` (`product_list_limit` untersagt die robots.txt) | voll |
 | wolsdorff ⚡ | Wolsdorff | Shopware 6 (`is-out-of-stock`) | voll |
 | tabacstore ⚡ | Tabacstore | Shopware 6, `?immediately-available=1` | nur_lieferbar |
-| dalay ⚡ | Dalay Zigarren | JTL NOVA, `?availability=1`, Seiten `_sN` | nur_lieferbar |
+| dalay ⚡ | Dalay Zigarren | JTL NOVA, ganze Kategorie (12 Seiten `_sN`), Etikett auf dem Bild zählt; Nachprüfung liest nur Seite 1 (`fetch_dalay`) | nur_lieferbar |
 | peterheinrichs | Peter Heinrichs | Shopware 6, `order=name-asc` | voll |
 | falkum | Tabakhaus Falkum | Magento | voll |
 | ccigars ⚡ | c-cigars | Shopify `products.json` | voll |
@@ -177,6 +177,12 @@ Commits im Namen des Nutzers:
   wieder entfernt. Jede Rückkehr wird gemeldet.
 - Zigarrentraum: eine mehrtägige Sonderaktion (13.–15.10.2026, jeden Tag eine andere Zigarre)
   ist aus `historie.csv` herausgenommen, weil sie das Muster verfälscht.
+
+- **Stille Shops geprüft (23.12.2026):** Brinkmann liest richtig (14 von 14 Artikeln, dort ändert sich
+  nur selten etwas). Tabacstore liest richtig: Der Filter „sofort verfügbar“ lässt nur dauerhaft
+  lieferbare Zigarillos (Club, Mini, Short …) weg, alle lieferbaren Zigarren sind drin. Dalay hatte einen
+  Lesefehler: Der Filter `?availability=1` verschweigt Artikel, von denen nur einzelne Packungen da
+  sind, und ist per robots.txt untersagt → `fetch_dalay` liest die ganze Kategorie.
 
 ## Bekannte Muster (Stand Mitte November 2026)
 
