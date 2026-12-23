@@ -711,6 +711,35 @@ def test_lightspeed_parser_and_paging(monkeypatch):
         w.fetch_lacasadetabaco(None)
 
 
+def test_humidorado_parser(monkeypatch):
+    items = w.parse_humidorado(read("humidorado_page.html"))
+    assert [(i.name, i.price, i.available) for i in items] == [
+        ("Trinidad Reyes", "34,00 €", True), ("Trinidad Vigia", "53,00 €", False),
+        ("Cohiba Mini Limited Edition", items[2].price, True)]
+    monkeypatch.setattr(w, "get", lambda s, url, allow_404=False: read("humidorado_page.html"))
+    assert len(w.fetch_humidorado(None)) == 2
+
+
+def test_estacion_reads_all_brand_pages(monkeypatch):
+    monkeypatch.setattr(w, "PAUSE_BETWEEN_PAGES", 0)
+    brands = [f"https://estacion-cigars.de/marke{n}-zigarren-kuba" for n in range(11)]
+    calls = []
+
+    def fake_get(session, url, allow_404=False):
+        calls.append(url)
+        if url.endswith("/zigarren-kuba"):
+            return "".join(f'<a href="{b}">x</a><a href="{b}">x</a>' for b in brands)
+        return read("estacion_trinidad.html")
+
+    monkeypatch.setattr(w, "get", fake_get)
+    got = [(i.name, i.available) for i in w.fetch_estacion(None)]
+    assert got == [("Trinidad Reyes", True), ("Trinidad Coloniales", False)]
+    assert calls[1:] == brands
+    brands[:] = brands[:3]
+    with pytest.raises(w.FetchError):
+        w.fetch_estacion(None)
+
+
 def test_rauchlounge_parser():
     assert [(i.name, i.price, i.available) for i in w.parse_rauchlounge(read("rauchlounge_page.html"))] == [
         ("Cohiba Club 20er Zigarillos", "22,90 €", False),

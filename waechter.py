@@ -509,6 +509,24 @@ def parse_traeber(html: str) -> tuple[list[Item], int | None]:
     return items, int(m.group(1)) if m else None
 
 
+def parse_humidorado(html: str) -> list[Item]:
+    """humidorado.de (Gambio), Kategorie "Verfügbare kubanische Zigarren". Dort stehen auch
+    Artikel mit dem Etikett "NICHT VERFÜGBAR"; das geht dem Etikett "verfügbar" vor."""
+    soup = BeautifulSoup(html, "html.parser")
+    items: list[Item] = []
+    for box in soup.select(".product-container"):
+        link = box.select_one("a.product-url[href]")
+        if not link:
+            continue
+        ribbons = " ".join(r.get_text(" ") for r in box.select(".ribbons span")).lower()
+        url = link["href"]
+        items.append(Item(key=url, name=clean(link.get_text()), pack="",
+                          price=_price(box.select_one(".current-price-container")).replace("EUR", "€"),
+                          url=url, available=not re.search(r"nicht verfügbar|ausverkauft", ribbons),
+                          group=url))
+    return items
+
+
 def parse_brucker(html: str) -> list[Item]:
     """tabak-brucker.de, Kategorie kubanische Zigarren. Nur "sofort versandbereit" ist lieferbar
     ("bald wieder verfügbar" und "Zurzeit nicht lieferbar" nicht). Der Shop blendet auch
@@ -950,6 +968,31 @@ def fetch_rauchlounge(session: requests.Session) -> list[Item]:
     return items
 
 
+def fetch_humidorado(session: requests.Session) -> list[Item]:
+    items = parse_humidorado(get(session, "https://humidorado.de/zigarren/kuba/verfuegbare-kubanische-zigarren/"))
+    if not items:
+        raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+    return [i for i in items if i.available]
+
+
+def fetch_estacion(session: requests.Session) -> list[Item]:
+    # Die Kuba-Seite zeigt nur Marken; jede Markenseite listet alle Artikel mit Etikett
+    # ("Auf Lager" / "Ausverkauft") im selben Aufbau wie bei Dalay.
+    soup = BeautifulSoup(get(session, "https://estacion-cigars.de/zigarren-kuba"), "html.parser")
+    pages = list(dict.fromkeys(a["href"] for a in soup.select('a[href$="-zigarren-kuba"]')))
+    if len(pages) < 10:
+        raise FetchError(f"Nur {len(pages)} Marken gefunden (Seitenaufbau geändert?)")
+    items: list[Item] = []
+    for url in pages:
+        time.sleep(PAUSE_BETWEEN_PAGES)
+        page_items, _ = parse_dalay(get(session, urljoin("https://estacion-cigars.de/", url)))
+        items.extend(page_items)
+    items = dedupe(items)
+    if not items:
+        raise FetchError("Keine Produkte gefunden (Seitenaufbau geändert?)")
+    return items
+
+
 TRAEBER_MAX_CHECKS = 40
 
 
@@ -1303,6 +1346,8 @@ SHOPS = [
     Shop("lacasadetabaco", "La Casa del Tabaco", "voll", fetch_lacasadetabaco, BOT_USER_AGENT),
     Shop("tabaktraeber", "Tabak Träber", "voll", fetch_traeber, BOT_USER_AGENT),
     Shop("rauchlounge", "Rauch-Lounge", "voll", fetch_rauchlounge, BOT_USER_AGENT),
+    Shop("humidorado", "El Humidorado", "nur_lieferbar", fetch_humidorado, BOT_USER_AGENT),
+    Shop("estacion", "Estación Cigars", "voll", fetch_estacion, BOT_USER_AGENT),
 ]
 
 
@@ -1548,6 +1593,8 @@ SHOP_URLS = {
     "lacasadetabaco": "https://www.lacasadetabaco.de/zigarren/kubanische-zigarren/",
     "tabaktraeber": "https://www.tabak-traeber.de/Zigarren/Kuba-Havanna:::1_2.html",
     "rauchlounge": "https://www.rauch-lounge.com/kubanische-zigarren",
+    "humidorado": "https://humidorado.de/zigarren/kuba/verfuegbare-kubanische-zigarren/",
+    "estacion": "https://estacion-cigars.de/zigarren-kuba",
 }
 
 SECTIONS = [  # Reihenfolge, Überschrift in der Nachricht, Kurzform für den Titel
