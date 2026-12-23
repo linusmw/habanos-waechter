@@ -222,6 +222,104 @@ def test_full_run(monkeypatch, tmp_path):
     assert not any("Panatelas" in p for p in pushes)
 
 
+def _ausfall_setup(monkeypatch, shops_down, sent):
+    names = {"herzog": "Zigarren Herzog", "noblego": "Noblego", "falkum": "Tabakhaus Falkum"}
+    clock = ["2026-12-10T08:30:00+00:00"]
+    item = w.Item("k", "Cohiba Siglo I", "", "", "u", True)
+
+    def fake(shop_id):
+        def fetch(session):
+            if shop_id in shops_down:
+                raise w.FetchError("kaputt")
+            return [item]
+        return fetch
+
+    monkeypatch.setattr(w, "SHOPS", [w.Shop(i, n, "voll", fake(i)) for i, n in names.items()])
+    monkeypatch.setattr(w, "now_iso", lambda: clock[0])
+    monkeypatch.setattr(w, "push", lambda title, message, **kw: sent.append((title, message)) or True)
+    return clock
+
+
+def test_failure_reminder_once_per_day(monkeypatch):
+    down, sent = {"herzog", "noblego"}, []
+    clock = _ausfall_setup(monkeypatch, down, sent)
+    w.STATE_FILE.write_text(json.dumps({"shops": {
+        "herzog": {"items": {}, "failures": 4109, "last_ok_day": "2026-12-08"},
+        "noblego": {"items": {}, "failures": 40}}}), encoding="utf-8")
+    clock[0] = "2026-12-10T07:30:00+00:00"          # 8:30 Uhr deutscher Zeit: noch still
+    w.run()
+    assert sent == []
+    clock[0] = "2026-12-10T08:30:00+00:00"
+    w.run()
+    w.run(only=["falkum"])                          # Nachprüfung am selben Tag: keine zweite
+    assert [t for t, _ in sent] == ["2 Shops fallen weiter aus"]
+    assert "• Zigarren Herzog: zuletzt gelesen 08.12.2026" in sent[0][1]
+    assert "• Noblego: zuletzt gelesen noch nie" in sent[0][1]
+    assert "Falkum" not in sent[0][1]
+    down.discard("noblego")
+    clock[0] = "2026-12-11T08:30:00+00:00"
+    w.run()
+    assert [t for t, _ in sent[1:]] == ["Noblego wieder erreichbar", "1 Shop fällt weiter aus"]
+    down.clear()
+    clock[0] = "2026-12-12T08:30:00+00:00"
+    w.run()
+    assert [t for t, _ in sent[3:]] == ["Zigarren Herzog wieder erreichbar"]
+
+
+def test_failure_reminder_waits_a_day_after_first_warning(monkeypatch):
+    sent = []
+    clock = _ausfall_setup(monkeypatch, {"herzog"}, sent)
+    for _ in range(12):
+        w.run()
+    assert [t for t, _ in sent] == ["Problem mit Zigarren Herzog"]
+    clock[0] = "2026-12-11T08:30:00+00:00"
+    w.run()
+    assert [t for t, _ in sent[1:]] == ["1 Shop fällt weiter aus"]
+
+
+def test_failure_reminder_retries_when_push_fails(monkeypatch):
+    sent = []
+    _ausfall_setup(monkeypatch, {"herzog"}, sent)
+    w.STATE_FILE.write_text(json.dumps({"shops": {"herzog": {"items": {}, "failures": 9}}}), encoding="utf-8")
+    monkeypatch.setattr(w, "push", lambda *a, **kw: False)
+    w.run()
+    assert "failure_reminder_day" not in json.loads(w.STATE_FILE.read_text(encoding="utf-8"))
+    monkeypatch.setattr(w, "push", lambda title, message, **kw: sent.append(title) or True)
+    w.run()
+    assert sent == ["1 Shop fällt weiter aus"]
+
+
+def test_failure_reminder_ignores_deactivated_shops():
+    state = {"shops": {"tabakkontor": {"failures": 1160, "last_ok_day": "2026-11-28"}}}
+    assert "tabakkontor" not in {s.id for s in w.SHOPS}
+    assert w.failure_reminder(state, w.SHOPS, "2026-12-10T12:00:00+00:00") is None
+
+
+def test_status_hides_deactivated_shops(capsys):
+    old = {"items": {"1": {"name": "Cohiba Siglo I", "available": True}}}
+    w.STATE_FILE.write_text(json.dumps({"shops": {"tabakkontor": old, "noblego": old}}), encoding="utf-8")
+    w.show_status()
+    out = capsys.readouterr().out
+    assert "Noblego: 1 verfügbar" in out and "tabakkontor" not in out
+
+
+def test_herzog_uses_renamed_collection(monkeypatch):
+    """Die Kategorie 'kuba' heißt seit 08.12.2026 'kubanische-zigarren'."""
+    monkeypatch.setattr(w, "PAUSE_BETWEEN_PAGES", 0)
+    urls = []
+
+    def fake_get_json(session, url, timeout=30):
+        urls.append(url)
+        page = {"id": 1, "handle": "reyes", "title": "Reyes", "vendor": "Trinidad",
+                "variants": [{"id": 9, "title": "Einzelzigarre", "price": "34", "available": True}]}
+        return {"products": [page] if "page=1" in url else []}, {}
+
+    monkeypatch.setattr(w, "get_json", fake_get_json)
+    shop = next(s for s in w.SHOPS if s.id == "herzog")
+    assert [(i.key, i.name) for i in shop.fetch(None)] == [("9", "Trinidad Reyes")]
+    assert all("/collections/kubanische-zigarren/" in u for u in urls)
+
+
 def test_bot_json_matches_shops():
     """bot.json ist der Steckbrief für die Bot-Zentrale: Shopnamen müssen zu SHOPS passen."""
     manifest = json.loads((Path(w.__file__).with_name("bot.json")).read_text(encoding="utf-8"))

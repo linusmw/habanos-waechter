@@ -36,7 +36,7 @@ kein Entwickler: Antworten auf Deutsch, Technik in einfachen Worten.
 | `bot.json` | Steckbrief für die lokale **Bot-Zentrale** des Nutzers (eigene App außerhalb dieses Repos: `Desktop\05_Hyperfokus & Deepdive\Bot-Zentrale`, Ansicht `static/views/bestand.js`). Enthält Shopnamen (Test prüft Gleichstand mit `SHOPS`), Datendateien, Workflow-Knöpfe. Neuer Shop → auch hier eintragen. Der Wunschlisten-Abgleich der App ist ein JS-Nachbau von `wish_for()` – bei Regeländerungen dort mitziehen |
 | `tests/` | pytest; `conftest.py` leitet `STATE_FILE`, `LOG_FILE`, `WISH_FILE` in ein Temp-Verzeichnis um |
 
-## Die 21 Shops (`SHOPS` in waechter.py)
+## Die 20 Shops (`SHOPS` in waechter.py)
 
 Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält nur Lieferbares
 (fehlt etwas, gilt es als ausverkauft; Neues heißt dann „neu oder wieder da“);
@@ -63,10 +63,11 @@ Modus `voll` = Seite zeigt auch Ausverkauftes; `nur_lieferbar` = Liste enthält 
 | nobbis ⚡ | Nobbis Tabakwelt | WooCommerce Store API, Kategorie-ID 53 | voll |
 | paulbugge | Paul Bugge | eigenes System, `?page=N`, Punkt `forestgreen` = lieferbar, `red` = nicht | voll |
 | cigarrenversand24 | Cigarrenversand24 | OXID: „Habanos-Specialist“-Liste + handgepflegte Liste „Unsere VERFÜGBAREN Habanos“, zusammengeführt über `anid` | voll |
-| tabakkontor | Tabak-Kontor Leipzig | VirtueMart, Kategorie `cuba` → Marken → Linien durchlaufen | voll |
-| herzog ⚡ | Zigarren Herzog | Shopify, Marke aus `vendor` voranstellen | voll |
+| herzog ⚡ | Zigarren Herzog | Shopify, Kollektion `kubanische-zigarren` (hieß bis 08.12.2026 `kuba`), Marke aus `vendor` voranstellen | voll |
 
 **Bewusst nicht dabei:** Zigarrenschachtel (Cloudflare blockt GitHub; Code auskommentiert),
+Tabak-Kontor Leipzig (`tabakkontor`, seit 28.11.2026 HTTP 403 für GitHub, vom Laptop aus ladbar =
+Sperre, nicht umgehen; in `SHOPS` auskommentiert, `fetch_tabakkontor` und Bestand in `state.json` bleiben),
 CIGARWORLD (gleiche Firma und gleiches Lager wie Casa Benden → doppelte Meldungen;
 `fetch_cigarworld` existiert noch, ist nicht in `SHOPS`).
 
@@ -89,6 +90,8 @@ Rauchr, Veicht, Dürninger. Vorher prüfen, ob Havannas mit Lagerstand online st
    (`NON_HABANOS`: VegaFina, Maria Mancini) fliegen bei allen Shops raus.
 3. `plausible()` schützt vor halb geladenen Seiten (Vergleich mit `last_count`); Fehler ändern
    den Bestand nicht. Nach 6 Fehlläufen in Folge gibt es eine Warnung, dann eine Entwarnung.
+   Dazwischen erinnert `failure_reminder()` ab dem Folgetag höchstens einmal täglich (ab 9 Uhr
+   deutscher Zeit) gesammelt an alle ausgefallenen Shops (`failure_reminder_day` in `state.json`).
 4. `compare()` erzeugt Ereignisse: `wieder_da`, `neu`, `neu_oder_wieder`, `neu_nicht_lieferbar`,
    `ausverkauft` (nur protokolliert, nie gepusht; mit `verfuegbar_stunden`).
    Der erste Lauf eines Shops ist nur Ausgangsbestand.

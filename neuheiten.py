@@ -42,7 +42,7 @@ WIEDER_ONLINE_AB = timedelta(days=2)
 SHOPIFY = [  # (Shopname, Basis, Kollektion, Marke aus 'vendor' voranstellen)
     ("c-cigars", "https://c-cigars.de", "kubanische-zigarren", False),
     ("La Galana", "https://lagalana.de", "habanos-zigarren", False),
-    ("Zigarren Herzog", "https://zigarren-herzog.com", "kuba", True),
+    ("Zigarren Herzog", "https://zigarren-herzog.com", "kubanische-zigarren", True),
 ]
 WOO = [  # (Shopname, Basis, Kategorie-Slug, Marke aus der Store API voranstellen)
     ("Zigarrentraum", "https://www.zigarrentraum.de", "kubanische-zigarren", False),

@@ -20,7 +20,6 @@ Prüft jede halbe Stunde (zur vollen und halben Stunde, Takt über cron-job.org)
 - **Pipe House** und **Nobbis Tabakwelt** (Shop-Schnittstelle, bei Pipe House jede Packungsgröße einzeln)
 - **Paul Bugge** (ganze Kuba-Kategorie)
 - **Cigarrenversand24** (Habanos-Liste plus die vom Shop gepflegte Liste verfügbarer Habanos)
-- **Tabak-Kontor Leipzig** (alle Marken und Linien der Kategorie Cuba)
 
 und schickt dir **eine Push-Nachricht pro Shop** aufs Handy (mit allen Zigarren, Packungen und
 Preisen darin), wenn
@@ -85,7 +84,9 @@ Ab jetzt läuft alles jede halbe Stunde von selbst.
 - **Erster Lauf je Shop = Ausgangsbestand.** Alarme gibt es erst für Änderungen danach.
 - **Ausfälle:** Ist ein Shop 6 Läufe in Folge (3 Stunden) nicht lesbar (Seite umgebaut, Blockade),
   bekommst du eine Warnung und eine Entwarnung, sobald es wieder klappt. Fehlerhafte Läufe
-  verändern den gespeicherten Bestand nicht, damit es keine Fehlalarme gibt.
+  verändern den gespeicherten Bestand nicht, damit es keine Fehlalarme gibt. Solange Shops
+  ausfallen, kommt ab dem nächsten Tag höchstens einmal täglich (ab 9 Uhr) eine gesammelte
+  Erinnerung mit dem Datum, an dem der Shop zuletzt gelesen werden konnte.
 - **Eine Nachricht pro Shop:** Kommen bei einem Shop mehrere Zigarren gleichzeitig, gibt es eine
   Sammelnachricht, z. B. „Noblego: 2 wieder da, 1 neu“, darunter jede Zigarre mit allen Packungen
   und Preisen. Antippen öffnet den Shop (bei nur einer Zigarre direkt deren Seite).
@@ -154,6 +155,8 @@ python -m pytest -q                   # Tests (pip install pytest)
 
 - **Zigarrenschachtel**: Der Bot-Schutz des Shops (Cloudflare) blockiert Abrufe von GitHub.
   Der Parser ist im Code vorhanden, aber deaktiviert.
+- **Tabak-Kontor Leipzig**: Der Shop weist Abrufe von GitHub seit dem 28.11.2026 ab (HTTP 403).
+  Der Abruf ist im Code vorhanden, aber deaktiviert.
 
 - **CIGARWORLD**: gehört zu Casa Benden und hat dasselbe Lager; würde nur doppelt melden.
   Der Abruf ist im Code vorhanden (`fetch_cigarworld`), aber nicht aktiv.

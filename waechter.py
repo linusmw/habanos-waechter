@@ -57,6 +57,7 @@ USER_AGENT = (
 )
 PAUSE_BETWEEN_PAGES = 1.5   # Sekunden; schont die Shops
 FAILURE_ALERT_AFTER = 6     # nach so vielen Fehlläufen in Folge warnen
+REMINDER_FROM_HOUR = 9      # tägliche Ausfall-Erinnerung frühestens um diese Uhrzeit (deutsche Zeit)
 
 
 class FetchError(Exception):
@@ -951,9 +952,11 @@ SHOPS = [
          make_woo_fetcher("https://www.nobbis-tabakwelt.de", "53")),
     Shop("paulbugge", "Paul Bugge", "voll", fetch_paulbugge),
     Shop("cigarrenversand24", "Cigarrenversand24", "voll", fetch_cigarrenversand24),
-    Shop("tabakkontor", "Tabak-Kontor Leipzig", "voll", fetch_tabakkontor),
+    # Tabak-Kontor Leipzig ist deaktiviert: Der Shop weist Abrufe von GitHub-Servern seit
+    # 28.11.2026 ab (HTTP 403). Abruf, Parser, Tests und gespeicherter Bestand bleiben erhalten.
+    # Shop("tabakkontor", "Tabak-Kontor Leipzig", "voll", fetch_tabakkontor),
     Shop("herzog", "Zigarren Herzog", "voll",
-         make_shopify_fetcher("https://zigarren-herzog.com", "kuba", brand_from_vendor=True)),
+         make_shopify_fetcher("https://zigarren-herzog.com", "kubanische-zigarren", brand_from_vendor=True)),
 ]
 
 
@@ -1176,7 +1179,7 @@ SHOP_URLS = {
     "dominique": "https://www.dominiquelondon.de/shop/category/kubanische-zigarren-196",
     "cigarworld": "https://www.cigarworld.de/zigarren/kuba?nur_lieferbar=1",
     "starkezigarren": "https://www.starkezigarren.de/Kubanische-Zigarren-kaufen?availability=1",
-    "herzog": "https://zigarren-herzog.com/collections/kuba",
+    "herzog": "https://zigarren-herzog.com/collections/kubanische-zigarren",
     "pipehouse": "https://pipehouse.de/cigarren/kubanische-zigarren/",
     "nobbis": "https://www.nobbis-tabakwelt.de/zigarren/kubanische-zigarren/",
     "paulbugge": "https://www.paul-bugge.com/kubanische-zigarren",
@@ -1351,6 +1354,32 @@ def fetch_shop(shop: Shop) -> tuple[list[Item], list[str]]:
     items = [i for i in shop.fetch(make_session()) if is_wanted(i)]
     return items, SKIPPED_PAGES.pop(shop.id, [])
 
+
+def failure_reminder(state: dict, shops: list[Shop], timestamp: str) -> tuple[str, str] | None:
+    """Tägliche Sammelerinnerung an Shops, die weiter ausfallen: (Titel, Text) oder None.
+
+    Höchstens einmal je Kalendertag (deutsche Zeit) und erst ab REMINDER_FROM_HOUR. Shops,
+    deren erste Warnung ("Problem mit ...") erst heute kam, sind noch nicht dabei."""
+    local = berlin_time(timestamp)
+    today = local.date().isoformat()
+    if local.hour < REMINDER_FROM_HOUR or state.get("failure_reminder_day") == today:
+        return None
+    down = []
+    for shop in shops:
+        shop_state = state["shops"].get(shop.id, {})
+        if (shop_state.get("failures", 0) >= FAILURE_ALERT_AFTER
+                and shop_state.get("failure_alert_day") != today):
+            down.append((shop_state.get("last_ok_day") or "", shop.name))
+    if not down:
+        return None
+    lines = []
+    for day, name in sorted(down):
+        since = ".".join(reversed(day.split("-"))) if day else "noch nie"
+        lines.append(f"• {name}: zuletzt gelesen {since}")
+    title = "1 Shop fällt weiter aus" if len(down) == 1 else f"{len(down)} Shops fallen weiter aus"
+    return title, "\n".join(lines) + "\n\nVon dort kommen gerade keine Meldungen."
+
+
 def run(dry_run: bool = False, only: list[str] | None = None) -> int:
     state = load_state()
     timestamp = now_iso()
@@ -1381,6 +1410,7 @@ def run(dry_run: bool = False, only: list[str] | None = None) -> int:
             print(f"   Fehler ({fails}. in Folge): {e}")
             if fails == FAILURE_ALERT_AFTER:
                 warnings.append((shop.name, str(e)))
+                shop_state["failure_alert_day"] = berlin_time(timestamp).date().isoformat()
             continue
 
         available = sum(1 for i in current if i.available)
@@ -1390,6 +1420,7 @@ def run(dry_run: bool = False, only: list[str] | None = None) -> int:
         events = compare(shop, shop_state, current, timestamp)
         shop_state["failures"] = 0
         shop_state.pop("last_error", None)
+        shop_state.pop("failure_alert_day", None)
         shop_state["last_ok_day"] = today
         shop_state["last_count"] = len(current)
         if first_run:
@@ -1422,6 +1453,10 @@ def run(dry_run: bool = False, only: list[str] | None = None) -> int:
             push(f"Problem mit {shop_name}",
                  f"Der Shop konnte {FAILURE_ALERT_AFTER}× in Folge nicht gelesen werden:\n{reason}",
                  tags=["warning"], priority=3)
+    reminder = failure_reminder(state, SHOPS, timestamp)
+    if reminder and push(*reminder, tags=["warning"], priority=3):
+        # nur merken, wenn die Nachricht raus ist; sonst versucht es der nächste Lauf erneut
+        state["failure_reminder_day"] = berlin_time(timestamp).date().isoformat()
     save_state(state)
     alerts = sum(1 for e in all_events if e.kind in ALERT_KINDS)
     print(f"Fertig: {alerts} Alarme, {len(all_events)} Ereignisse im Verlauf.")
@@ -1432,8 +1467,10 @@ def show_status() -> None:
     state = load_state()
     names = {s.id: s.name for s in SHOPS}
     for shop_id, shop_state in state.get("shops", {}).items():
+        if shop_id not in names:
+            continue   # deaktivierter Shop: gespeicherter Bestand ist veraltet
         avail = [v for v in shop_state.get("items", {}).values() if v.get("available")]
-        print(f"\n{names.get(shop_id, shop_id)}: {len(avail)} verfügbar")
+        print(f"\n{names[shop_id]}: {len(avail)} verfügbar")
         for v in sorted(avail, key=lambda v: v["name"]):
             print(f"  • {v['name']} {v.get('pack', '')} {v.get('price', '')}".rstrip())
 
