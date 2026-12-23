@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-23 12:31 (deutsche Zeit) · 381 Zugänge · 464× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-23 15:01 (deutsche Zeit) · 382 Zugänge · 469× ausverkauft
 
 ## Überblick je Shop
 
@@ -12,7 +12,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-23 12:31 (deutsche Zeit) · 381 Zugänge 
 | Casa Benden | 14 | 5 | 29 | 2 | 19 Std. |
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Cigarrenversand24 | 23 | 4 | 29 | 2 | 18 Std. |
-| Zigarren Herzog | 20 | 5 | 21 | 0 | 7,1 Tage |
+| Zigarren Herzog | 20 | 5 | 26 | 0 | 9,0 Tage |
 | Zigarrentraum | 15 | 0 | 15 | 1 | 5,8 Tage |
 | La Galana | 14 | 0 | 25 | 3 | 2,6 Tage |
 | c-cigars | 12 | 0 | 34 | 2 | 5,3 Tage |
@@ -29,9 +29,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-23 12:31 (deutsche Zeit) · 381 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃69  Di ▄93  Mi ▄93  Do ▅126  Fr █204  Sa ▂59  So  10
+**Alle Shops:** Mo ▃69  Di ▄93  Mi ▄94  Do ▅126  Fr █204  Sa ▂59  So  10
 
-Nacht ▁20  Morgen ▄100  Vormittag ▂54  Mittag ▇178  Nachmittag █199  Abend ▄103
+Nacht ▁20  Morgen ▄100  Vormittag ▂54  Mittag ▇178  Nachmittag █200  Abend ▄103
 
 ### Wolsdorff (114 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  1  Mi  1  Do ▁14  Fr █83  Sa  1  So  0
@@ -78,10 +78,10 @@ Nacht ▁20  Morgen ▄100  Vormittag ▂54  Mittag ▇178  Nachmittag █199  A
 - Am häufigsten: **Di** (34%), **Mittag** (41%)
 - Wareneingänge im Schnitt alle **4,9 Tage** (zuletzt 2026-11-03 10:30)
 
-### Dalay Zigarren (30 Funde, davon 29 historisch)
-- Wochentage: Mo ▂2  Di █7  Mi ▇6  Do ▆5  Fr ▇6  Sa ▃3  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄7  Nachmittag ▄6  Abend █13
-- Am häufigsten: **Di** (23%), **Abend** (43%)
+### Dalay Zigarren (31 Funde, davon 29 historisch)
+- Wochentage: Mo ▂2  Di █7  Mi █7  Do ▆5  Fr ▇6  Sa ▃3  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄7  Nachmittag ▄7  Abend █13
+- Am häufigsten: **Mi** (23%), **Abend** (42%)
 
 ### Tabak-Kontor Leipzig (30 Funde, davon 2 historisch)
 - Wochentage: Mo ▁2  Di ▂3  Mi ▁1  Do ▆10  Fr █13  Sa  0  So ▁1
