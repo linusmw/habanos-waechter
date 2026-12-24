@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-24 11:45 (deutsche Zeit) · 383 Zugänge · 471× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-24 13:01 (deutsche Zeit) · 386 Zugänge · 473× ausverkauft
 
 ## Überblick je Shop
 
@@ -13,7 +13,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-24 11:45 (deutsche Zeit) · 383 Zugänge 
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Cigarrenversand24 | 23 | 4 | 29 | 2 | 18 Std. |
 | Zigarren Herzog | 20 | 5 | 26 | 0 | 9,0 Tage |
-| Zigarrentraum | 15 | 0 | 15 | 1 | 5,8 Tage |
+| Zigarrentraum | 17 | 1 | 17 | 2 | 6,0 Tage |
 | La Galana | 14 | 0 | 25 | 3 | 2,6 Tage |
 | c-cigars | 13 | 0 | 34 | 2 | 5,3 Tage |
 | zigarre.de | 10 | 0 | 12 | 0 | 40 Std. |
@@ -29,9 +29,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-24 11:45 (deutsche Zeit) · 383 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃69  Di ▄93  Mi ▄94  Do ▅127  Fr █204  Sa ▂59  So  10
+**Alle Shops:** Mo ▃69  Di ▄93  Mi ▄94  Do ▅130  Fr █204  Sa ▂59  So  10
 
-Nacht ▁20  Morgen ▄100  Vormittag ▂55  Mittag ▇178  Nachmittag █200  Abend ▄103
+Nacht ▁20  Morgen ▄100  Vormittag ▂55  Mittag ▇181  Nachmittag █200  Abend ▄103
 
 ### Wolsdorff (114 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  1  Mi  1  Do ▁14  Fr █83  Sa  1  So  0
@@ -56,10 +56,11 @@ Nacht ▁20  Morgen ▄100  Vormittag ▂55  Mittag ▇178  Nachmittag █200  A
 - Tageszeit: Nacht  0  Morgen █14  Vormittag ▇12  Mittag ▅8  Nachmittag ▆10  Abend ▃6
 - Am häufigsten: **Fr** (36%), **Morgen** (28%)
 
-### Zigarrentraum (44 Funde, davon 29 historisch)
-- Wochentage: Mo ▂3  Di ▇10  Mi █12  Do ▅7  Fr ▂3  Sa ▆9  So  0
-- Tageszeit: Nacht  0  Morgen ▄7  Vormittag ▂4  Mittag ▃6  Nachmittag █16  Abend ▆11
-- Am häufigsten: **Mi** (27%), **Nachmittag** (36%)
+### Zigarrentraum (47 Funde, davon 29 historisch)
+- Wochentage: Mo ▂3  Di ▇10  Mi █12  Do ▇10  Fr ▂3  Sa ▆9  So  0
+- Tageszeit: Nacht  0  Morgen ▄7  Vormittag ▂4  Mittag ▄9  Nachmittag █16  Abend ▆11
+- Am häufigsten: **Mi** (26%), **Nachmittag** (34%)
+- Wareneingänge im Schnitt alle **22,2 Tage** (zuletzt 2026-12-24 13:01)
 
 ### Casa Benden (36 Funde, davon 6 historisch)
 - Wochentage: Mo ▅7  Di ▁2  Mi ▇9  Do █11  Fr ▄5  Sa ▁1  So ▁1
@@ -148,6 +149,7 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 
 | Zeit | Shop | Artikel | Beispiele |
 |---|---|---:|---|
+| Do 2026-12-24 13:01 | Zigarrentraum | 3 | Hoyo de Monterrey Epicure No.2, Quai D’orsay No.54, Saint Luis Rey Regios |
 | Sa 2026-12-19 18:01 | Tabakhaus Falkum | 3 | Montecristo Joyitas, Rafael Gonzalez Panetelas Extra, Romeo y Julieta Amantes, einzel |
 | Fr 2026-12-18 13:01 | Wolsdorff | 8 | Cohiba Linea 1492 Siglo II, H. Upmann Half Corona, Hoyo de Monterrey Epicure No. 2 … |
 | Fr 2026-12-18 08:00 | Nobbis Tabakwelt | 5 | Montecristo Medias Coronas, Montecristo No. 2, Montecristo No. 3 … |
@@ -162,7 +164,6 @@ Läufe, in denen bei einem Shop mindestens 3 Artikel gleichzeitig kamen.
 | Di 2026-12-08 17:25 | La Galana | 4 | Hoyo de Monterrey - Flor Extrafina, José L. Piedra - Cazadores, Montecristo - Edmundo … |
 | Fr 2026-12-04 13:00 | Wolsdorff | 12 | Cohiba Linea 1492 Siglo VI, Cohiba Linea Maduro 5 Genios, Cohiba Wide Short 6’S … |
 | Mi 2026-12-02 09:00 | Zigarrentraum | 5 | El Rey Del Mundo Demi-Tasse, Juan Lopez Selección No.1, Montecristo No.5 … |
-| Mi 2026-12-02 04:30 | Dominique London | 3 | Guantanamera Cristales - Pack Of 5 Cigars, Guantanamera Decimos Cello - Pack Of 10 Cigarillos, Montecristo Joyitas - Box Of 25 Cigars |
 
 ## Wie schnell ist die Ware wieder weg?
 
