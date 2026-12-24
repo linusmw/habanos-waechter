@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-23 15:30 (deutsche Zeit) · 382 Zugänge · 471× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-24 11:45 (deutsche Zeit) · 383 Zugänge · 471× ausverkauft
 
 ## Überblick je Shop
 
@@ -15,7 +15,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-23 15:30 (deutsche Zeit) · 382 Zugänge 
 | Zigarren Herzog | 20 | 5 | 26 | 0 | 9,0 Tage |
 | Zigarrentraum | 15 | 0 | 15 | 1 | 5,8 Tage |
 | La Galana | 14 | 0 | 25 | 3 | 2,6 Tage |
-| c-cigars | 12 | 0 | 34 | 2 | 5,3 Tage |
+| c-cigars | 13 | 0 | 34 | 2 | 5,3 Tage |
 | zigarre.de | 10 | 0 | 12 | 0 | 40 Std. |
 | Dominique London | 0 | 8 | 0 | 2 | – |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
@@ -29,9 +29,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-23 15:30 (deutsche Zeit) · 382 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃69  Di ▄93  Mi ▄94  Do ▅126  Fr █204  Sa ▂59  So  10
+**Alle Shops:** Mo ▃69  Di ▄93  Mi ▄94  Do ▅127  Fr █204  Sa ▂59  So  10
 
-Nacht ▁20  Morgen ▄100  Vormittag ▂54  Mittag ▇178  Nachmittag █200  Abend ▄103
+Nacht ▁20  Morgen ▄100  Vormittag ▂55  Mittag ▇178  Nachmittag █200  Abend ▄103
 
 ### Wolsdorff (114 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  1  Mi  1  Do ▁14  Fr █83  Sa  1  So  0
@@ -94,10 +94,10 @@ Nacht ▁20  Morgen ▄100  Vormittag ▂54  Mittag ▇178  Nachmittag █200  A
 - Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █14  Abend ▁2
 - Am häufigsten: **Do** (38%), **Nachmittag** (48%)
 
-### c-cigars (25 Funde, davon 13 historisch)
-- Wochentage: Mo ▅4  Di  0  Mi ▂2  Do █7  Fr █7  Sa ▆5  So  0
-- Tageszeit: Nacht  0  Morgen ▁1  Vormittag ▂2  Mittag ▅6  Nachmittag █9  Abend ▆7
-- Am häufigsten: **Fr** (28%), **Nachmittag** (36%)
+### c-cigars (26 Funde, davon 13 historisch)
+- Wochentage: Mo ▄4  Di  0  Mi ▂2  Do █8  Fr ▇7  Sa ▅5  So  0
+- Tageszeit: Nacht  0  Morgen ▁1  Vormittag ▃3  Mittag ▅6  Nachmittag █9  Abend ▆7
+- Am häufigsten: **Do** (31%), **Nachmittag** (35%)
 - Wareneingänge im Schnitt alle **16,1 Tage** (zuletzt 2026-11-23 14:50)
 
 ### StarkeZigarren (20 Funde, davon 13 historisch)
