@@ -1,12 +1,12 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-25 13:01 (deutsche Zeit) · 396 Zugänge · 476× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-25 13:55 (deutsche Zeit) · 396 Zugänge · 477× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 113 | 1 | 104 | 12 | 9 Std. |
+| Wolsdorff | 113 | 1 | 105 | 12 | 9 Std. |
 | Nobbis Tabakwelt | 43 | 4 | 47 | 7 | 29 Std. |
 | Pipe House | 43 | 2 | 58 | 6 | 7,0 Tage |
 | Casa Benden | 14 | 5 | 29 | 2 | 19 Std. |
@@ -179,10 +179,10 @@ Am schnellsten vergriffen (typische Zeit von Zugang bis ausverkauft):
 | Bolivar Regentes Edición Limitada 2021 | Nobbis Tabakwelt | unter 1 Std. | 1× |
 | Montecristo No. 2 | Cigarrenversand24 | unter 1 Std. | 4× |
 | Jose L. Piedra Brevas (Restbestand) | Casa Benden | unter 1 Std. | 1× |
+| Hoyo de Monterrey Epicure Especial 1'S | Wolsdorff | unter 1 Std. | 1× |
 | Cohiba Robustos 25er Cabinet | Tabak-Kontor Leipzig | 1 Std. | 1× |
 | Romeo y Julieta No 1 Tubos 1'S | Wolsdorff | 1 Std. | 3× |
 | La Flor de Cano Elegidos 1’S | Wolsdorff | 1 Std. | 1× |
-| Romeo y Julieta Short Churchills | Wolsdorff | 1 Std. | 1× |
 
 ## Am häufigsten wieder da
 
