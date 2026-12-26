@@ -1,12 +1,12 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-26 19:01 (deutsche Zeit) · 396 Zugänge · 485× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-26 19:45 (deutsche Zeit) · 396 Zugänge · 487× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 113 | 1 | 110 | 12 | 9 Std. |
+| Wolsdorff | 113 | 1 | 112 | 12 | 9 Std. |
 | Nobbis Tabakwelt | 43 | 4 | 48 | 7 | 29 Std. |
 | Pipe House | 43 | 2 | 58 | 6 | 7,0 Tage |
 | Casa Benden | 14 | 5 | 29 | 2 | 19 Std. |
