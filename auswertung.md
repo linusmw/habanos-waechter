@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-27 18:40 (deutsche Zeit) · 396 Zugänge · 492× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-28 10:01 (deutsche Zeit) · 396 Zugänge · 493× ausverkauft
 
 ## Überblick je Shop
 
@@ -16,7 +16,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-27 18:40 (deutsche Zeit) · 396 Zugänge 
 | Zigarrentraum | 17 | 1 | 18 | 2 | 5,9 Tage |
 | La Galana | 14 | 0 | 26 | 3 | 3,1 Tage |
 | c-cigars | 13 | 0 | 34 | 2 | 5,3 Tage |
-| zigarre.de | 10 | 0 | 12 | 0 | 40 Std. |
+| zigarre.de | 10 | 0 | 13 | 0 | 2,3 Tage |
 | Dominique London | 0 | 8 | 0 | 2 | – |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
 | Noblego | 1 | 4 | 20 | 1 | 7,0 Tage |
