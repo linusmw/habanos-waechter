@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-28 14:31 (deutsche Zeit) · 396 Zugänge · 497× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-28 19:30 (deutsche Zeit) · 396 Zugänge · 499× ausverkauft
 
 ## Überblick je Shop
 
@@ -24,6 +24,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-28 14:31 (deutsche Zeit) · 396 Zugänge 
 | Dalay Zigarren | 1 | 0 | 8 | 0 | 17,0 Tage |
 | Brinkmann Finest | 0 | 0 | 3 | 0 | – |
 | Tabacstore | 0 | 0 | 1 | 0 | – |
+| Tabak Träber | 0 | 0 | 2 | 0 | – |
 
 ## Wann füllen die Shops nach?
 
