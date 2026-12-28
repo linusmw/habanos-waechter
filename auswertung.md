@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-28 12:25 (deutsche Zeit) · 396 Zugänge · 494× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-28 13:15 (deutsche Zeit) · 396 Zugänge · 496× ausverkauft
 
 ## Überblick je Shop
 
@@ -21,8 +21,8 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-28 12:25 (deutsche Zeit) · 396 Zugänge 
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
 | Noblego | 1 | 4 | 20 | 1 | 7,0 Tage |
 | Tabakhaus Falkum | 3 | 0 | 3 | 1 | 6 Std. |
-| Dalay Zigarren | 1 | 0 | 6 | 0 | – |
-| Brinkmann Finest | 0 | 0 | 2 | 0 | – |
+| Dalay Zigarren | 1 | 0 | 7 | 0 | 17,0 Tage |
+| Brinkmann Finest | 0 | 0 | 3 | 0 | – |
 | Tabacstore | 0 | 0 | 1 | 0 | – |
 
 ## Wann füllen die Shops nach?
