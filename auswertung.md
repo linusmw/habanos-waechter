@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-28 19:30 (deutsche Zeit) · 396 Zugänge · 499× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-28 22:30 (deutsche Zeit) · 396 Zugänge · 500× ausverkauft
 
 ## Überblick je Shop
 
@@ -25,6 +25,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-28 19:30 (deutsche Zeit) · 396 Zugänge 
 | Brinkmann Finest | 0 | 0 | 3 | 0 | – |
 | Tabacstore | 0 | 0 | 1 | 0 | – |
 | Tabak Träber | 0 | 0 | 2 | 0 | – |
+| tabak24 | 0 | 0 | 1 | 0 | – |
 
 ## Wann füllen die Shops nach?
 
