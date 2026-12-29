@@ -266,11 +266,11 @@ Am häufigsten gefunden:
 
 ## Wann kommen Neuheiten online?
 
-Zeitpunkte, zu denen Shops ein Produkt neu angelegt haben (470 Produkte, 2019-02-11 bis 2026-12-09), laut den Zeitstempeln ihrer Shopsysteme. Sortimentsimporte sind herausgerechnet.
+Zeitpunkte, zu denen Shops ein Produkt neu angelegt haben (471 Produkte, 2019-02-11 bis 2026-12-09), laut den Zeitstempeln ihrer Shopsysteme. Sortimentsimporte sind herausgerechnet.
 
-**Alle Shops:** Mo ▇82  Di ▇84  Mi ▆73  Do █86  Fr █90  Sa ▄47  So ▁8
+**Alle Shops:** Mo ▇82  Di ▇84  Mi ▆73  Do █87  Fr █90  Sa ▄47  So ▁8
 
-Nacht ▁18  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █154  Abend ▃58
+Nacht ▁18  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █154  Abend ▃59
 
 ### Zigarrentraum (174 Neuheiten)
 - Wochentage: Mo ▅29  Di █43  Mi ▅28  Do ▆31  Fr ▅28  Sa ▃14  So  1
@@ -297,10 +297,10 @@ Nacht ▁18  Morgen ▅88  Vormittag ▄81  Mittag ▄71  Nachmittag █154  Abe
 - Tageszeit: Nacht  0  Morgen ▂3  Vormittag █16  Mittag ▂5  Nachmittag ▆11  Abend  0
 - Am häufigsten: **Do** (23%), **Vormittag** (46%)
 
-### Zigarren Herzog (11 Neuheiten)
-- Wochentage: Mo █9  Di  0  Mi  0  Do  0  Fr  0  Sa ▁1  So ▁1
-- Tageszeit: Nacht  0  Morgen ▁1  Vormittag  0  Mittag  0  Nachmittag ▅4  Abend █6
-- Am häufigsten: **Mo** (82%), **Abend** (55%)
+### Zigarren Herzog (12 Neuheiten)
+- Wochentage: Mo █9  Di  0  Mi  0  Do ▁1  Fr  0  Sa ▁1  So ▁1
+- Tageszeit: Nacht  0  Morgen ▁1  Vormittag  0  Mittag  0  Nachmittag ▅4  Abend █7
+- Am häufigsten: **Mo** (75%), **Abend** (58%)
 
 ### Wieder online gestellt (Shopify-Shops)
 
@@ -308,7 +308,7 @@ Zeitpunkt, zu dem ein schon bekanntes Produkt zuletzt erneut veröffentlicht wur
 
 - **La Galana** (93×): Mo ▂8  Di ▃12  Mi █32  Do ▁6  Fr  1  Sa █34  So  0 · Nacht  0  Morgen  2  Vormittag  1  Mittag ▁8  Nachmittag █46  Abend ▆36
 - **c-cigars** (86×): Mo ▂10  Di ▃17  Mi █42  Do ▁6  Fr ▁4  Sa ▁4  So ▁3 · Nacht  0  Morgen  1  Vormittag  2  Mittag ▂12  Nachmittag ▄23  Abend █48
-- **Zigarren Herzog** (10×): Mo  0  Di ▄2  Mi  0  Do █4  Fr ▂1  Sa  0  So ▆3 · Nacht  0  Morgen  0  Vormittag █4  Mittag ▆3  Nachmittag ▂1  Abend ▄2
+- **Zigarren Herzog** (11×): Mo  0  Di ▆3  Mi  0  Do █4  Fr ▂1  Sa  0  So ▆3 · Nacht  0  Morgen  0  Vormittag █4  Mittag ▆3  Nachmittag ▄2  Abend ▄2
 
 Zuletzt neu angelegt:
 
@@ -316,6 +316,7 @@ Zuletzt neu angelegt:
 |---|---|---|
 | Mi 2026-12-09 05:33 | Nobbis Tabakwelt | Cohiba Esplendidos |
 | Mi 2026-12-09 04:51 | Nobbis Tabakwelt | Cohiba Coronas Especiales |
+| Do 2026-12-03 18:10 | Zigarren Herzog | Zigarren Herzog 'Herzogs' Winter-Sampler |
 | Mo 2026-11-02 17:36 | Pipe House | Ramon Allones Absolutos Edición Limitada 2024 |
 | Fr 2026-10-16 15:14 | Zigarrentraum | Cohiba Maduro 5 Genios |
 | Do 2026-09-17 10:53 | Zigarrentraum | Sancho Panza Belicoso |
@@ -328,7 +329,6 @@ Zuletzt neu angelegt:
 | Do 2026-08-06 11:39 | Pipe House | Trinidad Villa HS & LCDH |
 | Di 2026-07-28 20:14 | Nobbis Tabakwelt | Fonseca KDT Cadetes |
 | Sa 2026-06-27 12:05 | Pipe House | Diplomaticos Cancilleres |
-| So 2026-06-07 19:25 | c-cigars | Cohiba Maduro 5 Magicos |
 
 ---
 *Erzeugt aus `verlauf.csv`, `historie.csv` und `neuheiten.csv`. Zeitpunkte im eigenen Verlauf sind auf etwa 30 Minuten genau (Prüfintervall des Wächters), historische Funde geben den Zeitpunkt der Meldung an.*
