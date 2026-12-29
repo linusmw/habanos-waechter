@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-29 08:25 (deutsche Zeit) · 398 Zugänge · 503× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-29 08:30 (deutsche Zeit) · 399 Zugänge · 503× ausverkauft
 
 ## Überblick je Shop
 
@@ -22,6 +22,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-29 08:25 (deutsche Zeit) · 398 Zugänge 
 | Noblego | 1 | 4 | 20 | 1 | 7,0 Tage |
 | Tabakhaus Falkum | 3 | 0 | 3 | 1 | 6 Std. |
 | Dalay Zigarren | 1 | 0 | 8 | 0 | 17,0 Tage |
+| Tabak Welt | 0 | 0 | 0 | 0 | – |
 | Brinkmann Finest | 0 | 0 | 3 | 0 | – |
 | Tabacstore | 0 | 0 | 1 | 0 | – |
 | Tabak Träber | 0 | 0 | 2 | 0 | – |
@@ -31,9 +32,9 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-29 08:25 (deutsche Zeit) · 398 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▃69  Di ▄95  Mi ▄94  Do ▅130  Fr █214  Sa ▂59  So  10
+**Alle Shops:** Mo ▃69  Di ▄96  Mi ▄94  Do ▅130  Fr █214  Sa ▂59  So  10
 
-Nacht ▁20  Morgen ▄102  Vormittag ▂55  Mittag █191  Nachmittag █200  Abend ▄103
+Nacht ▁20  Morgen ▄103  Vormittag ▂55  Mittag █191  Nachmittag █200  Abend ▄103
 
 ### Wolsdorff (125 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  2  Mi  1  Do ▁14  Fr █93  Sa  1  So  0
