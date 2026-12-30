@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-30 16:30 (deutsche Zeit) · 403 Zugänge · 516× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-30 20:01 (deutsche Zeit) · 403 Zugänge · 517× ausverkauft
 
 ## Überblick je Shop
 
@@ -13,7 +13,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-30 16:30 (deutsche Zeit) · 403 Zugänge 
 | Tabak-Kontor Leipzig | 26 | 2 | 44 | 2 | 5 Std. |
 | Cigarrenversand24 | 23 | 4 | 30 | 2 | 19 Std. |
 | Zigarren Herzog | 20 | 6 | 28 | 0 | 9,0 Tage |
-| Zigarrentraum | 17 | 1 | 18 | 2 | 5,9 Tage |
+| Zigarrentraum | 17 | 1 | 19 | 2 | 6,0 Tage |
 | c-cigars | 16 | 0 | 38 | 2 | 5,9 Tage |
 | La Galana | 14 | 0 | 26 | 3 | 3,1 Tage |
 | zigarre.de | 10 | 0 | 13 | 0 | 2,3 Tage |
@@ -88,16 +88,16 @@ Nacht ▁20  Morgen ▄103  Vormittag ▂57  Mittag █191  Nachmittag █202  A
 - Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄7  Nachmittag ▄7  Abend █13
 - Am häufigsten: **Mi** (23%), **Abend** (42%)
 
-### Zigarren Herzog (30 Funde, davon 4 historisch)
-- Wochentage: Mo ▂3  Di ▇9  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
-- Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █15  Abend ▁2
-- Am häufigsten: **Do** (37%), **Nachmittag** (50%)
-
 ### Tabak-Kontor Leipzig (30 Funde, davon 2 historisch)
 - Wochentage: Mo ▁2  Di ▂3  Mi ▁1  Do ▆10  Fr █13  Sa  0  So ▁1
 - Tageszeit: Nacht ▂3  Morgen ▆9  Vormittag  0  Mittag ▁2  Nachmittag █13  Abend ▂3
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
+
+### Zigarren Herzog (30 Funde, davon 4 historisch)
+- Wochentage: Mo ▂3  Di ▇9  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
+- Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █15  Abend ▁2
+- Am häufigsten: **Do** (37%), **Nachmittag** (50%)
 
 ### c-cigars (29 Funde, davon 13 historisch)
 - Wochentage: Mo ▄4  Di ▁1  Mi ▄4  Do █8  Fr ▇7  Sa ▅5  So  0
