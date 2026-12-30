@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2026-12-30 09:30 (deutsche Zeit) · 401 Zugänge · 511× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2026-12-30 10:01 (deutsche Zeit) · 401 Zugänge · 514× ausverkauft
 
 ## Überblick je Shop
 
@@ -15,7 +15,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-30 09:30 (deutsche Zeit) · 401 Zugänge 
 | Zigarren Herzog | 20 | 6 | 28 | 0 | 9,0 Tage |
 | Zigarrentraum | 17 | 1 | 18 | 2 | 5,9 Tage |
 | La Galana | 14 | 0 | 26 | 3 | 3,1 Tage |
-| c-cigars | 14 | 0 | 37 | 2 | 5,3 Tage |
+| c-cigars | 14 | 0 | 38 | 2 | 5,9 Tage |
 | zigarre.de | 10 | 0 | 13 | 0 | 2,3 Tage |
 | Dominique London | 0 | 8 | 0 | 2 | – |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
@@ -24,7 +24,7 @@ Zeitraum: 2026-10-20 15:06 bis 2026-12-30 09:30 (deutsche Zeit) · 401 Zugänge 
 | Dalay Zigarren | 1 | 0 | 8 | 0 | 17,0 Tage |
 | Tabak Welt | 0 | 0 | 0 | 0 | – |
 | Brinkmann Finest | 0 | 0 | 3 | 0 | – |
-| No.7 Augsburg | 0 | 0 | 2 | 0 | – |
+| No.7 Augsburg | 0 | 0 | 4 | 0 | – |
 | Tabacstore | 0 | 0 | 1 | 0 | – |
 | Tabak Träber | 0 | 0 | 3 | 0 | – |
 | tabak24 | 0 | 0 | 1 | 0 | – |
