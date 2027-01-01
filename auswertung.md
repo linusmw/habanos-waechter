@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2027-01-01 17:01 (deutsche Zeit) · 413 Zugänge · 530× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2027-01-01 18:01 (deutsche Zeit) · 413 Zugänge · 531× ausverkauft
 
 ## Überblick je Shop
 
@@ -29,7 +29,7 @@ Zeitraum: 2026-10-20 15:06 bis 2027-01-01 17:01 (deutsche Zeit) · 413 Zugänge 
 | Tabacstore | 0 | 0 | 1 | 0 | – |
 | Tabak Träber | 0 | 0 | 4 | 0 | – |
 | Tabakfreund | 0 | 0 | 1 | 0 | – |
-| tabak24 | 0 | 0 | 1 | 0 | – |
+| tabak24 | 0 | 0 | 2 | 0 | – |
 
 ## Wann füllen die Shops nach?
 
