@@ -1,12 +1,12 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2027-01-01 15:30 (deutsche Zeit) · 413 Zugänge · 529× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2027-01-01 17:01 (deutsche Zeit) · 413 Zugänge · 530× ausverkauft
 
 ## Überblick je Shop
 
 | Shop | wieder da | neu | ausverkauft | Wareneingänge | Haltbarkeit (Median) |
 |---|---:|---:|---:|---:|---|
-| Wolsdorff | 124 | 1 | 124 | 13 | 9 Std. |
+| Wolsdorff | 124 | 1 | 125 | 13 | 9 Std. |
 | Nobbis Tabakwelt | 43 | 4 | 49 | 7 | 30 Std. |
 | Pipe House | 43 | 2 | 60 | 6 | 8,0 Tage |
 | Casa Benden | 14 | 5 | 29 | 2 | 19 Std. |
@@ -90,16 +90,16 @@ Nacht ▁20  Morgen ▄103  Vormittag ▂57  Mittag █201  Nachmittag █202  A
 - Tageszeit: Nacht  0  Morgen ▁2  Vormittag ▁2  Mittag ▄7  Nachmittag ▄7  Abend █13
 - Am häufigsten: **Mi** (23%), **Abend** (42%)
 
-### Zigarren Herzog (30 Funde, davon 4 historisch)
-- Wochentage: Mo ▂3  Di ▇9  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
-- Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █15  Abend ▁2
-- Am häufigsten: **Do** (37%), **Nachmittag** (50%)
-
 ### Tabak-Kontor Leipzig (30 Funde, davon 2 historisch)
 - Wochentage: Mo ▁2  Di ▂3  Mi ▁1  Do ▆10  Fr █13  Sa  0  So ▁1
 - Tageszeit: Nacht ▂3  Morgen ▆9  Vormittag  0  Mittag ▁2  Nachmittag █13  Abend ▂3
 - Am häufigsten: **Fr** (43%), **Nachmittag** (43%)
 - Wareneingänge im Schnitt alle **27,8 Tage** (zuletzt 2026-11-27 09:30)
+
+### Zigarren Herzog (30 Funde, davon 4 historisch)
+- Wochentage: Mo ▂3  Di ▇9  Mi ▁1  Do █11  Fr ▄6  Sa  0  So  0
+- Tageszeit: Nacht  0  Morgen  0  Vormittag ▂4  Mittag ▅9  Nachmittag █15  Abend ▁2
+- Am häufigsten: **Do** (37%), **Nachmittag** (50%)
 
 ### c-cigars (29 Funde, davon 13 historisch)
 - Wochentage: Mo ▄4  Di ▁1  Mi ▄4  Do █8  Fr ▇7  Sa ▅5  So  0
