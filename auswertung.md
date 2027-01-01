@@ -1,6 +1,6 @@
 # Auswertung Habanos-Wächter
 
-Zeitraum: 2026-10-20 15:06 bis 2027-01-01 18:01 (deutsche Zeit) · 413 Zugänge · 531× ausverkauft
+Zeitraum: 2026-10-20 15:06 bis 2027-01-02 00:31 (deutsche Zeit) · 414 Zugänge · 531× ausverkauft
 
 ## Überblick je Shop
 
@@ -16,7 +16,7 @@ Zeitraum: 2026-10-20 15:06 bis 2027-01-01 18:01 (deutsche Zeit) · 413 Zugänge 
 | Zigarrentraum | 17 | 1 | 20 | 2 | 6,0 Tage |
 | c-cigars | 16 | 0 | 38 | 2 | 5,9 Tage |
 | La Galana | 14 | 0 | 26 | 3 | 3,1 Tage |
-| zigarre.de | 10 | 0 | 13 | 0 | 2,3 Tage |
+| zigarre.de | 11 | 0 | 13 | 0 | 2,3 Tage |
 | Dominique London | 0 | 8 | 0 | 2 | – |
 | StarkeZigarren | 2 | 0 | 19 | 1 | 34 Std. |
 | Noblego | 1 | 4 | 20 | 1 | 7,0 Tage |
@@ -35,9 +35,9 @@ Zeitraum: 2026-10-20 15:06 bis 2027-01-01 18:01 (deutsche Zeit) · 413 Zugänge 
 
 Zugänge (wieder da + neu) nach Wochentag und Tageszeit, inklusive 273 historischer Funde.
 
-**Alle Shops:** Mo ▂69  Di ▄98  Mi ▃96  Do ▅130  Fr █224  Sa ▂59  So  10
+**Alle Shops:** Mo ▂69  Di ▄98  Mi ▃96  Do ▅130  Fr █224  Sa ▂60  So  10
 
-Nacht ▁20  Morgen ▄103  Vormittag ▂57  Mittag █201  Nachmittag █202  Abend ▄103
+Nacht ▁21  Morgen ▄103  Vormittag ▂57  Mittag █201  Nachmittag █202  Abend ▄103
 
 ### Wolsdorff (135 Funde, davon 10 historisch)
 - Wochentage: Mo ▁14  Di  2  Mi  1  Do ▁14  Fr █103  Sa  1  So  0
@@ -112,15 +112,15 @@ Nacht ▁20  Morgen ▄103  Vormittag ▂57  Mittag █201  Nachmittag █202  A
 - Tageszeit: Nacht  0  Morgen ▂2  Vormittag  0  Mittag ▂2  Nachmittag █9  Abend ▆7
 - Am häufigsten: **Do** (45%), **Nachmittag** (45%)
 
+### zigarre.de (18 Funde, davon 7 historisch)
+- Wochentage: Mo █4  Di █4  Mi ▂1  Do █4  Fr ▆3  Sa ▂1  So ▂1
+- Tageszeit: Nacht ▄4  Morgen  0  Vormittag ▁1  Mittag ▃3  Nachmittag █8  Abend ▂2
+- Am häufigsten: **Di** (22%), **Nachmittag** (44%)
+
 ### Tabacstore (18 Funde, davon 18 historisch)
 - Wochentage: Mo ▅3  Di ▅3  Mi ▃2  Do ▆4  Fr █5  Sa ▂1  So  0
 - Tageszeit: Nacht ▁1  Morgen ▁1  Vormittag ▃2  Mittag ▃2  Nachmittag █6  Abend █6
 - Am häufigsten: **Fr** (28%), **Nachmittag** (33%)
-
-### zigarre.de (17 Funde, davon 7 historisch)
-- Wochentage: Mo █4  Di █4  Mi ▂1  Do █4  Fr ▆3  Sa  0  So ▂1
-- Tageszeit: Nacht ▃3  Morgen  0  Vormittag ▁1  Mittag ▃3  Nachmittag █8  Abend ▂2
-- Am häufigsten: **Di** (24%), **Nachmittag** (47%)
 
 ### La Galana (15 Funde, davon 1 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi  0  Do ▂3  Fr  0  Sa  0  So  0
