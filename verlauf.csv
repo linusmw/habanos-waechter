@@ -936,3 +936,19 @@ zeit_utc;zeit_berlin;wochentag;stunde;shop;ereignis;artikel;packung;preis;verfue
 2026-12-31T08:01:07+00:00;2026-12-31 09:01;Do;9;Tabak Welt;ausverkauft;Partagas Club;;14,55 €;42,5;https://www.tabak-welt.de/partagas-club/tw11249;66baf53304d14372b31bd868bf2ede70
 2026-12-31T08:31:14+00:00;2026-12-31 09:31;Do;9;Zigarrentraum;ausverkauft;Hoyo de Monterrey Epicure No.2;1er;;164,5;https://www.zigarrentraum.de/online-kaufen/zigarren/kubanische-zigarren/hoyo-de-monterrey/linea-epicure/hoyo-de-monterrey-epicure-no-2/;13644
 2026-12-31T13:01:10+00:00;2026-12-31 14:01;Do;14;El Humidorado;ausverkauft;Cohiba Mini Limited Edition;;17,85 €;;https://humidorado.de/cohiba-mini-limited-edition-2024.html;https://humidorado.de/cohiba-mini-limited-edition-2024.html
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;Cohiba Robustos;;79,60 €;;https://wolsdorff.shop/cohiba-robustos;266a290e53d960ec69b4d94da5194fdf
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;Cohiba Linea Maduro 5 Genios;;101,00 €;;https://wolsdorff.shop/cohiba-linea-maduro-5-genios;d2eb6a7198f6ec1606ffdd445198182f
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;Cohiba Wide Short 6’S;;21,00 €;;https://wolsdorff.shop/cohiba-wide-short-6-s;0eb0e13de08ab5b0469a888371d994e2
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;H. Upmann Magnum 50 1'S;;25,10 €;;https://wolsdorff.shop/h.-upmann-magnum-50-1-s;508d329fb2f84ce9ac327d148e5a6bf8
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;Hoyo de Monterrey Epicure Especial Tubos 3'S;;72,60 €;;https://wolsdorff.shop/hoyo-de-monterrey-epicure-especial-tubos-3-s;1aa83d0fd07981e17cff719794aa42eb
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;Hoyo de Monterrey Le Hoyo de San Luis 1’S;;25,50 €;;https://wolsdorff.shop/hoyo-de-monterrey-le-hoyo-de-san-luis-1-s;3ff0fd34b811456c3b4d66635ed3743d
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;Montecristo No 2 1'S;;26,80 €;;https://wolsdorff.shop/montecristo-no-2-single-1-s;ba1d12e62bc07697fb2309d37eb34192
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;Montecristo Wide Edmundo 1’S;;26,30 €;;https://wolsdorff.shop/montecristo-wide-edmundo-1-s/326408;dbb1bf43681a48c9cf635f783e6a466c
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;Partagas Serie D No. 4;;21,60 €;;https://wolsdorff.shop/partagas-serie-d-no.-4;d3571b42905af13a6fe7280143fbd92c
+2027-01-01T12:01:01+00:00;2027-01-01 13:01;Fr;13;Wolsdorff;wieder_da;Quai D’Orsay Especial D´Orsay;;50,00 €;;https://wolsdorff.shop/quai-d-orsay-especial-d-orsay;d8df9caa04a0d8791bec0537f2b2726d
+2027-01-01T12:05:00+00:00;2027-01-01 13:05;Fr;13;Wolsdorff;ausverkauft;H. Upmann Magnum 50 1'S;;25,10 €;0,1;https://wolsdorff.shop/h.-upmann-magnum-50-1-s;508d329fb2f84ce9ac327d148e5a6bf8
+2027-01-01T12:05:00+00:00;2027-01-01 13:05;Fr;13;Wolsdorff;ausverkauft;Hoyo de Monterrey Le Hoyo de San Luis 1’S;;25,50 €;0,1;https://wolsdorff.shop/hoyo-de-monterrey-le-hoyo-de-san-luis-1-s;3ff0fd34b811456c3b4d66635ed3743d
+2027-01-01T12:05:00+00:00;2027-01-01 13:05;Fr;13;Wolsdorff;ausverkauft;Montecristo Wide Edmundo 1’S;;26,30 €;0,1;https://wolsdorff.shop/montecristo-wide-edmundo-1-s/326408;dbb1bf43681a48c9cf635f783e6a466c
+2027-01-01T12:10:00+00:00;2027-01-01 13:10;Fr;13;Wolsdorff;ausverkauft;Hoyo de Monterrey Epicure Especial Tubos 3'S;;72,60 €;0,1;https://wolsdorff.shop/hoyo-de-monterrey-epicure-especial-tubos-3-s;1aa83d0fd07981e17cff719794aa42eb
+2027-01-01T12:10:00+00:00;2027-01-01 13:10;Fr;13;Wolsdorff;ausverkauft;Punch Princesas Edición LE 2025;;55,00 €;504,1;https://wolsdorff.shop/punch-princesas-edicion-le-2025;6335d2d3887af2421552cfa225eea8ee
+2027-01-01T12:10:00+00:00;2027-01-01 13:10;Fr;13;Wolsdorff;ausverkauft;Quintero Londres Extra Single 1'S;;4,00 €;76,8;https://wolsdorff.shop/quintero-londres-extra-single-1-s;523554ce9b0d88c85672245e1ad23c1c
