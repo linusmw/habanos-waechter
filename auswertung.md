@@ -112,15 +112,15 @@ Nacht ▁21  Morgen ▄103  Vormittag ▂57  Mittag █201  Nachmittag █202  A
 - Tageszeit: Nacht  0  Morgen ▂2  Vormittag  0  Mittag ▂2  Nachmittag █9  Abend ▆7
 - Am häufigsten: **Do** (45%), **Nachmittag** (45%)
 
-### zigarre.de (18 Funde, davon 7 historisch)
-- Wochentage: Mo █4  Di █4  Mi ▂1  Do █4  Fr ▆3  Sa ▂1  So ▂1
-- Tageszeit: Nacht ▄4  Morgen  0  Vormittag ▁1  Mittag ▃3  Nachmittag █8  Abend ▂2
-- Am häufigsten: **Di** (22%), **Nachmittag** (44%)
-
 ### Tabacstore (18 Funde, davon 18 historisch)
 - Wochentage: Mo ▅3  Di ▅3  Mi ▃2  Do ▆4  Fr █5  Sa ▂1  So  0
 - Tageszeit: Nacht ▁1  Morgen ▁1  Vormittag ▃2  Mittag ▃2  Nachmittag █6  Abend █6
 - Am häufigsten: **Fr** (28%), **Nachmittag** (33%)
+
+### zigarre.de (18 Funde, davon 7 historisch)
+- Wochentage: Mo █4  Di █4  Mi ▂1  Do █4  Fr ▆3  Sa ▂1  So ▂1
+- Tageszeit: Nacht ▄4  Morgen  0  Vormittag ▁1  Mittag ▃3  Nachmittag █8  Abend ▂2
+- Am häufigsten: **Di** (22%), **Nachmittag** (44%)
 
 ### La Galana (15 Funde, davon 1 historisch)
 - Wochentage: Mo ▂2  Di █10  Mi  0  Do ▂3  Fr  0  Sa  0  So  0
